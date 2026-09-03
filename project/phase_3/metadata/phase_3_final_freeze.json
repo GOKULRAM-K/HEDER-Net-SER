@@ -1,0 +1,11 @@
+{
+  "status": "FROZEN",
+  "phase": 3,
+  "representation_sha256": "c125ac3550f36b1a062ea417a0e3db8433f30ef121cc09e2a73aa54cdfdb9230",
+  "representation_shape": [
+    8498,
+    768
+  ],
+  "diagnostic_manifest": "E:\\Privates\\Project-1\\New\\project\\phase_3\\metadata\\phase_3_diagnostic_manifest.json",
+  "phase_4_reuse_policy": "Reuse frozen representation and diagnostic results; do not regenerate unless an explicit methodological correction is approved."
+}

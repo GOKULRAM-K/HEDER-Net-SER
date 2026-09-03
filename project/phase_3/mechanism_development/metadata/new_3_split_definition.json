@@ -1,0 +1,23 @@
+{
+  "random_seed": 42,
+  "method": "StratifiedGroupKFold",
+  "n_folds": 5,
+  "train_folds": [
+    0,
+    1,
+    2
+  ],
+  "validation_fold": 3,
+  "test_fold": 4,
+  "group": "speaker_id",
+  "stratification": "emotion_id",
+  "speaker_overlap": false,
+  "split_counts": {
+    "train": 5080,
+    "test": 1728,
+    "validation": 1690
+  },
+  "train_speakers": 69,
+  "validation_speakers": 23,
+  "test_speakers": 23
+}

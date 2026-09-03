@@ -1,0 +1,10 @@
+{
+  "total_utterances": 8498,
+  "completed_utterances": 8498,
+  "next_row_index": 8498,
+  "batch_size": 2,
+  "model_name": "facebook/hubert-base-ls960",
+  "hidden_size": 768,
+  "dtype": "float32",
+  "status": "complete"
+}

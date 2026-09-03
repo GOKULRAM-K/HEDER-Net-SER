@@ -1,0 +1,72 @@
+{
+  "HuBERT_768D": {
+    "emotion": {
+      "accuracy": 0.7064015062367616,
+      "balanced_accuracy": 0.7092415007394764,
+      "macro_f1": 0.7084313337752125,
+      "classes": 6,
+      "samples": 8498,
+      "protocol": "5-fold stratified cross-validation with independent linear probe"
+    },
+    "speaker": {
+      "accuracy": 0.8537302894798776,
+      "balanced_accuracy": 0.8648407230321986,
+      "macro_f1": 0.8647930940593808,
+      "classes": 115,
+      "samples": 8498,
+      "protocol": "5-fold stratified cross-validation with independent linear probe"
+    },
+    "content": {
+      "accuracy": 0.9985879030360084,
+      "balanced_accuracy": 0.9984971708185995,
+      "macro_f1": 0.9986180333549445,
+      "classes": 14,
+      "samples": 8498,
+      "protocol": "5-fold stratified cross-validation with independent linear probe"
+    }
+  },
+  "Learned_128D": {
+    "emotion": {
+      "accuracy": 0.8544363379618733,
+      "balanced_accuracy": 0.8559517405671252,
+      "macro_f1": 0.8557097075837309,
+      "classes": 6,
+      "samples": 8498,
+      "protocol": "5-fold stratified cross-validation with independent linear probe"
+    },
+    "speaker": {
+      "accuracy": 0.2823017180513062,
+      "balanced_accuracy": 0.30496090371069445,
+      "macro_f1": 0.3004734419225901,
+      "classes": 115,
+      "samples": 8498,
+      "protocol": "5-fold stratified cross-validation with independent linear probe"
+    },
+    "content": {
+      "accuracy": 0.8791480348317251,
+      "balanced_accuracy": 0.8713192482605983,
+      "macro_f1": 0.8724502184539461,
+      "classes": 14,
+      "samples": 8498,
+      "protocol": "5-fold stratified cross-validation with independent linear probe"
+    }
+  },
+  "comparison_emotion": {
+    "hubert_macro_f1": 0.7084313337752125,
+    "learned_macro_f1": 0.8557097075837309,
+    "macro_f1_change": 0.14727837380851838,
+    "macro_f1_relative_change_percent": 20.789364725537432
+  },
+  "comparison_speaker": {
+    "hubert_macro_f1": 0.8647930940593808,
+    "learned_macro_f1": 0.3004734419225901,
+    "macro_f1_change": -0.5643196521367906,
+    "macro_f1_relative_change_percent": -65.25487495371254
+  },
+  "comparison_content": {
+    "hubert_macro_f1": 0.9986180333549445,
+    "learned_macro_f1": 0.8724502184539461,
+    "macro_f1_change": -0.12616781490099838,
+    "macro_f1_relative_change_percent": -12.634241590563569
+  }
+}

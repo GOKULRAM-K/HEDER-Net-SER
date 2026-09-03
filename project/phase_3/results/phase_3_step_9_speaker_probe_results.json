@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "representation": "HuBERT-base mean-pooled 768-D frozen representation",
+  "probe": "multinomial logistic regression",
+  "protocol": "5-fold utterance-disjoint stratified evaluation with speaker identities present in both train and test",
+  "primary_metric": "macro-F1",
+  "secondary_metrics": [
+    "accuracy",
+    "balanced_accuracy"
+  ],
+  "speaker_classes": 115,
+  "fold_results": [
+    {
+      "fold": 1,
+      "train_utterances": 6798,
+      "test_utterances": 1700,
+      "speaker_classes": 115,
+      "test_macro_f1": 0.7932938817188495,
+      "test_accuracy": 0.7805882352941177,
+      "test_balanced_accuracy": 0.7949772662688265
+    },
+    {
+      "fold": 2,
+      "train_utterances": 6798,
+      "test_utterances": 1700,
+      "speaker_classes": 115,
+      "test_macro_f1": 0.00017219113215669393,
+      "test_accuracy": 0.01,
+      "test_balanced_accuracy": 0.008695652173913044
+    },
+    {
+      "fold": 3,
+      "train_utterances": 6798,
+      "test_utterances": 1700,
+      "speaker_classes": 115,
+      "test_macro_f1": 0.8085332730621698,
+      "test_accuracy": 0.7964705882352942,
+      "test_balanced_accuracy": 0.8096234725774367
+    },
+    {
+      "fold": 4,
+      "train_utterances": 6798,
+      "test_utterances": 1700,
+      "speaker_classes": 115,
+      "test_macro_f1": 0.00016215668389581433,
+      "test_accuracy": 0.009411764705882352,
+      "test_balanced_accuracy": 0.008695652173913044
+    },
+    {
+      "fold": 5,
+      "train_utterances": 6798,
+      "test_utterances": 1700,
+      "speaker_classes": 115,
+      "test_macro_f1": 0.00017219113215669393,
+      "test_accuracy": 0.01,
+      "test_balanced_accuracy": 0.008695652173913044
+    }
+  ],
+  "mean_macro_f1": 0.3204667387458457,
+  "mean_accuracy": 0.32129411764705884,
+  "mean_balanced_accuracy": 0.32613753907360044
+}

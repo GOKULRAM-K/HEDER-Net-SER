@@ -1,0 +1,78 @@
+{
+  "protocol_name": "Bidirectional Cross-Dataset Emotion Representation Evaluation",
+  "status": "locked",
+  "research_question": "Does the learned 128-dimensional representation generalize across datasets better than the frozen 768-dimensional HuBERT representation?",
+  "source_target_directions": [
+    {
+      "direction": "RAVDESS_to_CREMA-D",
+      "source_dataset": "RAVDESS",
+      "target_dataset": "CREMA-D"
+    },
+    {
+      "direction": "CREMA-D_to_RAVDESS",
+      "source_dataset": "CREMA-D",
+      "target_dataset": "RAVDESS"
+    }
+  ],
+  "representations": {
+    "baseline": {
+      "name": "Frozen HuBERT",
+      "dimension": 768,
+      "source": "E:\\Privates\\Project-1\\New\\project\\phase_3\\features\\hubert_base_ls960_mean_pool.npy",
+      "frozen_hash": "c125ac3550f36b1a062ea417a0e3db8433f30ef121cc09e2a73aa54cdfdb9230",
+      "re_extraction": false
+    },
+    "proposed": {
+      "name": "Learned Emotion-Focused Representation",
+      "dimension": 128,
+      "checkpoint": "E:\\Privates\\Project-1\\New\\project\\phase_3\\mechanism_development\\models\\new_13_best_mechanism_model.pt",
+      "checkpoint_epoch": 34,
+      "retraining": false
+    }
+  },
+  "evaluation_rule": "For each direction, train an emotion classifier using only the source dataset representation and evaluate it on the completely unseen target dataset.",
+  "target_isolation": "Target-dataset utterances are never used for classifier training, hyperparameter selection, or representation learning.",
+  "speaker_isolation": "Target speakers are completely unseen during source-domain classifier training.",
+  "content_isolation": "Target content inventories are not used for source-domain classifier training.",
+  "emotion_space": {
+    "classes": 6,
+    "mapping": {
+      "anger": 0,
+      "disgust": 1,
+      "fear": 2,
+      "happiness": 3,
+      "sadness": 4,
+      "neutral": 5
+    }
+  },
+  "datasets": {
+    "RAVDESS": {
+      "utterances": 1056,
+      "speakers": 24,
+      "content_ids": 2
+    },
+    "CREMA-D": {
+      "utterances": 7442,
+      "speakers": 91,
+      "content_ids": 12
+    }
+  },
+  "leakage_controls": [
+    "No target-dataset labels are used during source classifier training.",
+    "No target-dataset samples are used for model selection.",
+    "No HuBERT re-extraction is performed.",
+    "The learned representation is evaluated from the frozen epoch-34 checkpoint.",
+    "Emotion labels are restricted to the six harmonized shared classes."
+  ],
+  "primary_metrics": [
+    "accuracy",
+    "balanced_accuracy",
+    "macro_f1"
+  ],
+  "secondary_analysis": [
+    "per_emotion_f1",
+    "confusion_matrix",
+    "source_to_target_generalization_gap"
+  ],
+  "required_comparison": "Frozen HuBERT 768-D versus learned 128-D representation under identical source-to-target evaluation conditions."
+}

@@ -1,0 +1,33 @@
+{
+  "status": "complete",
+  "unit_of_analysis": "direction-emotion comparison",
+  "direction_count": 2,
+  "emotion_count": 6,
+  "direction_emotion_comparisons": 12,
+  "positive_comparisons": 12,
+  "positive_comparison_fraction": 1.0,
+  "emotion_f1_improvement": {
+    "mean": 0.5179347779263864,
+    "std": 0.22586298678200487,
+    "median": 0.45067949627392184,
+    "minimum": 0.2391353441667075,
+    "maximum": 0.8431615740218739,
+    "bootstrap_95_percent_ci": [
+      0.3984403146023362,
+      0.6388579438656234
+    ],
+    "bootstrap_iterations": 10000,
+    "random_seed": 42
+  },
+  "direction_macro_f1_improvement": {
+    "mean": 0.5179347779263863,
+    "std": 0.16830030930605835,
+    "range": 0.23801257997221453,
+    "values": [
+      0.3989284879402791,
+      0.6369410679124936
+    ]
+  },
+  "statistical_interpretation": "The bootstrap interval is descriptive because the 12 direction-emotion observations are not independent experimental datasets. No conventional significance claim is made from this bootstrap analysis.",
+  "robustness_conclusion": "The learned representation produced a positive F1 improvement over frozen HuBERT for every evaluated emotion in both cross-dataset directions."
+}

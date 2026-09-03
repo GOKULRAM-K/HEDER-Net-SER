@@ -1,0 +1,74 @@
+{
+  "status": "DIAGNOSTIC_COMPLETE",
+  "representation": "HuBERT-base mean-pooled 768-D frozen representation",
+  "emotion_probe": {
+    "reported_macro_f1": 0.6233405310908445,
+    "reported_accuracy": 0.6176747469992939,
+    "reported_balanced_accuracy": 0.6186263129582968,
+    "fold_stability": {
+      "fold_values": [
+        0.7320853325845779,
+        0.7516381791319144,
+        0.6778528914917675,
+        0.7678073719867812,
+        0.04888888888888889
+      ],
+      "mean": 0.595654532816786,
+      "std": 0.27506003003929214,
+      "minimum": 0.04888888888888889,
+      "maximum": 0.7678073719867812,
+      "range": 0.7189184830978923
+    },
+    "predictions_complete": true,
+    "fold_assignments_complete": true
+  },
+  "speaker_probe": {
+    "speaker_classes": 115,
+    "reported_macro_f1": 0.3204667387458457,
+    "reported_accuracy": 0.32129411764705884,
+    "reported_balanced_accuracy": 0.32613753907360044,
+    "fold_stability": {
+      "fold_values": [
+        0.7932938817188495,
+        0.00017219113215669393,
+        0.8085332730621698,
+        0.00016215668389581433,
+        0.00017219113215669393
+      ],
+      "mean": 0.3204667387458457,
+      "std": 0.3923128009136477,
+      "minimum": 0.00016215668389581433,
+      "maximum": 0.8085332730621698,
+      "range": 0.808371116378274
+    }
+  },
+  "content_probe": {
+    "content_classes": 14,
+    "reported_macro_f1": 0.20643679082673802,
+    "reported_accuracy": 0.2508235294117648,
+    "reported_balanced_accuracy": 0.256607482875442,
+    "fold_stability": {
+      "fold_values": [
+        0.008607754876411593,
+        0.008607754876411593,
+        0.9977529346280436,
+        0.008607754876411593,
+        0.008607754876411593
+      ],
+      "mean": 0.20643679082673802,
+      "std": 0.39565807190065283,
+      "minimum": 0.008607754876411593,
+      "maximum": 0.9977529346280436,
+      "range": 0.989145179751632
+    }
+  },
+  "scientific_interpretation": {
+    "emotion_information_detectable": true,
+    "speaker_information_detectable": true,
+    "content_information_detectable": true,
+    "fold_instability_detected": true,
+    "publication_grade_status": "NOT_FINAL",
+    "reason": "All three probes show substantial fold-to-fold instability; the existing logistic-regression results are retained as preliminary diagnostic evidence and require numerically stable probe validation before being used as final quantitative evidence."
+  },
+  "representation_unchanged": true
+}

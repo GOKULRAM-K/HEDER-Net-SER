@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Raw speech datasets
+*.wav
+*.mp3
+*.flac
+RAVDESS/
+CREMA-D/
+SAVEE/
+ravdess/
+crema-d/
+savee/
+
+# Large model / feature artifacts
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+
+# Experiment/runtime files
+*.log
+logs/
+wandb/
+mlruns/
+
+# OS files
+Thumbs.db
+.DS_Store

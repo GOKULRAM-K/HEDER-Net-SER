@@ -1,0 +1,30 @@
+{
+  "accuracy": 0.6956018518518519,
+  "balanced_accuracy": 0.6985908467389949,
+  "macro_f1": 0.6968769179429072,
+  "best_validation_macro_f1": 0.7343846109756318,
+  "best_epoch": 34,
+  "test_samples": 1728,
+  "representation_shape": [
+    1728,
+    128
+  ],
+  "anger_precision": 0.843065693430657,
+  "anger_recall": 0.7777777777777778,
+  "anger_f1": 0.809106830122592,
+  "disgust_precision": 0.6605504587155964,
+  "disgust_recall": 0.7272727272727273,
+  "disgust_f1": 0.6923076923076923,
+  "fear_precision": 0.6012084592145015,
+  "fear_recall": 0.67003367003367,
+  "fear_f1": 0.6337579617834395,
+  "happiness_precision": 0.7591240875912408,
+  "happiness_recall": 0.7003367003367004,
+  "happiness_f1": 0.7285464098073555,
+  "sadness_precision": 0.6126482213438735,
+  "sadness_recall": 0.5218855218855218,
+  "sadness_f1": 0.5636363636363636,
+  "neutral_precision": 0.7174721189591078,
+  "neutral_recall": 0.7942386831275721,
+  "neutral_f1": 0.75390625
+}

@@ -1,0 +1,19 @@
+{
+  "status": "GATE_COMPLETE",
+  "phase": "Phase 3 \u2014 Information Diagnosis",
+  "representation_valid": true,
+  "representation_frozen": true,
+  "representation_sha256": "c125ac3550f36b1a062ea417a0e3db8433f30ef121cc09e2a73aa54cdfdb9230",
+  "representation_shape": [
+    8498,
+    768
+  ],
+  "statistics_corrected": true,
+  "information_diagnosis_available": true,
+  "probe_fold_instability_detected": true,
+  "publication_grade_probe_evidence": false,
+  "phase_3_state": "PROVISIONALLY_COMPLETE",
+  "phase_4_authorized": false,
+  "blocking_reason": "Information probes require numerically stable re-evaluation before their quantitative results can serve as final scientific evidence.",
+  "required_next_action": "Rerun emotion, speaker, and content probes with a numerically stable procedure using the unchanged frozen representation."
+}

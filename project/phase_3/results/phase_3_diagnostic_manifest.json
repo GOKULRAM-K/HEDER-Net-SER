@@ -1,0 +1,42 @@
+{
+  "status": "COMPLETE",
+  "phase": "Phase 3 \u2014 Information Diagnosis",
+  "representation": {
+    "feature_file": "E:\\Privates\\Project-1\\New\\project\\phase_3\\features\\hubert_base_ls960_mean_pool.npy",
+    "metadata_file": "E:\\Privates\\Project-1\\New\\project\\phase_3\\features\\hubert_base_ls960_feature_metadata.csv",
+    "shape": [
+      8498,
+      768
+    ],
+    "dtype": "float32",
+    "finite_all": true,
+    "sha256": "c125ac3550f36b1a062ea417a0e3db8433f30ef121cc09e2a73aa54cdfdb9230"
+  },
+  "dataset": {
+    "utterances": 8498,
+    "emotion_classes": 6,
+    "speaker_classes": 115,
+    "content_classes": 14,
+    "datasets": [
+      "CREMA-D",
+      "RAVDESS"
+    ]
+  },
+  "validated_artifacts": {
+    "experimental_protocol": "phase_3_experimental_protocol.json",
+    "information_diagnosis": "phase_3_step_11_information_diagnosis_summary.json",
+    "representation_statistics": "phase_3_step_12_representation_statistics.json",
+    "emotion_statistics": "phase_3_step_13_emotion_statistics.json",
+    "speaker_statistics": "phase_3_step_14_speaker_statistics.json",
+    "content_statistics": "phase_3_step_15_content_statistics.json",
+    "dataset_statistics": "phase_3_step_16_dataset_statistics.json"
+  },
+  "scientific_state": {
+    "representation_numerically_valid": true,
+    "information_diagnosis_completed": true,
+    "probe_fold_instability_detected": true,
+    "probe_results_publication_grade": false,
+    "phase_4_authorization": false,
+    "required_before_phase_4": "Stabilize and rerun the information probes using a numerically stable evaluation procedure while reusing the frozen representation."
+  }
+}

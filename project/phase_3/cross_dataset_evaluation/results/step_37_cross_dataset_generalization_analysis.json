@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "directions": 2,
+  "emotion_classes": 6,
+  "total_direction_emotion_comparisons": 12,
+  "positive_learned_improvements": 12,
+  "positive_improvement_fraction": 1.0,
+  "mean_hubert_macro_f1": 0.29213816914954216,
+  "mean_learned_macro_f1": 0.8100729470759286,
+  "mean_macro_f1_absolute_improvement": 0.5179347779263863,
+  "mean_macro_f1_relative_improvement_percent": 177.29103301844188,
+  "interpretation_boundary": "Per-emotion analysis describes consistency of cross-dataset gains but does not constitute independent statistical inference because only two dataset directions are available."
+}

@@ -1,0 +1,67 @@
+{
+  "project_name": "Project-1",
+  "phase": "Phase 3 \u2014 Information Diagnosis",
+  "datasets": [
+    "RAVDESS",
+    "CREMA-D"
+  ],
+  "harmonized_utterances": 8498,
+  "emotions": [
+    "anger",
+    "disgust",
+    "fear",
+    "happiness",
+    "sadness",
+    "neutral"
+  ],
+  "purpose": "Diagnose emotion, speaker, and linguistic-content information encoded by pretrained speech representations.",
+  "phase_2_summary": {
+    "project_name": "Project-1",
+    "phase": "Phase 2",
+    "datasets": [
+      "RAVDESS",
+      "CREMA-D"
+    ],
+    "canonical_recordings": {
+      "RAVDESS": 1440,
+      "CREMA-D": 7442,
+      "total": 8882
+    },
+    "excluded_ravdess_recordings": {
+      "calm": 192,
+      "surprise": 192,
+      "total": 384
+    },
+    "harmonized_recordings": {
+      "RAVDESS": 1056,
+      "CREMA-D": 7442,
+      "total": 8498
+    },
+    "primary_emotions": [
+      "anger",
+      "disgust",
+      "fear",
+      "happiness",
+      "sadness",
+      "neutral"
+    ],
+    "emotion_to_id": {
+      "anger": 0,
+      "disgust": 1,
+      "fear": 2,
+      "happiness": 3,
+      "sadness": 4,
+      "neutral": 5
+    },
+    "speaker_counts": {
+      "RAVDESS": 24,
+      "CREMA-D": 91
+    },
+    "content_counts": {
+      "RAVDESS": 2,
+      "CREMA-D": 12
+    },
+    "raw_data_modified": false
+  },
+  "raw_data_modified": false
+}

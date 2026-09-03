@@ -1,0 +1,17 @@
+{
+  "project_name": "Project-1",
+  "dataset_names": [
+    "RAVDESS",
+    "CREMA-D"
+  ],
+  "dataset_counts": {
+    "RAVDESS": 2880,
+    "CREMA-D": 7442
+  },
+  "total_audio_files_detected": 10322,
+  "raw_data_modified": false,
+  "excluded_datasets": [
+    "SAVEE",
+    "TESS"
+  ]
+}

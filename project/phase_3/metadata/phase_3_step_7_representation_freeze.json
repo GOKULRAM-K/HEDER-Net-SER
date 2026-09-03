@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "utterances": 8498,
+  "feature_dimension": 768,
+  "dtype": "float32",
+  "model": "facebook/hubert-base-ls960",
+  "pooling": "mean",
+  "alignment_verified": true,
+  "required_diagnostic_fields_verified": [
+    "emotion_id",
+    "speaker_id",
+    "content_id",
+    "dataset"
+  ],
+  "representation_sha256": "c125ac3550f36b1a062ea417a0e3db8433f30ef121cc09e2a73aa54cdfdb9230",
+  "feature_matrix_path": "E:\\Privates\\Project-1\\New\\project\\phase_3\\features\\hubert_base_ls960_mean_pool.npy",
+  "feature_metadata_path": "E:\\Privates\\Project-1\\New\\project\\phase_3\\features\\hubert_base_ls960_feature_metadata.csv",
+  "source_metadata_path": "E:\\Privates\\Project-1\\New\\project\\metadata\\master_metadata_harmonized.csv",
+  "frozen_for_phase_3_and_phase_4": true
+}

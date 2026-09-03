@@ -1,0 +1,77 @@
+{
+  "status": "complete",
+  "content_count": 14,
+  "statistics": {
+    "CREMAD_sentence_DFA": {
+      "count": 546,
+      "mean_l2_norm": 5.8551736284835645,
+      "std_l2_norm": 0.4618903156244851
+    },
+    "CREMAD_sentence_IEO": {
+      "count": 1456,
+      "mean_l2_norm": 5.982515059261709,
+      "std_l2_norm": 0.5277336133359931
+    },
+    "CREMAD_sentence_IOM": {
+      "count": 546,
+      "mean_l2_norm": 5.729187888758791,
+      "std_l2_norm": 0.4323929871281549
+    },
+    "CREMAD_sentence_ITH": {
+      "count": 540,
+      "mean_l2_norm": 5.203052996640269,
+      "std_l2_norm": 0.35595986257039225
+    },
+    "CREMAD_sentence_ITS": {
+      "count": 545,
+      "mean_l2_norm": 5.38417785525668,
+      "std_l2_norm": 0.37213496244061495
+    },
+    "CREMAD_sentence_IWL": {
+      "count": 546,
+      "mean_l2_norm": 5.424326710609248,
+      "std_l2_norm": 0.36702806526345566
+    },
+    "CREMAD_sentence_IWW": {
+      "count": 546,
+      "mean_l2_norm": 5.659500969745145,
+      "std_l2_norm": 0.4011601436301804
+    },
+    "CREMAD_sentence_MTI": {
+      "count": 540,
+      "mean_l2_norm": 5.291495750696386,
+      "std_l2_norm": 0.4226047365952757
+    },
+    "CREMAD_sentence_TAI": {
+      "count": 546,
+      "mean_l2_norm": 5.464152229918113,
+      "std_l2_norm": 0.395570470475728
+    },
+    "CREMAD_sentence_TIE": {
+      "count": 545,
+      "mean_l2_norm": 5.455888330857596,
+      "std_l2_norm": 0.3822804661256195
+    },
+    "CREMAD_sentence_TSI": {
+      "count": 546,
+      "mean_l2_norm": 5.759461105605873,
+      "std_l2_norm": 0.4157164803076624
+    },
+    "CREMAD_sentence_WSI": {
+      "count": 540,
+      "mean_l2_norm": 5.302829642684942,
+      "std_l2_norm": 0.34119260605200336
+    },
+    "RAVDESS_statement_01": {
+      "count": 528,
+      "mean_l2_norm": 5.54711554573182,
+      "std_l2_norm": 0.3802970619211343
+    },
+    "RAVDESS_statement_02": {
+      "count": 528,
+      "mean_l2_norm": 5.589914436499394,
+      "std_l2_norm": 0.38966693674225983
+    }
+  },
+  "computation_dtype": "float64"
+}

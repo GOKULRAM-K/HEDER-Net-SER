@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "phase": 3,
+  "representation": "facebook/hubert-base-ls960",
+  "feature_shape": [
+    8498,
+    768
+  ],
+  "diagnostic_artifacts": {
+    "representation": true,
+    "feature_metadata": true,
+    "emotion_probe": true,
+    "speaker_probe": true,
+    "content_probe": true,
+    "diagnosis": true,
+    "representation_statistics": true,
+    "emotion_statistics": true,
+    "speaker_statistics": true,
+    "content_statistics": true,
+    "dataset_statistics": true
+  },
+  "next_phase": "Phase 4 \u2014 Disentangled Representation Learning"
+}

@@ -1,0 +1,870 @@
+{
+  "summary": [
+    {
+      "representation": "FULL",
+      "target": "emotion",
+      "accuracy_mean": 0.8540833015960946,
+      "balanced_accuracy_mean": 0.8555590306849687,
+      "macro_f1_mean": 0.8553684863452131,
+      "macro_f1_std": 0.007722646858029352
+    },
+    {
+      "representation": "FULL",
+      "target": "speaker",
+      "accuracy_mean": 0.28218377592355365,
+      "balanced_accuracy_mean": 0.3053013640238705,
+      "macro_f1_mean": 0.2984296262680963,
+      "macro_f1_std": 0.009242608694813656
+    },
+    {
+      "representation": "FULL",
+      "target": "content",
+      "accuracy_mean": 0.878914586434927,
+      "balanced_accuracy_mean": 0.8708930441340181,
+      "macro_f1_mean": 0.8719677090738249,
+      "macro_f1_std": 0.01000356418653631
+    },
+    {
+      "representation": "NO_SPEAKER",
+      "target": "emotion",
+      "accuracy_mean": 0.8277232974414016,
+      "balanced_accuracy_mean": 0.8296934562270518,
+      "macro_f1_mean": 0.8292355519271638,
+      "macro_f1_std": 0.0047942531942560835
+    },
+    {
+      "representation": "NO_SPEAKER",
+      "target": "speaker",
+      "accuracy_mean": 0.28195118235640343,
+      "balanced_accuracy_mean": 0.3039325092355783,
+      "macro_f1_mean": 0.29665509344628493,
+      "macro_f1_std": 0.013593936966815332
+    },
+    {
+      "representation": "NO_SPEAKER",
+      "target": "content",
+      "accuracy_mean": 0.8589087006197417,
+      "balanced_accuracy_mean": 0.8478982859517508,
+      "macro_f1_mean": 0.8492525366312174,
+      "macro_f1_std": 0.008440176110397454
+    },
+    {
+      "representation": "NO_CONTENT",
+      "target": "emotion",
+      "accuracy_mean": 0.8485527126683516,
+      "balanced_accuracy_mean": 0.8502062244474462,
+      "macro_f1_mean": 0.8500285315244931,
+      "macro_f1_std": 0.005998377304557675
+    },
+    {
+      "representation": "NO_CONTENT",
+      "target": "speaker",
+      "accuracy_mean": 0.28159727175154936,
+      "balanced_accuracy_mean": 0.30696263142938335,
+      "macro_f1_mean": 0.3014792506053475,
+      "macro_f1_std": 0.01028876463913236
+    },
+    {
+      "representation": "NO_CONTENT",
+      "target": "content",
+      "accuracy_mean": 0.8737353460513104,
+      "balanced_accuracy_mean": 0.8632946907206767,
+      "macro_f1_mean": 0.8640037536189011,
+      "macro_f1_std": 0.007614488493757444
+    },
+    {
+      "representation": "NO_CONTRASTIVE",
+      "target": "emotion",
+      "accuracy_mean": 0.8277248208288613,
+      "balanced_accuracy_mean": 0.8292668151724584,
+      "macro_f1_mean": 0.8291998554885254,
+      "macro_f1_std": 0.003423252982520816
+    },
+    {
+      "representation": "NO_CONTRASTIVE",
+      "target": "speaker",
+      "accuracy_mean": 0.2847750579925908,
+      "balanced_accuracy_mean": 0.3099053708439897,
+      "macro_f1_mean": 0.30285624394168265,
+      "macro_f1_std": 0.009865946911056337
+    },
+    {
+      "representation": "NO_CONTRASTIVE",
+      "target": "content",
+      "accuracy_mean": 0.8819729252501471,
+      "balanced_accuracy_mean": 0.872718899299336,
+      "macro_f1_mean": 0.8730592416571683,
+      "macro_f1_std": 0.011271776021722312
+    },
+    {
+      "representation": "EMOTION_ONLY",
+      "target": "emotion",
+      "accuracy_mean": 0.8221934702073884,
+      "balanced_accuracy_mean": 0.8241510361825487,
+      "macro_f1_mean": 0.8238451939449665,
+      "macro_f1_std": 0.003474756270408952
+    },
+    {
+      "representation": "EMOTION_ONLY",
+      "target": "speaker",
+      "accuracy_mean": 0.2570049510092442,
+      "balanced_accuracy_mean": 0.2807875816993465,
+      "macro_f1_mean": 0.2739102490588364,
+      "macro_f1_std": 0.014005428348714384
+    },
+    {
+      "representation": "EMOTION_ONLY",
+      "target": "content",
+      "accuracy_mean": 0.8564374199356022,
+      "balanced_accuracy_mean": 0.8436609613107816,
+      "macro_f1_mean": 0.8452284073019675,
+      "macro_f1_std": 0.00896396997843384
+    },
+    {
+      "representation": "HUBERT_768D",
+      "target": "emotion",
+      "accuracy_mean": 0.7064021050444899,
+      "balanced_accuracy_mean": 0.709241372400397,
+      "macro_f1_mean": 0.7083383029949143,
+      "macro_f1_std": 0.0067308902207383215
+    },
+    {
+      "representation": "HUBERT_768D",
+      "target": "speaker",
+      "accuracy_mean": 0.8537311221133539,
+      "balanced_accuracy_mean": 0.8649541062801932,
+      "macro_f1_mean": 0.8642659429944862,
+      "macro_f1_std": 0.012166089582263796
+    },
+    {
+      "representation": "HUBERT_768D",
+      "target": "content",
+      "accuracy_mean": 0.9985878890696951,
+      "balanced_accuracy_mean": 0.998498057301379,
+      "macro_f1_mean": 0.9986179607227704,
+      "macro_f1_std": 0.0010148279084729861
+    }
+  ],
+  "fold_results": [
+    {
+      "representation": "FULL",
+      "target": "emotion",
+      "fold": 1,
+      "accuracy": 0.8570588235294118,
+      "balanced_accuracy": 0.8579392715960904,
+      "macro_f1": 0.8587843709287428
+    },
+    {
+      "representation": "FULL",
+      "target": "emotion",
+      "fold": 2,
+      "accuracy": 0.8441176470588235,
+      "balanced_accuracy": 0.845728928976795,
+      "macro_f1": 0.8446142360171046
+    },
+    {
+      "representation": "FULL",
+      "target": "emotion",
+      "fold": 3,
+      "accuracy": 0.8611764705882353,
+      "balanced_accuracy": 0.862388574473294,
+      "macro_f1": 0.8628721880198675
+    },
+    {
+      "representation": "FULL",
+      "target": "emotion",
+      "fold": 4,
+      "accuracy": 0.8487345497351383,
+      "balanced_accuracy": 0.8500910494939977,
+      "macro_f1": 0.8500457934011983
+    },
+    {
+      "representation": "FULL",
+      "target": "emotion",
+      "fold": 5,
+      "accuracy": 0.859329017068864,
+      "balanced_accuracy": 0.8616473288846662,
+      "macro_f1": 0.8605258433591524
+    },
+    {
+      "representation": "FULL",
+      "target": "speaker",
+      "fold": 1,
+      "accuracy": 0.2747058823529412,
+      "balanced_accuracy": 0.29240693378800797,
+      "macro_f1": 0.2888807314404933
+    },
+    {
+      "representation": "FULL",
+      "target": "speaker",
+      "fold": 2,
+      "accuracy": 0.2752941176470588,
+      "balanced_accuracy": 0.3020467462347258,
+      "macro_f1": 0.2990619912932246
+    },
+    {
+      "representation": "FULL",
+      "target": "speaker",
+      "fold": 3,
+      "accuracy": 0.2988235294117647,
+      "balanced_accuracy": 0.32052784882068774,
+      "macro_f1": 0.31226651367833536
+    },
+    {
+      "representation": "FULL",
+      "target": "speaker",
+      "fold": 4,
+      "accuracy": 0.2831077104178929,
+      "balanced_accuracy": 0.30931798806479116,
+      "macro_f1": 0.30079425685373296
+    },
+    {
+      "representation": "FULL",
+      "target": "speaker",
+      "fold": 5,
+      "accuracy": 0.27898763978811064,
+      "balanced_accuracy": 0.30220730321113953,
+      "macro_f1": 0.29114463807469537
+    },
+    {
+      "representation": "FULL",
+      "target": "content",
+      "fold": 1,
+      "accuracy": 0.88,
+      "balanced_accuracy": 0.8719298662485206,
+      "macro_f1": 0.872342155045476
+    },
+    {
+      "representation": "FULL",
+      "target": "content",
+      "fold": 2,
+      "accuracy": 0.8635294117647059,
+      "balanced_accuracy": 0.8563178191752208,
+      "macro_f1": 0.8564242379887386
+    },
+    {
+      "representation": "FULL",
+      "target": "content",
+      "fold": 3,
+      "accuracy": 0.8770588235294118,
+      "balanced_accuracy": 0.8675383015868026,
+      "macro_f1": 0.8696494960607751
+    },
+    {
+      "representation": "FULL",
+      "target": "content",
+      "fold": 4,
+      "accuracy": 0.886992348440259,
+      "balanced_accuracy": 0.8793668468404352,
+      "macro_f1": 0.8803441617184442
+    },
+    {
+      "representation": "FULL",
+      "target": "content",
+      "fold": 5,
+      "accuracy": 0.886992348440259,
+      "balanced_accuracy": 0.8793123868191114,
+      "macro_f1": 0.8810784945556911
+    },
+    {
+      "representation": "NO_SPEAKER",
+      "target": "emotion",
+      "fold": 1,
+      "accuracy": 0.8288235294117647,
+      "balanced_accuracy": 0.8307251190343972,
+      "macro_f1": 0.8307338883605238
+    },
+    {
+      "representation": "NO_SPEAKER",
+      "target": "emotion",
+      "fold": 2,
+      "accuracy": 0.8264705882352941,
+      "balanced_accuracy": 0.8276901191833361,
+      "macro_f1": 0.827212959320215
+    },
+    {
+      "representation": "NO_SPEAKER",
+      "target": "emotion",
+      "fold": 3,
+      "accuracy": 0.8352941176470589,
+      "balanced_accuracy": 0.8373464967698014,
+      "macro_f1": 0.8369027327496806
+    },
+    {
+      "representation": "NO_SPEAKER",
+      "target": "emotion",
+      "fold": 4,
+      "accuracy": 0.8234255444379046,
+      "balanced_accuracy": 0.8257532384379426,
+      "macro_f1": 0.8248556300161964
+    },
+    {
+      "representation": "NO_SPEAKER",
+      "target": "emotion",
+      "fold": 5,
+      "accuracy": 0.8246027074749853,
+      "balanced_accuracy": 0.8269523077097817,
+      "macro_f1": 0.826472549189203
+    },
+    {
+      "representation": "NO_SPEAKER",
+      "target": "speaker",
+      "fold": 1,
+      "accuracy": 0.2752941176470588,
+      "balanced_accuracy": 0.2913000852514919,
+      "macro_f1": 0.2851129192601494
+    },
+    {
+      "representation": "NO_SPEAKER",
+      "target": "speaker",
+      "fold": 2,
+      "accuracy": 0.2635294117647059,
+      "balanced_accuracy": 0.28820687695368,
+      "macro_f1": 0.2804898115180995
+    },
+    {
+      "representation": "NO_SPEAKER",
+      "target": "speaker",
+      "fold": 3,
+      "accuracy": 0.2858823529411765,
+      "balanced_accuracy": 0.30613739698778064,
+      "macro_f1": 0.2988051191557467
+    },
+    {
+      "representation": "NO_SPEAKER",
+      "target": "speaker",
+      "fold": 4,
+      "accuracy": 0.290759270158917,
+      "balanced_accuracy": 0.31613739698778065,
+      "macro_f1": 0.3068426091900441
+    },
+    {
+      "representation": "NO_SPEAKER",
+      "target": "speaker",
+      "fold": 5,
+      "accuracy": 0.2942907592701589,
+      "balanced_accuracy": 0.31788078999715824,
+      "macro_f1": 0.31202500810738487
+    },
+    {
+      "representation": "NO_SPEAKER",
+      "target": "content",
+      "fold": 1,
+      "accuracy": 0.85,
+      "balanced_accuracy": 0.8363412558357765,
+      "macro_f1": 0.839034585083751
+    },
+    {
+      "representation": "NO_SPEAKER",
+      "target": "content",
+      "fold": 2,
+      "accuracy": 0.8570588235294118,
+      "balanced_accuracy": 0.8456053128767447,
+      "macro_f1": 0.8464683089532737
+    },
+    {
+      "representation": "NO_SPEAKER",
+      "target": "content",
+      "fold": 3,
+      "accuracy": 0.8635294117647059,
+      "balanced_accuracy": 0.852694446720321,
+      "macro_f1": 0.8543668228568749
+    },
+    {
+      "representation": "NO_SPEAKER",
+      "target": "content",
+      "fold": 4,
+      "accuracy": 0.8687463213655091,
+      "balanced_accuracy": 0.858689873900795,
+      "macro_f1": 0.8607965647728714
+    },
+    {
+      "representation": "NO_SPEAKER",
+      "target": "content",
+      "fold": 5,
+      "accuracy": 0.8552089464390819,
+      "balanced_accuracy": 0.8461605404251168,
+      "macro_f1": 0.8455964014893159
+    },
+    {
+      "representation": "NO_CONTENT",
+      "target": "emotion",
+      "fold": 1,
+      "accuracy": 0.8494117647058823,
+      "balanced_accuracy": 0.8508055259814861,
+      "macro_f1": 0.8511614380304334
+    },
+    {
+      "representation": "NO_CONTENT",
+      "target": "emotion",
+      "fold": 2,
+      "accuracy": 0.84,
+      "balanced_accuracy": 0.8409192630201033,
+      "macro_f1": 0.8408574612883136
+    },
+    {
+      "representation": "NO_CONTENT",
+      "target": "emotion",
+      "fold": 3,
+      "accuracy": 0.8552941176470589,
+      "balanced_accuracy": 0.8569691056676411,
+      "macro_f1": 0.8572629551907841
+    },
+    {
+      "representation": "NO_CONTENT",
+      "target": "emotion",
+      "fold": 4,
+      "accuracy": 0.8475573866980577,
+      "balanced_accuracy": 0.8491024677925952,
+      "macro_f1": 0.8487171838390415
+    },
+    {
+      "representation": "NO_CONTENT",
+      "target": "emotion",
+      "fold": 5,
+      "accuracy": 0.8505002942907592,
+      "balanced_accuracy": 0.8532347597754061,
+      "macro_f1": 0.8521436192738928
+    },
+    {
+      "representation": "NO_CONTENT",
+      "target": "speaker",
+      "fold": 1,
+      "accuracy": 0.26588235294117646,
+      "balanced_accuracy": 0.28727905655015634,
+      "macro_f1": 0.2842217640677531
+    },
+    {
+      "representation": "NO_CONTENT",
+      "target": "speaker",
+      "fold": 2,
+      "accuracy": 0.2811764705882353,
+      "balanced_accuracy": 0.3086885478829213,
+      "macro_f1": 0.3052281227207898
+    },
+    {
+      "representation": "NO_CONTENT",
+      "target": "speaker",
+      "fold": 3,
+      "accuracy": 0.28411764705882353,
+      "balanced_accuracy": 0.3071660983233873,
+      "macro_f1": 0.30233365502405096
+    },
+    {
+      "representation": "NO_CONTENT",
+      "target": "speaker",
+      "fold": 4,
+      "accuracy": 0.29487934078869926,
+      "balanced_accuracy": 0.3188256606990622,
+      "macro_f1": 0.31172842809163026
+    },
+    {
+      "representation": "NO_CONTENT",
+      "target": "speaker",
+      "fold": 5,
+      "accuracy": 0.28193054738081225,
+      "balanced_accuracy": 0.3128537936913896,
+      "macro_f1": 0.3038842831225132
+    },
+    {
+      "representation": "NO_CONTENT",
+      "target": "content",
+      "fold": 1,
+      "accuracy": 0.87,
+      "balanced_accuracy": 0.8574180208401142,
+      "macro_f1": 0.8587423550929448
+    },
+    {
+      "representation": "NO_CONTENT",
+      "target": "content",
+      "fold": 2,
+      "accuracy": 0.8652941176470588,
+      "balanced_accuracy": 0.8547469732563775,
+      "macro_f1": 0.8543588857530643
+    },
+    {
+      "representation": "NO_CONTENT",
+      "target": "content",
+      "fold": 3,
+      "accuracy": 0.8829411764705882,
+      "balanced_accuracy": 0.873482155377193,
+      "macro_f1": 0.8739383929346051
+    },
+    {
+      "representation": "NO_CONTENT",
+      "target": "content",
+      "fold": 4,
+      "accuracy": 0.8752207180694527,
+      "balanced_accuracy": 0.8647107743252936,
+      "macro_f1": 0.8667727219404927
+    },
+    {
+      "representation": "NO_CONTENT",
+      "target": "content",
+      "fold": 5,
+      "accuracy": 0.8752207180694527,
+      "balanced_accuracy": 0.8661155298044052,
+      "macro_f1": 0.8662064123733982
+    },
+    {
+      "representation": "NO_CONTRASTIVE",
+      "target": "emotion",
+      "fold": 1,
+      "accuracy": 0.8288235294117647,
+      "balanced_accuracy": 0.8304777341613678,
+      "macro_f1": 0.8308710765414391
+    },
+    {
+      "representation": "NO_CONTRASTIVE",
+      "target": "emotion",
+      "fold": 2,
+      "accuracy": 0.8258823529411765,
+      "balanced_accuracy": 0.8269868843028861,
+      "macro_f1": 0.8268236302020352
+    },
+    {
+      "representation": "NO_CONTRASTIVE",
+      "target": "emotion",
+      "fold": 3,
+      "accuracy": 0.8229411764705883,
+      "balanced_accuracy": 0.8241778079863994,
+      "macro_f1": 0.8245589034589962
+    },
+    {
+      "representation": "NO_CONTRASTIVE",
+      "target": "emotion",
+      "fold": 4,
+      "accuracy": 0.8298999411418482,
+      "balanced_accuracy": 0.8306520683713815,
+      "macro_f1": 0.8307310898691463
+    },
+    {
+      "representation": "NO_CONTRASTIVE",
+      "target": "emotion",
+      "fold": 5,
+      "accuracy": 0.8310771041789288,
+      "balanced_accuracy": 0.834039581040257,
+      "macro_f1": 0.8330145773710099
+    },
+    {
+      "representation": "NO_CONTRASTIVE",
+      "target": "speaker",
+      "fold": 1,
+      "accuracy": 0.2752941176470588,
+      "balanced_accuracy": 0.2986906791702188,
+      "macro_f1": 0.29269131158957146
+    },
+    {
+      "representation": "NO_CONTRASTIVE",
+      "target": "speaker",
+      "fold": 2,
+      "accuracy": 0.2741176470588235,
+      "balanced_accuracy": 0.3000028417163967,
+      "macro_f1": 0.29619330461571863
+    },
+    {
+      "representation": "NO_CONTRASTIVE",
+      "target": "speaker",
+      "fold": 3,
+      "accuracy": 0.28647058823529414,
+      "balanced_accuracy": 0.3094096334185848,
+      "macro_f1": 0.3031806339578379
+    },
+    {
+      "representation": "NO_CONTRASTIVE",
+      "target": "speaker",
+      "fold": 4,
+      "accuracy": 0.2972336668628605,
+      "balanced_accuracy": 0.32683006535947706,
+      "macro_f1": 0.3183653720868697
+    },
+    {
+      "representation": "NO_CONTRASTIVE",
+      "target": "speaker",
+      "fold": 5,
+      "accuracy": 0.290759270158917,
+      "balanced_accuracy": 0.3145936345552714,
+      "macro_f1": 0.3038505974584155
+    },
+    {
+      "representation": "NO_CONTRASTIVE",
+      "target": "content",
+      "fold": 1,
+      "accuracy": 0.8876470588235295,
+      "balanced_accuracy": 0.8774375254886311,
+      "macro_f1": 0.8789092966491164
+    },
+    {
+      "representation": "NO_CONTRASTIVE",
+      "target": "content",
+      "fold": 2,
+      "accuracy": 0.8829411764705882,
+      "balanced_accuracy": 0.8744166499387803,
+      "macro_f1": 0.8748303736699724
+    },
+    {
+      "representation": "NO_CONTRASTIVE",
+      "target": "content",
+      "fold": 3,
+      "accuracy": 0.8694117647058823,
+      "balanced_accuracy": 0.8589959476204768,
+      "macro_f1": 0.8580432669319695
+    },
+    {
+      "representation": "NO_CONTRASTIVE",
+      "target": "content",
+      "fold": 4,
+      "accuracy": 0.8758092995879929,
+      "balanced_accuracy": 0.864779306620754,
+      "macro_f1": 0.8663155927759586
+    },
+    {
+      "representation": "NO_CONTRASTIVE",
+      "target": "content",
+      "fold": 5,
+      "accuracy": 0.8940553266627428,
+      "balanced_accuracy": 0.887965066828038,
+      "macro_f1": 0.8871976782588245
+    },
+    {
+      "representation": "EMOTION_ONLY",
+      "target": "emotion",
+      "fold": 1,
+      "accuracy": 0.8170588235294117,
+      "balanced_accuracy": 0.8188109280905266,
+      "macro_f1": 0.8190474821653971
+    },
+    {
+      "representation": "EMOTION_ONLY",
+      "target": "emotion",
+      "fold": 2,
+      "accuracy": 0.8241176470588235,
+      "balanced_accuracy": 0.8263498088683282,
+      "macro_f1": 0.8251859259850648
+    },
+    {
+      "representation": "EMOTION_ONLY",
+      "target": "emotion",
+      "fold": 3,
+      "accuracy": 0.8252941176470588,
+      "balanced_accuracy": 0.8269946435918566,
+      "macro_f1": 0.8274543670721325
+    },
+    {
+      "representation": "EMOTION_ONLY",
+      "target": "emotion",
+      "fold": 4,
+      "accuracy": 0.8198940553266627,
+      "balanced_accuracy": 0.821651388735907,
+      "macro_f1": 0.8214841014353312
+    },
+    {
+      "representation": "EMOTION_ONLY",
+      "target": "emotion",
+      "fold": 5,
+      "accuracy": 0.8246027074749853,
+      "balanced_accuracy": 0.826948411626125,
+      "macro_f1": 0.8260540930669066
+    },
+    {
+      "representation": "EMOTION_ONLY",
+      "target": "speaker",
+      "fold": 1,
+      "accuracy": 0.2523529411764706,
+      "balanced_accuracy": 0.27597328786587105,
+      "macro_f1": 0.2690384705987485
+    },
+    {
+      "representation": "EMOTION_ONLY",
+      "target": "speaker",
+      "fold": 2,
+      "accuracy": 0.23588235294117646,
+      "balanced_accuracy": 0.2633624609263996,
+      "macro_f1": 0.2572457494348019
+    },
+    {
+      "representation": "EMOTION_ONLY",
+      "target": "speaker",
+      "fold": 3,
+      "accuracy": 0.25470588235294117,
+      "balanced_accuracy": 0.27476982097186703,
+      "macro_f1": 0.2685404700586492
+    },
+    {
+      "representation": "EMOTION_ONLY",
+      "target": "speaker",
+      "fold": 4,
+      "accuracy": 0.27486756915832844,
+      "balanced_accuracy": 0.30114094913327655,
+      "macro_f1": 0.29415907922469076
+    },
+    {
+      "representation": "EMOTION_ONLY",
+      "target": "speaker",
+      "fold": 5,
+      "accuracy": 0.2672160094173043,
+      "balanced_accuracy": 0.288691389599318,
+      "macro_f1": 0.2805674759772915
+    },
+    {
+      "representation": "EMOTION_ONLY",
+      "target": "content",
+      "fold": 1,
+      "accuracy": 0.8582352941176471,
+      "balanced_accuracy": 0.8438974153773243,
+      "macro_f1": 0.8464263920911314
+    },
+    {
+      "representation": "EMOTION_ONLY",
+      "target": "content",
+      "fold": 2,
+      "accuracy": 0.8429411764705882,
+      "balanced_accuracy": 0.8316572084439137,
+      "macro_f1": 0.8319728155187261
+    },
+    {
+      "representation": "EMOTION_ONLY",
+      "target": "content",
+      "fold": 3,
+      "accuracy": 0.8629411764705882,
+      "balanced_accuracy": 0.8505621351308429,
+      "macro_f1": 0.8520472939189526
+    },
+    {
+      "representation": "EMOTION_ONLY",
+      "target": "content",
+      "fold": 4,
+      "accuracy": 0.8646262507357269,
+      "balanced_accuracy": 0.850863612243429,
+      "macro_f1": 0.8543302762536419
+    },
+    {
+      "representation": "EMOTION_ONLY",
+      "target": "content",
+      "fold": 5,
+      "accuracy": 0.8534432018834609,
+      "balanced_accuracy": 0.8413244353583984,
+      "macro_f1": 0.8413652587273853
+    },
+    {
+      "representation": "HUBERT_768D",
+      "target": "emotion",
+      "fold": 1,
+      "accuracy": 0.7123529411764706,
+      "balanced_accuracy": 0.7144428199255121,
+      "macro_f1": 0.7141757630045161
+    },
+    {
+      "representation": "HUBERT_768D",
+      "target": "emotion",
+      "fold": 2,
+      "accuracy": 0.6994117647058824,
+      "balanced_accuracy": 0.7023610398473025,
+      "macro_f1": 0.7013001114606937
+    },
+    {
+      "representation": "HUBERT_768D",
+      "target": "emotion",
+      "fold": 3,
+      "accuracy": 0.7023529411764706,
+      "balanced_accuracy": 0.7059746163409706,
+      "macro_f1": 0.7047567234420905
+    },
+    {
+      "representation": "HUBERT_768D",
+      "target": "emotion",
+      "fold": 4,
+      "accuracy": 0.7033549146556798,
+      "balanced_accuracy": 0.7061412579939051,
+      "macro_f1": 0.7046736971651318
+    },
+    {
+      "representation": "HUBERT_768D",
+      "target": "emotion",
+      "fold": 5,
+      "accuracy": 0.7145379635079459,
+      "balanced_accuracy": 0.7172871278942949,
+      "macro_f1": 0.7167852199021395
+    },
+    {
+      "representation": "HUBERT_768D",
+      "target": "speaker",
+      "fold": 1,
+      "accuracy": 0.831764705882353,
+      "balanced_accuracy": 0.8447321682296107,
+      "macro_f1": 0.8432662157724592
+    },
+    {
+      "representation": "HUBERT_768D",
+      "target": "speaker",
+      "fold": 2,
+      "accuracy": 0.8594117647058823,
+      "balanced_accuracy": 0.871349104859335,
+      "macro_f1": 0.8711838479280627
+    },
+    {
+      "representation": "HUBERT_768D",
+      "target": "speaker",
+      "fold": 3,
+      "accuracy": 0.8629411764705882,
+      "balanced_accuracy": 0.8724531116794544,
+      "macro_f1": 0.8718188357270152
+    },
+    {
+      "representation": "HUBERT_768D",
+      "target": "speaker",
+      "fold": 4,
+      "accuracy": 0.8534432018834609,
+      "balanced_accuracy": 0.8652507814720092,
+      "macro_f1": 0.8640055431209359
+    },
+    {
+      "representation": "HUBERT_768D",
+      "target": "speaker",
+      "fold": 5,
+      "accuracy": 0.861094761624485,
+      "balanced_accuracy": 0.8709853651605569,
+      "macro_f1": 0.871055272423958
+    },
+    {
+      "representation": "HUBERT_768D",
+      "target": "content",
+      "fold": 1,
+      "accuracy": 0.9982352941176471,
+      "balanced_accuracy": 0.9984378573355212,
+      "macro_f1": 0.9986357077856463
+    },
+    {
+      "representation": "HUBERT_768D",
+      "target": "content",
+      "fold": 2,
+      "accuracy": 0.9976470588235294,
+      "balanced_accuracy": 0.9973597612522908,
+      "macro_f1": 0.9973509136159996
+    },
+    {
+      "representation": "HUBERT_768D",
+      "target": "content",
+      "fold": 3,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "representation": "HUBERT_768D",
+      "target": "content",
+      "fold": 4,
+      "accuracy": 0.998234255444379,
+      "balanced_accuracy": 0.9980033942298093,
+      "macro_f1": 0.9980061843815357
+    },
+    {
+      "representation": "HUBERT_768D",
+      "target": "content",
+      "fold": 5,
+      "accuracy": 0.9988228369629194,
+      "balanced_accuracy": 0.9986892736892737,
+      "macro_f1": 0.999096997830671
+    }
+  ]
+}

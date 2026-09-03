@@ -1,0 +1,47 @@
+[
+  {
+    "variant": "FULL",
+    "checkpoint_epoch": 34,
+    "validation_macro_f1": 0.7343846109756318,
+    "test_samples": 1728,
+    "test_accuracy": 0.6956018518518519,
+    "test_balanced_accuracy": 0.6985908467389949,
+    "test_macro_f1": 0.6968769179429072
+  },
+  {
+    "variant": "NO_SPEAKER",
+    "checkpoint_epoch": 21,
+    "validation_macro_f1": 0.7298711051568002,
+    "test_samples": 1728,
+    "test_accuracy": 0.7048611111111112,
+    "test_balanced_accuracy": 0.7085671530115975,
+    "test_macro_f1": 0.7060098516464949
+  },
+  {
+    "variant": "NO_CONTENT",
+    "checkpoint_epoch": 31,
+    "validation_macro_f1": 0.7318541898654308,
+    "test_samples": 1728,
+    "test_accuracy": 0.6990740740740741,
+    "test_balanced_accuracy": 0.7018331462775907,
+    "test_macro_f1": 0.701534404158452
+  },
+  {
+    "variant": "NO_CONTRASTIVE",
+    "checkpoint_epoch": 24,
+    "validation_macro_f1": 0.7312746402045082,
+    "test_samples": 1728,
+    "test_accuracy": 0.6956018518518519,
+    "test_balanced_accuracy": 0.6975932161117345,
+    "test_macro_f1": 0.6998118897887861
+  },
+  {
+    "variant": "EMOTION_ONLY",
+    "checkpoint_epoch": 21,
+    "validation_macro_f1": 0.731378051259381,
+    "test_samples": 1728,
+    "test_accuracy": 0.7077546296296297,
+    "test_balanced_accuracy": 0.7107494700087292,
+    "test_macro_f1": 0.7100152558793758
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "phase": "Phase 3 \u2014 Information Diagnosis",
+  "status": "FROZEN",
+  "completed_steps": "Steps 1\u201339",
+  "new_1_to_new_25": "Declared as official Steps 8\u201332 and already completed; no rerun performed.",
+  "artifact_audit": {
+    "required_artifacts_found": 13,
+    "missing_artifacts": [],
+    "feature_sha256_verified": true,
+    "mechanism_checkpoint_verified": true,
+    "step_32_freeze_evidence_detected": true,
+    "step_24_rerun": false
+  },
+  "frozen_input": {
+    "representation": "Mean-pooled frozen HuBERT",
+    "dimension": 768,
+    "samples": 8498,
+    "sha256": "c125ac3550f36b1a062ea417a0e3db8433f30ef121cc09e2a73aa54cdfdb9230"
+  },
+  "mechanism": {
+    "name": "Emotion-Discriminative Adversarial Disentanglement",
+    "learned_representation_dimension": 128,
+    "checkpoint": "E:\\Privates\\Project-1\\New\\project\\phase_3\\mechanism_development\\models\\new_13_best_mechanism_model.pt",
+    "best_epoch": 34,
+    "mechanism_freeze_artifact": "E:\\Privates\\Project-1\\New\\project\\phase_3\\mechanism_development\\metadata\\new_25_mechanism_freeze_and_evidence_audit.json"
+  },
+  "speaker_generalization": {
+    "test_speakers": 23,
+    "test_samples": 1728,
+    "accuracy": 0.6956018518518519,
+    "balanced_accuracy": 0.6985908467389949,
+    "macro_f1": 0.6968769179429072
+  },
+  "independent_probe_evidence": {
+    "hubert_emotion_macro_f1": 0.708338,
+    "learned_emotion_macro_f1": 0.855368,
+    "hubert_speaker_macro_f1": 0.864266,
+    "learned_speaker_macro_f1": 0.29843,
+    "hubert_content_macro_f1": 0.998618,
+    "learned_content_macro_f1": 0.871968
+  },
+  "cross_dataset_evidence": {
+    "ravdess_to_cremad": {
+      "hubert_macro_f1": 0.3339704751195802,
+      "learned_macro_f1": 0.7328989630598594,
+      "improvement": 0.39892848794027913
+    },
+    "cremad_to_ravdess": {
+      "hubert_macro_f1": 0.25030586317950415,
+      "learned_macro_f1": 0.8872469310919978,
+      "improvement": 0.6369410679124936
+    }
+  },
+  "cross_dataset_mean": {
+    "hubert_macro_f1": 0.29213816914954216,
+    "learned_macro_f1": 0.8100729470759286,
+    "absolute_improvement": 0.5179347779263863,
+    "relative_improvement_percent": 177.29103301844188
+  },
+  "cross_dataset_robustness": {
+    "direction_emotion_comparisons": 12,
+    "positive_comparisons": 12,
+    "positive_fraction": 1.0,
+    "mean_improvement": 0.5179347779263864,
+    "bootstrap_95_percent_ci": [
+      0.3984403146023362,
+      0.6388579438656234
+    ]
+  },
+  "ablation_statistical_evidence": {
+    "completed": true,
+    "step_24_rerun": false,
+    "interpretation": "Previously completed paired-fold descriptive statistical analysis retained as Phase-3 evidence."
+  },
+  "supported_claims": [
+    "The learned 128-dimensional representation substantially improves emotion recoverability relative to frozen HuBERT.",
+    "The learned representation substantially reduces linear speaker recoverability relative to frozen HuBERT.",
+    "The learned representation substantially reduces linear content recoverability relative to frozen HuBERT, while residual content information remains.",
+    "The complete objective provides the strongest emotion-probe performance among the evaluated mechanism variants.",
+    "The learned representation demonstrates strong bidirectional cross-dataset generalization relative to frozen HuBERT.",
+    "Cross-dataset Macro-F1 improvement is positive for all 12 evaluated direction-emotion comparisons."
+  ],
+  "unsupported_claims": [
+    "Complete removal of speaker information.",
+    "Complete removal of linguistic-content information.",
+    "Causal attribution of speaker suppression specifically to the speaker adversarial branch.",
+    "Causal attribution of content suppression specifically to the content adversarial branch.",
+    "Universal superiority on all unseen-speaker classification metrics.",
+    "Statistical significance based on treating the two dataset directions as independent replications."
+  ],
+  "phase_3_decision": "FROZEN \u2014 no further Phase-3 training, mechanism modification, feature re-extraction, or repetition of completed experiments."
+}

@@ -1,0 +1,20 @@
+{
+  "status": "complete",
+  "statistics": {
+    "CREMA-D": {
+      "count": 7442,
+      "mean_l2_norm": 5.597136053670104,
+      "std_l2_norm": 0.5011924496923544,
+      "maximum_l2_norm": 11.351263007190061,
+      "maximum_abs_value": 3.655815839767456
+    },
+    "RAVDESS": {
+      "count": 1056,
+      "mean_l2_norm": 5.568514991115607,
+      "std_l2_norm": 0.38560475192962207,
+      "maximum_l2_norm": 6.691451160051956,
+      "maximum_abs_value": 3.3675827980041504
+    }
+  },
+  "computation_dtype": "float64"
+}

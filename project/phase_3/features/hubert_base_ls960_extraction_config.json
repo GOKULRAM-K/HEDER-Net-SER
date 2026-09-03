@@ -1,0 +1,22 @@
+{
+  "model_name": "facebook/hubert-base-ls960",
+  "model_hidden_size": 768,
+  "model_layers": 12,
+  "sample_rate_hz": 16000,
+  "input_conversion": "mono",
+  "input_dtype": "float32",
+  "frame_representation": "last_hidden_state",
+  "frame_representation_shape": "[variable_frames, 768]",
+  "utterance_pooling": "mean_over_valid_ssl_frames",
+  "utterance_representation_shape": "[768]",
+  "representation_dtype": "float32",
+  "model_frozen": true,
+  "gradient_tracking": false,
+  "raw_audio_modified": false,
+  "extraction_scope": "8498 harmonized utterances",
+  "storage_format": "NumPy float32 matrix plus aligned metadata CSV",
+  "feature_matrix_filename": "hubert_base_ls960_mean_pool.npy",
+  "feature_metadata_filename": "hubert_base_ls960_feature_metadata.csv",
+  "extraction_config_filename": "hubert_base_ls960_extraction_config.json",
+  "reuse_policy": "Reuse frozen representations for all Phase 3 probes and Phase 4 experiments; do not re-extract unless the encoder or extraction protocol changes."
+}

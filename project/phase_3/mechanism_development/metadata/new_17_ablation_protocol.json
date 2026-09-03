@@ -1,0 +1,155 @@
+{
+  "study_name": "Controlled Ablation Study of Emotion-Discriminative Adversarial Disentanglement",
+  "purpose": "Determine whether the observed emotion enhancement and speaker/content information suppression are attributable to the proposed mechanism components rather than dimensionality reduction alone.",
+  "frozen_inputs": {
+    "hubert_features": "hubert_base_ls960_mean_pool.npy",
+    "feature_shape": [
+      8498,
+      768
+    ],
+    "feature_reextraction": false,
+    "dataset_samples": 8498,
+    "datasets": [
+      "RAVDESS",
+      "CREMA-D"
+    ],
+    "emotion_classes": 6,
+    "total_speakers": 115,
+    "content_classes": 14
+  },
+  "fixed_split": {
+    "metadata": "new_3_mechanism_split_metadata.csv",
+    "train_samples": 5080,
+    "validation_samples": 1690,
+    "test_samples": 1728,
+    "train_speakers": 69,
+    "validation_speakers": 23,
+    "test_speakers": 23,
+    "speaker_overlap_between_splits": 0,
+    "random_state": 42
+  },
+  "fixed_architecture": {
+    "input_dimension": 768,
+    "representation_dimension": 128,
+    "encoder": [
+      768,
+      512,
+      256,
+      128
+    ],
+    "hidden_activation": "GELU",
+    "normalization": "LayerNorm",
+    "dropout": 0.2,
+    "emotion_classifier": [
+      128,
+      64,
+      6
+    ],
+    "speaker_adversary": [
+      128,
+      64,
+      69
+    ],
+    "content_adversary": [
+      128,
+      64,
+      14
+    ]
+  },
+  "fixed_training": {
+    "batch_size": 64,
+    "maximum_epochs": 40,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "gradient_clipping": 1.0,
+    "early_stopping_patience": 7,
+    "checkpoint_selection": "highest validation Macro-F1",
+    "grl_maximum": 1.0,
+    "contrastive_temperature": 0.07,
+    "random_seed": 42
+  },
+  "variants": [
+    {
+      "id": "FULL",
+      "name": "Full Mechanism",
+      "emotion_weight": 1.0,
+      "contrastive_weight": 0.1,
+      "speaker_adversarial_weight": 0.1,
+      "content_adversarial_weight": 0.1,
+      "training_status": "ALREADY_TRAINED",
+      "checkpoint": "new_13_best_mechanism_model.pt"
+    },
+    {
+      "id": "NO_SPEAKER",
+      "name": "Without Speaker Adversarial Objective",
+      "emotion_weight": 1.0,
+      "contrastive_weight": 0.1,
+      "speaker_adversarial_weight": 0.0,
+      "content_adversarial_weight": 0.1,
+      "purpose": "Test whether speaker-information suppression depends on the speaker adversarial objective."
+    },
+    {
+      "id": "NO_CONTENT",
+      "name": "Without Content Adversarial Objective",
+      "emotion_weight": 1.0,
+      "contrastive_weight": 0.1,
+      "speaker_adversarial_weight": 0.1,
+      "content_adversarial_weight": 0.0,
+      "purpose": "Test whether content-information suppression depends on the content adversarial objective."
+    },
+    {
+      "id": "NO_CONTRASTIVE",
+      "name": "Without Supervised Contrastive Objective",
+      "emotion_weight": 1.0,
+      "contrastive_weight": 0.0,
+      "speaker_adversarial_weight": 0.1,
+      "content_adversarial_weight": 0.1,
+      "purpose": "Test whether supervised contrastive learning contributes to emotion-discriminative representation quality."
+    },
+    {
+      "id": "EMOTION_ONLY",
+      "name": "Emotion-Only Projection Baseline",
+      "emotion_weight": 1.0,
+      "contrastive_weight": 0.0,
+      "speaker_adversarial_weight": 0.0,
+      "content_adversarial_weight": 0.0,
+      "purpose": "Determine whether dimensionality reduction and emotion supervision alone explain the observed results."
+    }
+  ],
+  "evaluation_protocol": {
+    "primary_metrics": [
+      "emotion_accuracy",
+      "emotion_balanced_accuracy",
+      "emotion_macro_f1",
+      "speaker_probe_macro_f1",
+      "content_probe_macro_f1"
+    ],
+    "generalization_test": "speaker-disjoint held-out test set",
+    "representation_probe_protocol": "independent 5-fold stratified linear probes using the same protocol as NEW 15 and NEW 16",
+    "comparison_reference": "FULL mechanism and frozen HuBERT 768-D representation",
+    "required_outputs": [
+      "best checkpoint",
+      "training history",
+      "unseen-speaker test metrics",
+      "learned 128-D representations",
+      "independent emotion probe",
+      "independent speaker leakage probe",
+      "independent content leakage probe"
+    ]
+  },
+  "scientific_questions": [
+    "Does removing speaker adversarial learning increase recoverable speaker information?",
+    "Does removing content adversarial learning increase recoverable content information?",
+    "Does removing supervised contrastive learning reduce emotion-discriminative quality?",
+    "Does emotion-only projection reproduce the observed improvements, or are adversarial objectives necessary?",
+    "Does the full mechanism provide the best balance between emotion retention and speaker/content suppression?"
+  ],
+  "execution_policy": {
+    "full_mechanism_rerun": false,
+    "hubert_reextraction": false,
+    "existing_full_checkpoint_reuse": true,
+    "additional_training_variants": 4,
+    "run_only_after_protocol_approval": true
+  }
+}

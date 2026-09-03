@@ -1,0 +1,99 @@
+{
+  "phase": "Phase 3 \u2014 Information Diagnosis",
+  "objective": "Quantify emotion, speaker, and linguistic-content information encoded by pretrained speech representations.",
+  "dataset": {
+    "datasets": [
+      "RAVDESS",
+      "CREMA-D"
+    ],
+    "harmonized_utterances": 8498,
+    "emotions": [
+      "anger",
+      "disgust",
+      "fear",
+      "happiness",
+      "sadness",
+      "neutral"
+    ],
+    "ravdess_utterances": 1056,
+    "cremad_utterances": 7442,
+    "unique_speakers_total": 115,
+    "unique_contents_total": 14
+  },
+  "emotion_probe": {
+    "purpose": "Measure emotion information while testing generalization to speakers not used for training.",
+    "split_unit": "speaker",
+    "method": "StratifiedGroupKFold",
+    "folds": 5,
+    "train_folds": [
+      0,
+      1,
+      2
+    ],
+    "validation_fold": 3,
+    "test_fold": 4,
+    "group_column": "speaker_id",
+    "stratification_target": "emotion_id",
+    "speaker_overlap_allowed": false,
+    "content_overlap_allowed": true,
+    "primary_metric": "macro_f1",
+    "secondary_metrics": [
+      "accuracy",
+      "balanced_accuracy"
+    ]
+  },
+  "speaker_probe": {
+    "purpose": "Measure how much speaker identity information remains encoded in the representation.",
+    "split_unit": "utterance",
+    "grouping_requirement": "Speaker identities must occur in both train and test; utterances must be disjoint.",
+    "speaker_identity_overlap_required": true,
+    "utterance_overlap_allowed": false,
+    "primary_metric": "macro_f1",
+    "secondary_metrics": [
+      "accuracy",
+      "balanced_accuracy"
+    ]
+  },
+  "content_probe": {
+    "purpose": "Measure how much linguistic-content information remains encoded in the representation.",
+    "split_unit": "utterance",
+    "grouping_requirement": "Content identities must occur in both train and test; utterances must be disjoint.",
+    "content_identity_overlap_required": true,
+    "utterance_overlap_allowed": false,
+    "primary_metric": "macro_f1",
+    "secondary_metrics": [
+      "accuracy",
+      "balanced_accuracy"
+    ]
+  },
+  "cross_dataset": {
+    "purpose": "Measure transfer of the representation across independently constructed speech-emotion datasets.",
+    "directions": [
+      {
+        "train_dataset": "RAVDESS",
+        "test_dataset": "CREMA-D"
+      },
+      {
+        "train_dataset": "CREMA-D",
+        "test_dataset": "RAVDESS"
+      }
+    ],
+    "speaker_overlap_possible": false,
+    "primary_metric": "macro_f1",
+    "secondary_metrics": [
+      "accuracy",
+      "balanced_accuracy"
+    ]
+  },
+  "general_rules": {
+    "raw_audio_modified": false,
+    "raw_metadata_modified": false,
+    "test_labels_used_for_training": false,
+    "test_utterances_used_for_model_selection": false,
+    "representation_extraction_is_frozen_before_probing": true,
+    "all_random_seeds_must_be_recorded": true,
+    "all_predictions_must_be_saved": true,
+    "all_experiment_configurations_must_be_saved": true
+  },
+  "phase_3_success_condition": "Establish a reproducible baseline representation and quantitatively determine whether emotion, speaker identity, and linguistic content are encoded within it."
+}

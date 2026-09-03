@@ -1,0 +1,133 @@
+{
+  "full_vs_ablation": [
+    {
+      "comparison": "FULL_vs_NO_SPEAKER",
+      "target": "emotion",
+      "full_macro_f1": 0.8553684863452131,
+      "ablation_macro_f1": 0.8292355519271638,
+      "full_minus_ablation": 0.026132934418049314,
+      "relative_change_percent": 3.151448868456705
+    },
+    {
+      "comparison": "FULL_vs_NO_SPEAKER",
+      "target": "speaker",
+      "full_macro_f1": 0.2984296262680963,
+      "ablation_macro_f1": 0.2966550934462849,
+      "full_minus_ablation": 0.0017745328218114476,
+      "relative_change_percent": 0.5981804664792519
+    },
+    {
+      "comparison": "FULL_vs_NO_SPEAKER",
+      "target": "content",
+      "full_macro_f1": 0.8719677090738249,
+      "ablation_macro_f1": 0.8492525366312174,
+      "full_minus_ablation": 0.022715172442607567,
+      "relative_change_percent": 2.674725298167875
+    },
+    {
+      "comparison": "FULL_vs_NO_CONTENT",
+      "target": "emotion",
+      "full_macro_f1": 0.8553684863452131,
+      "ablation_macro_f1": 0.8500285315244931,
+      "full_minus_ablation": 0.005339954820720028,
+      "relative_change_percent": 0.6282088921348353
+    },
+    {
+      "comparison": "FULL_vs_NO_CONTENT",
+      "target": "speaker",
+      "full_macro_f1": 0.2984296262680963,
+      "ablation_macro_f1": 0.3014792506053475,
+      "full_minus_ablation": -0.0030496243372512,
+      "relative_change_percent": -1.011553641296303
+    },
+    {
+      "comparison": "FULL_vs_NO_CONTENT",
+      "target": "content",
+      "full_macro_f1": 0.8719677090738249,
+      "ablation_macro_f1": 0.8640037536189011,
+      "full_minus_ablation": 0.007963955454923788,
+      "relative_change_percent": 0.9217500990668805
+    },
+    {
+      "comparison": "FULL_vs_NO_CONTRASTIVE",
+      "target": "emotion",
+      "full_macro_f1": 0.8553684863452131,
+      "ablation_macro_f1": 0.8291998554885254,
+      "full_minus_ablation": 0.026168630856687747,
+      "relative_change_percent": 3.155889461807784
+    },
+    {
+      "comparison": "FULL_vs_NO_CONTRASTIVE",
+      "target": "speaker",
+      "full_macro_f1": 0.2984296262680963,
+      "ablation_macro_f1": 0.3028562439416826,
+      "full_minus_ablation": -0.004426617673586264,
+      "relative_change_percent": -1.4616233814346073
+    },
+    {
+      "comparison": "FULL_vs_NO_CONTRASTIVE",
+      "target": "content",
+      "full_macro_f1": 0.8719677090738249,
+      "ablation_macro_f1": 0.8730592416571683,
+      "full_minus_ablation": -0.0010915325833433798,
+      "relative_change_percent": -0.1250238851227923
+    },
+    {
+      "comparison": "FULL_vs_EMOTION_ONLY",
+      "target": "emotion",
+      "full_macro_f1": 0.8553684863452131,
+      "ablation_macro_f1": 0.8238451939449665,
+      "full_minus_ablation": 0.03152329240024665,
+      "relative_change_percent": 3.8263611455081734
+    },
+    {
+      "comparison": "FULL_vs_EMOTION_ONLY",
+      "target": "speaker",
+      "full_macro_f1": 0.2984296262680963,
+      "ablation_macro_f1": 0.2739102490588364,
+      "full_minus_ablation": 0.02451937720925995,
+      "relative_change_percent": 8.951609986668716
+    },
+    {
+      "comparison": "FULL_vs_EMOTION_ONLY",
+      "target": "content",
+      "full_macro_f1": 0.8719677090738249,
+      "ablation_macro_f1": 0.8452284073019675,
+      "full_minus_ablation": 0.02673930177185746,
+      "relative_change_percent": 3.163559286561525
+    }
+  ],
+  "hubert_vs_full": [
+    {
+      "comparison": "FULL_vs_HUBERT",
+      "target": "emotion",
+      "hubert_macro_f1": 0.7083383029949143,
+      "full_macro_f1": 0.8553684863452131,
+      "change": 0.14703018335029883,
+      "relative_change_percent": 20.75705672397536
+    },
+    {
+      "comparison": "FULL_vs_HUBERT",
+      "target": "speaker",
+      "hubert_macro_f1": 0.8642659429944862,
+      "full_macro_f1": 0.2984296262680963,
+      "change": -0.5658363167263899,
+      "relative_change_percent": -65.47016243239841
+    },
+    {
+      "comparison": "FULL_vs_HUBERT",
+      "target": "content",
+      "hubert_macro_f1": 0.9986179607227704,
+      "full_macro_f1": 0.8719677090738249,
+      "change": -0.1266502516489455,
+      "relative_change_percent": -12.682552951208665
+    }
+  ],
+  "interpretation": {
+    "speaker_adversary": "NOT independently supported as the cause of speaker suppression because FULL speaker F1 is slightly higher than NO_SPEAKER.",
+    "content_adversary": "NOT independently supported as the cause of content suppression because FULL content F1 is higher than NO_CONTENT.",
+    "contrastive_objective": "SUPPORTED as an additional contributor to emotion discriminability because FULL emotion F1 exceeds NO_CONTRASTIVE.",
+    "learned_bottleneck_and_emotion_supervision": "STRONGLY SUPPORTED as major contributors because EMOTION_ONLY substantially reduces speaker/content recoverability while retaining improved emotion recoverability.",
+    "full_mechanism": "FULL provides the highest emotion probe Macro-F1, but the current ablation evidence does not establish independent adversarial disentanglement effects."
+  }
+}

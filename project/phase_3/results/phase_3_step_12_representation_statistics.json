@@ -1,0 +1,21 @@
+{
+  "status": "complete",
+  "representation_shape": [
+    8498,
+    768
+  ],
+  "dtype": "float32",
+  "finite_all": true,
+  "statistics": {
+    "minimum": -3.655815839767456,
+    "maximum": 2.959620952606201,
+    "mean": 0.002086468349078722,
+    "std": 0.20259814194966222,
+    "mean_feature_std": 0.20182173736350234,
+    "mean_l2_norm": 5.593579470702634,
+    "median_l2_norm": 5.548825970621311,
+    "minimum_l2_norm": 4.107151437846831,
+    "maximum_l2_norm": 11.351263007190061
+  },
+  "computation_dtype": "float64"
+}

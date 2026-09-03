@@ -1,0 +1,89 @@
+{
+  "status": "MECHANISM_FROZEN",
+  "phase": "Phase 3 - Information Diagnosis / Mechanism Development",
+  "training_repeated": false,
+  "hubert_reextracted": false,
+  "dataset_samples": 8498,
+  "feature_shape": [
+    8498,
+    768
+  ],
+  "learned_representation_dimension": 128,
+  "train_samples": 5080,
+  "validation_samples": 1690,
+  "test_samples": 1728,
+  "total_speakers": 115,
+  "training_speakers": 69,
+  "validation_speakers": 23,
+  "test_speakers": 23,
+  "content_classes": 14,
+  "emotion_classes": 6,
+  "frozen_feature_sha256": "c125ac3550f36b1a062ea417a0e3db8433f30ef121cc09e2a73aa54cdfdb9230",
+  "full_checkpoint_epoch": 34,
+  "full_probe_macro_f1": {
+    "emotion": 0.8553684863452131,
+    "speaker": 0.2984296262680963,
+    "content": 0.8719677090738249
+  },
+  "hubert_probe_macro_f1": {
+    "emotion": 0.7083383029949143,
+    "speaker": 0.8642659429944862,
+    "content": 0.9986179607227704
+  },
+  "artifact_counts": {
+    "mechanism_checkpoints": 5,
+    "probe_summary_rows": 18,
+    "probe_fold_rows": 90,
+    "statistical_rows": 15
+  },
+  "checkpoints": {
+    "FULL": {
+      "path": "E:\\Privates\\Project-1\\New\\project\\phase_3\\mechanism_development\\models\\new_13_best_mechanism_model.pt",
+      "epoch": 34,
+      "sha256": "0e9d0ad78de59daa76ab0b25d4dcffaa4ef4b7cd3827bb59f0de82e0b34d626d",
+      "file_size_bytes": 7116347
+    },
+    "NO_SPEAKER": {
+      "path": "E:\\Privates\\Project-1\\New\\project\\phase_3\\mechanism_development\\models\\new_18_no_speaker_best.pt",
+      "epoch": 21,
+      "sha256": "86bda83a85621d664365cf1e099f00eadb9bbcdd37285171739f0e309be5c649",
+      "file_size_bytes": 2372061
+    },
+    "NO_CONTENT": {
+      "path": "E:\\Privates\\Project-1\\New\\project\\phase_3\\mechanism_development\\models\\new_18_no_content_best.pt",
+      "epoch": 31,
+      "sha256": "2d7011aba201e37e487cf80092b2a3c6cca4e7932d0d6960c33b144bf55e7963",
+      "file_size_bytes": 2372061
+    },
+    "NO_CONTRASTIVE": {
+      "path": "E:\\Privates\\Project-1\\New\\project\\phase_3\\mechanism_development\\models\\new_18_no_contrastive_best.pt",
+      "epoch": 24,
+      "sha256": "8768966044a373910593f6fe5d59010841c4a24116f0a1b749a6fcf73790a948",
+      "file_size_bytes": 2372181
+    },
+    "EMOTION_ONLY": {
+      "path": "E:\\Privates\\Project-1\\New\\project\\phase_3\\mechanism_development\\models\\new_18_emotion_only_best.pt",
+      "epoch": 21,
+      "sha256": "ae91f4ca91cddf512f40edaadce1809fd81fd789fe058edf61c9bb1d92b924c7",
+      "file_size_bytes": 2372121
+    }
+  },
+  "required_artifacts_verified": true,
+  "speaker_disjoint_split_verified": true,
+  "representation_probe_coverage_verified": true,
+  "scientific_claim_boundary": {
+    "supported": [
+      "The learned 128-D representation substantially increases emotion recoverability relative to frozen HuBERT.",
+      "The learned 128-D representation substantially reduces linear speaker recoverability relative to frozen HuBERT.",
+      "The learned 128-D representation substantially reduces linear content recoverability relative to frozen HuBERT.",
+      "The complete objective provides the highest emotion probe Macro-F1 among the evaluated mechanism variants.",
+      "The complete mechanism retains substantial residual content information."
+    ],
+    "not_supported": [
+      "The speaker adversarial objective alone is proven to cause speaker-information suppression.",
+      "The content adversarial objective alone is proven to cause content-information suppression.",
+      "Speaker or content information has been completely removed.",
+      "The mechanism universally improves SER across unseen datasets without cross-dataset evidence."
+    ]
+  }
+}

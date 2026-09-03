@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "representation": "HuBERT-base mean-pooled 768-D frozen representation",
+  "probe": "multinomial logistic regression",
+  "protocol": "5-fold StratifiedGroupKFold with speaker grouping",
+  "primary_metric": "macro-F1",
+  "secondary_metrics": [
+    "accuracy",
+    "balanced_accuracy"
+  ],
+  "fold_results": [
+    {
+      "fold": 1,
+      "train_utterances": 4533,
+      "validation_utterances": 2269,
+      "test_utterances": 1696,
+      "train_speakers": 61,
+      "validation_speakers": 31,
+      "test_speakers": 23,
+      "validation_macro_f1": 0.7080612666010418,
+      "validation_accuracy": 0.7055971793741737,
+      "test_macro_f1": 0.7320853325845779,
+      "test_accuracy": 0.7305424528301887,
+      "test_balanced_accuracy": 0.7333313984985682
+    },
+    {
+      "fold": 2,
+      "train_utterances": 4539,
+      "validation_utterances": 2269,
+      "test_utterances": 1690,
+      "train_speakers": 61,
+      "validation_speakers": 31,
+      "test_speakers": 23,
+      "validation_macro_f1": 0.7192058029856895,
+      "validation_accuracy": 0.7148523578669017,
+      "test_macro_f1": 0.7516381791319144,
+      "test_accuracy": 0.7497041420118343,
+      "test_balanced_accuracy": 0.752545636226268
+    },
+    {
+      "fold": 3,
+      "train_utterances": 4534,
+      "validation_utterances": 2270,
+      "test_utterances": 1694,
+      "train_speakers": 61,
+      "validation_speakers": 31,
+      "test_speakers": 23,
+      "validation_macro_f1": 0.7476893891976083,
+      "validation_accuracy": 0.7475770925110132,
+      "test_macro_f1": 0.6778528914917675,
+      "test_accuracy": 0.6788665879574971,
+      "test_balanced_accuracy": 0.6818580962416579
+    },
+    {
+      "fold": 4,
+      "train_utterances": 4540,
+      "validation_utterances": 2268,
+      "test_utterances": 1690,
+      "train_speakers": 61,
+      "validation_speakers": 31,
+      "test_speakers": 23,
+      "validation_macro_f1": 0.7195292872224134,
+      "validation_accuracy": 0.718694885361552,
+      "test_macro_f1": 0.7678073719867812,
+      "test_accuracy": 0.7668639053254438,
+      "test_balanced_accuracy": 0.7690185469523043
+    },
+    {
+      "fold": 5,
+      "train_utterances": 4506,
+      "validation_utterances": 2264,
+      "test_utterances": 1728,
+      "train_speakers": 61,
+      "validation_speakers": 31,
+      "test_speakers": 23,
+      "validation_macro_f1": 0.048982667671439335,
+      "validation_accuracy": 0.17226148409893993,
+      "test_macro_f1": 0.04888888888888889,
+      "test_accuracy": 0.171875,
+      "test_balanced_accuracy": 0.16666666666666666
+    }
+  ],
+  "overall_macro_f1": 0.6233405310908445,
+  "overall_accuracy": 0.6176747469992939,
+  "overall_balanced_accuracy": 0.6186263129582968,
+  "test_predictions_complete": true,
+  "test_fold_assignments_complete": true
+}

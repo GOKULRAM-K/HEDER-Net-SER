@@ -1,0 +1,28 @@
+{
+  "status": "PROVISIONAL_FREEZE",
+  "phase": "Phase 3 \u2014 Information Diagnosis",
+  "representation": {
+    "feature_file": "E:\\Privates\\Project-1\\New\\project\\phase_3\\features\\hubert_base_ls960_mean_pool.npy",
+    "metadata_file": "E:\\Privates\\Project-1\\New\\project\\phase_3\\features\\hubert_base_ls960_feature_metadata.csv",
+    "shape": [
+      8498,
+      768
+    ],
+    "dtype": "float32",
+    "finite_all": true,
+    "sha256": "c125ac3550f36b1a062ea417a0e3db8433f30ef121cc09e2a73aa54cdfdb9230"
+  },
+  "freeze_scope": {
+    "representation_frozen": true,
+    "representation_regeneration_required": false,
+    "statistics_corrected": true,
+    "information_probe_results_retained_as_preliminary": true
+  },
+  "scientific_status": {
+    "representation_valid": true,
+    "probe_fold_instability": true,
+    "publication_grade_probe_evidence": false,
+    "phase_4_authorized": false
+  },
+  "next_required_action": "Stabilize information probes using the unchanged frozen representation before final Phase-3 authorization."
+}

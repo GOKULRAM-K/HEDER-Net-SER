@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "representation": "HuBERT-base mean-pooled 768-D frozen representation",
+  "probe": "multinomial logistic regression",
+  "protocol": "5-fold utterance-disjoint stratified evaluation",
+  "primary_metric": "macro-F1",
+  "secondary_metrics": [
+    "accuracy",
+    "balanced_accuracy"
+  ],
+  "content_classes": 14,
+  "fold_results": [
+    {
+      "fold": 1,
+      "train_utterances": 6798,
+      "test_utterances": 1700,
+      "content_classes": 14,
+      "test_macro_f1": 0.008607754876411593,
+      "test_accuracy": 0.06411764705882353,
+      "test_balanced_accuracy": 0.07142857142857142
+    },
+    {
+      "fold": 2,
+      "train_utterances": 6798,
+      "test_utterances": 1700,
+      "content_classes": 14,
+      "test_macro_f1": 0.008607754876411593,
+      "test_accuracy": 0.06411764705882353,
+      "test_balanced_accuracy": 0.07142857142857142
+    },
+    {
+      "fold": 3,
+      "train_utterances": 6798,
+      "test_utterances": 1700,
+      "content_classes": 14,
+      "test_macro_f1": 0.9977529346280436,
+      "test_accuracy": 0.9976470588235294,
+      "test_balanced_accuracy": 0.9973231286629245
+    },
+    {
+      "fold": 4,
+      "train_utterances": 6798,
+      "test_utterances": 1700,
+      "content_classes": 14,
+      "test_macro_f1": 0.008607754876411593,
+      "test_accuracy": 0.06411764705882353,
+      "test_balanced_accuracy": 0.07142857142857142
+    },
+    {
+      "fold": 5,
+      "train_utterances": 6798,
+      "test_utterances": 1700,
+      "content_classes": 14,
+      "test_macro_f1": 0.008607754876411593,
+      "test_accuracy": 0.06411764705882353,
+      "test_balanced_accuracy": 0.07142857142857142
+    }
+  ],
+  "mean_macro_f1": 0.20643679082673802,
+  "mean_accuracy": 0.2508235294117648,
+  "mean_balanced_accuracy": 0.256607482875442
+}

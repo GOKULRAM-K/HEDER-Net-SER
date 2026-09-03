@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "representation": "HuBERT-base mean-pooled 768-D",
+  "emotion": {
+    "macro_f1": 0.6233405310908445,
+    "accuracy": 0.6176747469992939,
+    "balanced_accuracy": 0.6186263129582968
+  },
+  "speaker": {
+    "macro_f1": 0.3204667387458457,
+    "accuracy": 0.32129411764705884,
+    "balanced_accuracy": 0.32613753907360044,
+    "classes": 115
+  },
+  "content": {
+    "macro_f1": 0.20643679082673802,
+    "accuracy": 0.2508235294117648,
+    "balanced_accuracy": 0.256607482875442,
+    "classes": 14
+  },
+  "interpretation": {
+    "emotion_information_detectable": true,
+    "speaker_information_detectable": true,
+    "content_information_detectable": true
+  }
+}

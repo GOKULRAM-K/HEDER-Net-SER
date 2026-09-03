@@ -1,0 +1,38 @@
+[
+  {
+    "variant": "NO_SPEAKER",
+    "best_epoch": 21,
+    "best_validation_macro_f1": 0.7298711051568002,
+    "checkpoint": "E:\\Privates\\Project-1\\New\\project\\phase_3\\mechanism_development\\models\\new_18_no_speaker_best.pt",
+    "history": "E:\\Privates\\Project-1\\New\\project\\phase_3\\mechanism_development\\results\\new_18_no_speaker_training_history.csv",
+    "epochs_completed": 28,
+    "training_time_minutes": 0.8428125381469727
+  },
+  {
+    "variant": "NO_CONTENT",
+    "best_epoch": 31,
+    "best_validation_macro_f1": 0.7318541898654308,
+    "checkpoint": "E:\\Privates\\Project-1\\New\\project\\phase_3\\mechanism_development\\models\\new_18_no_content_best.pt",
+    "history": "E:\\Privates\\Project-1\\New\\project\\phase_3\\mechanism_development\\results\\new_18_no_content_training_history.csv",
+    "epochs_completed": 38,
+    "training_time_minutes": 1.1453345815340679
+  },
+  {
+    "variant": "NO_CONTRASTIVE",
+    "best_epoch": 24,
+    "best_validation_macro_f1": 0.7312746402045082,
+    "checkpoint": "E:\\Privates\\Project-1\\New\\project\\phase_3\\mechanism_development\\models\\new_18_no_contrastive_best.pt",
+    "history": "E:\\Privates\\Project-1\\New\\project\\phase_3\\mechanism_development\\results\\new_18_no_contrastive_training_history.csv",
+    "epochs_completed": 31,
+    "training_time_minutes": 0.8614923516909282
+  },
+  {
+    "variant": "EMOTION_ONLY",
+    "best_epoch": 21,
+    "best_validation_macro_f1": 0.731378051259381,
+    "checkpoint": "E:\\Privates\\Project-1\\New\\project\\phase_3\\mechanism_development\\models\\new_18_emotion_only_best.pt",
+    "history": "E:\\Privates\\Project-1\\New\\project\\phase_3\\mechanism_development\\results\\new_18_emotion_only_training_history.csv",
+    "epochs_completed": 28,
+    "training_time_minutes": 0.6749656399091085
+  }
+]

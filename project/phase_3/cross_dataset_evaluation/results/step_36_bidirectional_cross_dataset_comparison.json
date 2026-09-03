@@ -1,0 +1,21 @@
+{
+  "protocol": "Bidirectional Cross-Dataset Emotion Representation Evaluation",
+  "status": "complete",
+  "directions_evaluated": [
+    "RAVDESS_to_CREMA-D",
+    "CREMA-D_to_RAVDESS"
+  ],
+  "representations": [
+    "HUBERT_768D",
+    "LEARNED_128D"
+  ],
+  "comparison": {
+    "mean_hubert_macro_f1": 0.29213816914954216,
+    "mean_learned_macro_f1": 0.8100729470759286,
+    "mean_absolute_macro_f1_improvement": 0.5179347779263863,
+    "mean_relative_macro_f1_improvement_percent": 177.29103301844188
+  },
+  "target_data_used_for_training": false,
+  "target_labels_used_for_training": false,
+  "interpretation_boundary": "This comparison establishes bidirectional cross-dataset generalization differences between the frozen HuBERT representation and the learned 128-dimensional representation; it does not by itself establish causal effects of individual mechanism components."
+}

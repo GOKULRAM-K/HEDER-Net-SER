@@ -1,0 +1,62 @@
+{
+  "name": "Emotion-Discriminative Adversarial Disentanglement",
+  "input_dimension": 768,
+  "projection_dimension": 256,
+  "emotion_representation_dimension": 128,
+  "emotion_classes": 6,
+  "speaker_classes": 69,
+  "content_classes": 14,
+  "encoder": {
+    "type": "MLP",
+    "layers": [
+      768,
+      512,
+      256,
+      128
+    ],
+    "activation": "GELU",
+    "normalization": "LayerNorm",
+    "dropout": 0.2
+  },
+  "emotion_classifier": {
+    "input_dimension": 128,
+    "hidden_dimension": 64,
+    "output_dimension": 6
+  },
+  "speaker_adversary": {
+    "input_dimension": 128,
+    "hidden_dimension": 64,
+    "output_dimension": 115,
+    "gradient_reversal": true
+  },
+  "content_adversary": {
+    "input_dimension": 128,
+    "hidden_dimension": 64,
+    "output_dimension": 14,
+    "gradient_reversal": true
+  },
+  "contrastive_learning": {
+    "enabled": true,
+    "temperature": 0.07,
+    "positive_definition": "same emotion label",
+    "negative_definition": "different emotion label"
+  },
+  "gradient_reversal": {
+    "enabled": true,
+    "initial_lambda": 0.0,
+    "maximum_lambda": 1.0,
+    "schedule": "gradual"
+  },
+  "training_objective": {
+    "emotion_loss": "cross_entropy",
+    "contrastive_loss": "supervised_contrastive",
+    "speaker_loss": "cross_entropy",
+    "content_loss": "cross_entropy",
+    "conceptual_form": "emotion + contrastive - speaker_adversarial - content_adversarial"
+  },
+  "input_is_frozen_hubert": true,
+  "hubert_re_extraction": false,
+  "speaker_adversary_training_classes": 69,
+  "total_dataset_speaker_classes": 115,
+  "speaker_protocol": "Train adversary only on training speakers; evaluate speaker leakage independently across all 115 speakers."
+}

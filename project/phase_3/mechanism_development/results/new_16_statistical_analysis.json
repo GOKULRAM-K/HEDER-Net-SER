@@ -1,0 +1,47 @@
+{
+  "emotion": {
+    "hubert_mean_macro_f1": 0.7083383029949143,
+    "hubert_std_macro_f1": 0.0067308902207383215,
+    "learned_mean_macro_f1": 0.8557224657119606,
+    "learned_std_macro_f1": 0.007588484938141235,
+    "mean_macro_f1_change": 0.14738416271704627,
+    "difference_std": 0.006127046776377184,
+    "difference_95_percent_ci": [
+      0.1397764293195083,
+      0.15499189611458425
+    ],
+    "relative_change_percent": 20.80702993102216,
+    "interpretation_direction": "enhancement",
+    "note": "95% CI is based on the five paired cross-validation fold differences; it is descriptive rather than a claim of independent-fold statistical significance."
+  },
+  "speaker": {
+    "hubert_mean_macro_f1": 0.8642659429944862,
+    "hubert_std_macro_f1": 0.012166089582263812,
+    "learned_mean_macro_f1": 0.2984219718420348,
+    "learned_std_macro_f1": 0.010435649160823665,
+    "mean_macro_f1_change": -0.5658439711524513,
+    "difference_std": 0.01109774787086412,
+    "difference_95_percent_ci": [
+      -0.5796236451448458,
+      -0.5520642971600569
+    ],
+    "relative_change_percent": -65.47104808873179,
+    "interpretation_direction": "suppression",
+    "note": "95% CI is based on the five paired cross-validation fold differences; it is descriptive rather than a claim of independent-fold statistical significance."
+  },
+  "content": {
+    "hubert_mean_macro_f1": 0.9986179607227704,
+    "hubert_std_macro_f1": 0.0010148279084729866,
+    "learned_mean_macro_f1": 0.8723890355239046,
+    "learned_std_macro_f1": 0.010120096891532083,
+    "mean_macro_f1_change": -0.1262289251988658,
+    "difference_std": 0.009788154560902106,
+    "difference_95_percent_ci": [
+      -0.13838252432599193,
+      -0.11407532607173967
+    ],
+    "relative_change_percent": -12.640361996644343,
+    "interpretation_direction": "suppression",
+    "note": "95% CI is based on the five paired cross-validation fold differences; it is descriptive rather than a claim of independent-fold statistical significance."
+  }
+}

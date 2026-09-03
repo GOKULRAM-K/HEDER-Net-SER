@@ -1,0 +1,32 @@
+{
+  "name": "Emotion-Discriminative Adversarial Disentanglement",
+  "status": "development",
+  "purpose": "Learn an emotion-focused representation from the frozen HuBERT representation while reducing predictable speaker and linguistic-content information.",
+  "input": {
+    "model": "facebook/hubert-base-ls960",
+    "representation": "mean-pooled frozen HuBERT representation",
+    "dimension": 768,
+    "utterances": 8498,
+    "dtype": "float32",
+    "source": "E:\\Privates\\Project-1\\New\\project\\phase_3\\features\\hubert_base_ls960_mean_pool.npy",
+    "frozen_hash": "c125ac3550f36b1a062ea417a0e3db8433f30ef121cc09e2a73aa54cdfdb9230",
+    "re_extraction": false
+  },
+  "mechanism_components": {
+    "emotion_preservation": "emotion classification objective",
+    "emotion_structure": "supervised contrastive emotion objective",
+    "speaker_suppression": "speaker adversarial objective with gradient reversal",
+    "content_suppression": "content adversarial objective with gradient reversal"
+  },
+  "conceptual_flow": [
+    "frozen HuBERT representation",
+    "learnable representation encoder",
+    "emotion-focused latent representation",
+    "emotion prediction",
+    "speaker adversarial prediction",
+    "content adversarial prediction",
+    "supervised contrastive emotion structure"
+  ],
+  "scientific_target": "Retain information necessary for emotion recognition while reducing the predictability of speaker identity and linguistic content.",
+  "validation_requirement": "The mechanism must be evaluated against the frozen HuBERT baseline using emotion performance, independent speaker/content probes, unseen-speaker evaluation, cross-dataset evaluation, and ablations."
+}

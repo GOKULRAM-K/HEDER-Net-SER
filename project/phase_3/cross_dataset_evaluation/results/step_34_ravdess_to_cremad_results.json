@@ -1,0 +1,150 @@
+{
+  "protocol": "Bidirectional Cross-Dataset Emotion Representation Evaluation",
+  "direction": "RAVDESS_to_CREMA-D",
+  "source_dataset": "RAVDESS",
+  "target_dataset": "CREMA-D",
+  "target_samples_used_for_training": false,
+  "target_labels_used_for_training": false,
+  "representations": [
+    {
+      "direction": "RAVDESS_to_CREMA-D",
+      "representation": "HUBERT_768D",
+      "source_dataset": "RAVDESS",
+      "target_dataset": "CREMA-D",
+      "source_samples": 1056,
+      "target_samples": 7442,
+      "accuracy": 0.37180865358774523,
+      "balanced_accuracy": 0.36357015690523703,
+      "macro_f1": 0.3339704751195802,
+      "weighted_f1": 0.3408413176904828,
+      "per_emotion_f1": [
+        0.5168849069607168,
+        0.29654403567447046,
+        0.4181360201511335,
+        0.3459312223357167,
+        0.3702518992403039,
+        0.056074766355140186
+      ],
+      "confusion_matrix": [
+        [
+          750,
+          70,
+          180,
+          230,
+          20,
+          21
+        ],
+        [
+          173,
+          266,
+          398,
+          182,
+          250,
+          2
+        ],
+        [
+          97,
+          38,
+          747,
+          215,
+          161,
+          13
+        ],
+        [
+          256,
+          43,
+          375,
+          508,
+          72,
+          17
+        ],
+        [
+          88,
+          59,
+          402,
+          255,
+          463,
+          4
+        ],
+        [
+          267,
+          47,
+          200,
+          276,
+          264,
+          33
+        ]
+      ]
+    },
+    {
+      "direction": "RAVDESS_to_CREMA-D",
+      "representation": "LEARNED_128D",
+      "source_dataset": "RAVDESS",
+      "target_dataset": "CREMA-D",
+      "source_samples": 1056,
+      "target_samples": 7442,
+      "accuracy": 0.7260145122278957,
+      "balanced_accuracy": 0.7279860864311822,
+      "macro_f1": 0.7328989630598594,
+      "weighted_f1": 0.7304625965882342,
+      "per_emotion_f1": [
+        0.8136042402826855,
+        0.7516393442622951,
+        0.6572713643178411,
+        0.6995033112582781,
+        0.6439361242986621,
+        0.8314393939393939
+      ],
+      "confusion_matrix": [
+        [
+          921,
+          109,
+          140,
+          88,
+          9,
+          4
+        ],
+        [
+          23,
+          917,
+          140,
+          86,
+          95,
+          10
+        ],
+        [
+          9,
+          30,
+          1096,
+          36,
+          80,
+          20
+        ],
+        [
+          25,
+          31,
+          294,
+          845,
+          59,
+          17
+        ],
+        [
+          2,
+          54,
+          316,
+          57,
+          746,
+          96
+        ],
+        [
+          13,
+          28,
+          78,
+          33,
+          57,
+          878
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "checkpoint_epoch": 3,
+  "validation_macro_f1_at_checkpoint": 0.9298591152931267,
+  "test_samples": 1728,
+  "test_accuracy": 0.8917824074074074,
+  "test_balanced_accuracy": 0.8936899862825789,
+  "test_macro_f1": 0.8926733910182535,
+  "test_weighted_f1": 0.8916849723361794,
+  "speaker_adversary_accuracy": 0.0,
+  "content_adversary_accuracy": 0.18055555555555555,
+  "test_total_loss": 0.7146357085023608,
+  "test_reconstruction_loss": null,
+  "test_kl_loss": 0.5561681176934924,
+  "test_agreement_loss": 0.34049706373895916,
+  "test_orthogonal_loss": 0.30907951827560154
+}

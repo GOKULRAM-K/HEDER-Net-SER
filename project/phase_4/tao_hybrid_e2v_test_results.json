@@ -1,0 +1,9 @@
+{
+  "best_epoch": 14,
+  "best_validation_macro_f1": 0.9355278879244121,
+  "test_accuracy": 0.890625,
+  "test_balanced_accuracy": 0.8923182441700961,
+  "test_macro_f1": 0.890714972264421,
+  "test_reconstruction_loss": 0.022977121440427645,
+  "test_classification_loss": 0.33094453864863943
+}

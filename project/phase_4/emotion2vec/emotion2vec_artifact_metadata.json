@@ -1,0 +1,9 @@
+{
+  "model": "iic/emotion2vec_plus_base",
+  "representation": "utterance-level",
+  "samples": 8498,
+  "dimension": 768,
+  "dtype": "float32",
+  "sha256": "bc5f3c240a3cda9a07f587d26ad7a157e2670e31f7caeec2a70a28ea437723f3",
+  "source_metadata": "E:\\Privates\\Project-1\\New\\project\\phase_3\\features\\hubert_base_ls960_feature_metadata.csv"
+}

@@ -1,0 +1,89 @@
+{
+  "protocol": {
+    "evaluation": "5-fold stratified LogisticRegression probe",
+    "standardization": "StandardScaler",
+    "random_state": 42,
+    "interpretation": "Macro-F1 measures recoverability of emotion, speaker, and content information from frozen representations."
+  },
+  "representations": [
+    "HuBERT",
+    "Emotion2vec+",
+    "Phase3",
+    "Phase4"
+  ],
+  "phase4_representation": "latent_128d",
+  "results": [
+    {
+      "representation": "HuBERT",
+      "content": 0.998618,
+      "emotion": 0.708338,
+      "speaker": 0.864266,
+      "mean_nuisance_f1": 0.931442,
+      "mean_nuisance_suppression": 0.06855800000000001,
+      "speaker_suppression": 0.13573400000000002,
+      "content_suppression": 0.0013819999999999943,
+      "emotion_minus_nuisance": -0.22310399999999997,
+      "emotion_gain_vs_hubert": 0.0,
+      "speaker_reduction_vs_hubert": 0.0,
+      "content_reduction_vs_hubert": 0.0,
+      "mean_nuisance_reduction_vs_hubert": 0.0,
+      "content_f1_std": null,
+      "emotion_f1_std": null,
+      "speaker_f1_std": null
+    },
+    {
+      "representation": "Emotion2vec+",
+      "content": 0.26053573577154027,
+      "emotion": 0.9070804010162744,
+      "speaker": 0.04797228350039446,
+      "mean_nuisance_f1": 0.15425400963596736,
+      "mean_nuisance_suppression": 0.8457459903640326,
+      "speaker_suppression": 0.9520277164996055,
+      "content_suppression": 0.7394642642284597,
+      "emotion_minus_nuisance": 0.752826391380307,
+      "emotion_gain_vs_hubert": 0.19874240101627438,
+      "speaker_reduction_vs_hubert": 0.8162937164996055,
+      "content_reduction_vs_hubert": 0.7380822642284597,
+      "mean_nuisance_reduction_vs_hubert": 0.7771879903640326,
+      "content_f1_std": 0.005735718153077567,
+      "emotion_f1_std": 0.008599420401647158,
+      "speaker_f1_std": 0.003242955703452544
+    },
+    {
+      "representation": "Phase3",
+      "content": 0.871968,
+      "emotion": 0.855368,
+      "speaker": 0.29843,
+      "mean_nuisance_f1": 0.585199,
+      "mean_nuisance_suppression": 0.414801,
+      "speaker_suppression": 0.70157,
+      "content_suppression": 0.12803200000000003,
+      "emotion_minus_nuisance": 0.270169,
+      "emotion_gain_vs_hubert": 0.14703,
+      "speaker_reduction_vs_hubert": 0.565836,
+      "content_reduction_vs_hubert": 0.12665000000000004,
+      "mean_nuisance_reduction_vs_hubert": 0.34624299999999997,
+      "content_f1_std": null,
+      "emotion_f1_std": null,
+      "speaker_f1_std": null
+    },
+    {
+      "representation": "Phase4",
+      "content": 0.1356795772090355,
+      "emotion": 0.9022415913530976,
+      "speaker": 0.0196702105072314,
+      "mean_nuisance_f1": 0.07767489385813345,
+      "mean_nuisance_suppression": 0.9223251061418666,
+      "speaker_suppression": 0.9803297894927686,
+      "content_suppression": 0.8643204227909644,
+      "emotion_minus_nuisance": 0.8245666974949641,
+      "emotion_gain_vs_hubert": 0.19390359135309754,
+      "speaker_reduction_vs_hubert": 0.8445957894927686,
+      "content_reduction_vs_hubert": 0.8629384227909644,
+      "mean_nuisance_reduction_vs_hubert": 0.8537671061418666,
+      "content_f1_std": 0.0076479139556417,
+      "emotion_f1_std": 0.0108631587372719,
+      "speaker_f1_std": 0.0022691088338621
+    }
+  ]
+}

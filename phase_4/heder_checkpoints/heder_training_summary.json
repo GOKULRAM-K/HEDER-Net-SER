@@ -1,0 +1,7 @@
+{
+  "best_epoch": 3,
+  "best_val_macro_f1": 0.9298591152931267,
+  "epochs_run": 11,
+  "checkpoint": "phase_4\\heder_checkpoints\\heder_best.pt",
+  "history": "phase_4\\heder_checkpoints\\heder_training_history.csv"
+}

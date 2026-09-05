@@ -1,0 +1,20 @@
+{
+  "checkpoint_path": "E:\\Privates\\Project-1\\New\\project\\phase_4\\checkpoints\\factorial_model_best.pt",
+  "representation_path": "E:\\Privates\\Project-1\\New\\project\\phase_4\\representations\\factorial_deterministic_mean_128d.npy",
+  "checkpoint_epoch": 20,
+  "num_samples": 8498,
+  "representation_dimension": 128,
+  "source_feature_shape": [
+    8498,
+    768
+  ],
+  "dtype": "float32",
+  "representation_type": "deterministic latent mean",
+  "device": "cuda",
+  "mean": -0.09809041768312454,
+  "std": 2.0197510719299316,
+  "min": -8.800518035888672,
+  "max": 8.561513900756836,
+  "mean_l2_norm": 22.54680061340332,
+  "all_finite": true
+}

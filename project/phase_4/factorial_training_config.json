@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "input_dimension": 768,
+  "representation_dimension": 128,
+  "num_emotions": 6,
+  "batch_size": 64,
+  "max_epochs": 40,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 1.0,
+  "patience": 7,
+  "relational_weight": 0.1,
+  "bottleneck_weight": 0.001,
+  "contrastive_temperature": 0.07,
+  "separation_margin": 1.0,
+  "training_samples": 5080,
+  "validation_samples": 1690,
+  "test_samples": 1728,
+  "frozen_feature_shape": [
+    8498,
+    768
+  ]
+}

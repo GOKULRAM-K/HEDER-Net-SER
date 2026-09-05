@@ -1,0 +1,21 @@
+{
+  "method_name": "Adaptive Emotion Purification",
+  "method_abbreviation": "AEP",
+  "input_dimension": 768,
+  "representation_dimension": 128,
+  "num_emotions": 6,
+  "num_speakers": 115,
+  "num_contents": 14,
+  "batch_size": 64,
+  "max_epochs": 50,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 1.0,
+  "contrastive_temperature": 0.07,
+  "contrastive_weight": 0.1,
+  "information_bottleneck_weight": 0.001,
+  "random_seed": 42,
+  "feature_artifact": "E:\\Privates\\Project-1\\New\\project\\phase_3\\features\\hubert_base_ls960_mean_pool.npy",
+  "metadata_artifact": "E:\\Privates\\Project-1\\New\\project\\phase_3\\features\\hubert_base_ls960_feature_metadata.csv",
+  "phase3_frozen": true
+}

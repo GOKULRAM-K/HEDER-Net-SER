@@ -1,0 +1,40 @@
+{
+  "controller_configuration": {
+    "objective": "constrained_adaptive_multi_objective",
+    "representation": "single_stochastic_Z_star",
+    "emotion_loss": "cross_entropy",
+    "representation_loss": "supervised_contrastive",
+    "information_bottleneck": "KL_to_standard_normal",
+    "speaker_nuisance_head": "minimize_speaker_cross_entropy",
+    "content_nuisance_head": "minimize_content_cross_entropy",
+    "representation_purification": "maximize_speaker_and_content_prediction_loss",
+    "speaker_constraint": "validation_speaker_recoverability",
+    "content_constraint": "validation_content_recoverability",
+    "speaker_target_accuracy": 0.058695652173913045,
+    "content_target_accuracy": 0.12142857142857143,
+    "initial_speaker_multiplier": 0.1,
+    "initial_content_multiplier": 0.1,
+    "minimum_multiplier": 0.0,
+    "maximum_multiplier": 2.0,
+    "controller_step": 0.05,
+    "controller_patience": 2,
+    "controller_update_frequency": 1,
+    "emotion_floor_margin": 0.02,
+    "validation_metric": "macro_f1",
+    "final_selection": "feasible_pareto_region",
+    "independent_probes_for_training": false,
+    "phase3_retraining": false
+  },
+  "objective_specification": {
+    "nuisance_head_update": "L_nuisance = L_speaker + L_content",
+    "representation_update": "L_representation = L_emotion + 0.10*L_contrastive + 0.001*L_IB - lambda_s*L_speaker - lambda_c*L_content",
+    "speaker_violation": "max(0, A_speaker_val - tau_s)",
+    "content_violation": "max(0, A_content_val - tau_c)",
+    "controller_update": "lambda_k <- clip(lambda_k + eta*violation_k, lambda_min, lambda_max)",
+    "emotion_protection": "freeze_or_reduce_purification_if_emotion_macro_f1_below_best_minus_margin",
+    "nuisance_heads": "trained_to_predict_nuisance_information",
+    "encoder": "trained_to_remove_nuisance_information",
+    "independent_probes": "validation_and_final_measurement_only",
+    "final_model": "highest_emotion_performance_within_feasible_nuisance_region"
+  }
+}

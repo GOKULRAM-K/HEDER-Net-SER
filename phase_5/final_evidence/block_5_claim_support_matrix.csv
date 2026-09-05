@@ -1,0 +1,13 @@
+claim,status,evidence_basis
+Emotion-informative representation,SUPPORTED,HEDER z_emotion probes + group-disjoint emotion probes
+Reduced recoverable speaker information,SUPPORTED WITH BOUNDARY,Independent speaker probe; not complete removal
+Reduced recoverable content information,SUPPORTED WITH BOUNDARY,Independent content probe; not complete removal
+Improved cross-dataset transfer,SUPPORTED,Both RAVDESS→CREMA-D and CREMA-D→RAVDESS
+Unseen-content generalization,SUPPORTED,5-fold content-disjoint evaluation
+Fixed unseen-speaker performance,SUPPORTED,Frozen speaker-disjoint held-out test
+Stable 5-fold unseen-speaker generalization,NOT SUPPORTED,Bimodal fold behavior
+Universal acoustic-noise robustness,NOT TESTED,No reportable acoustic-noise experiment
+Representation-corruption robustness,NOT REPORTABLE,Clean diagnostic baseline inconsistent with frozen result
+Component contribution,SUPPORTED WITH CONTROLLED ABLATION BOUNDARY,Masking/bypass ablation
+Definitive architectural novelty,PENDING,Requires literature positioning
+Complete disentanglement,NOT CLAIMED,"Probes show reduced recoverability, not zero information"

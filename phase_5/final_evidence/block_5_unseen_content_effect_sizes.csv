@@ -1,0 +1,5 @@
+comparison,macro_f1_difference,relative_gain_pct,paired_t_p,wilcoxon_p,cohen_dz
+HEDER vs HuBERT,0.249522,116.35,1.5e-05,0.0625,11.154452
+HEDER vs Emotion2vec+,0.219816,90.03,1.8e-05,0.0625,10.786848
+HEDER vs Phase3,0.216309,87.34,1.5e-05,0.0625,11.16883
+HEDER vs Tao-style Phase4,0.24176,108.8,3e-06,0.0625,16.582295

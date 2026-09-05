@@ -1,0 +1,171 @@
+{
+  "project": "Project-1",
+  "block": "Block 4",
+  "status": "FROZEN",
+  "freeze_timestamp": "2026-09-05T19:57:44",
+  "scope": {
+    "4.1_ablation": "COMPLETE",
+    "4.2_component_contribution": "COMPLETE",
+    "4.3_representation_corruption": "DIAGNOSTIC_ONLY_NOT_REPORTABLE",
+    "4.4_statistics": "COMPLETE",
+    "4.5_efficiency_artifact_audit": "COMPLETE"
+  },
+  "frozen_heder_reference": {
+    "accuracy": 0.891782,
+    "balanced_accuracy": 0.89369,
+    "macro_f1": 0.892673,
+    "weighted_f1": 0.891685,
+    "parameters": 1979786,
+    "best_epoch": 3,
+    "best_validation_macro_f1": 0.929859
+  },
+  "ablation_comparison_file": {
+    "exists": true,
+    "path": "E:\\Privates\\Project-1\\New\\phase_4\\heder_ablation\\results\\heder_ablation_comparison.csv",
+    "size_bytes": 2224,
+    "sha256": "7dfb8651439df7d067c4982bdf52c000e67bbf8bbdd0ebb84b7824871d577383"
+  },
+  "per_emotion_ablation_files": {
+    "no_stable": {
+      "exists": true,
+      "path": "E:\\Privates\\Project-1\\New\\phase_4\\heder_ablation\\results\\no_stable_per_emotion_f1.csv",
+      "size_bytes": 152,
+      "sha256": "8fd0b6c4acfdc5a3134e6eee4c7e87e89177211e7aa652ed9465ca2a2605b111"
+    },
+    "no_dynamic": {
+      "exists": true,
+      "path": "E:\\Privates\\Project-1\\New\\phase_4\\heder_ablation\\results\\no_dynamic_per_emotion_f1.csv",
+      "size_bytes": 151,
+      "sha256": "df3e03b9776ce0348e76281b7d4d645ab6a28ff4c87558d87b547eaab5d83703"
+    },
+    "no_agreement": {
+      "exists": true,
+      "path": "E:\\Privates\\Project-1\\New\\phase_4\\heder_ablation\\results\\no_agreement_per_emotion_f1.csv",
+      "size_bytes": 151,
+      "sha256": "38fc3f83816548bdfeed5fa041927ab0067d9072b3fa1007f19fa72078c351ec"
+    },
+    "no_purification": {
+      "exists": true,
+      "path": "E:\\Privates\\Project-1\\New\\phase_4\\heder_ablation\\results\\no_purification_per_emotion_f1.csv",
+      "size_bytes": 153,
+      "sha256": "690bfe4eede906c2f1a3070a5694a161b6c23b9625a7bee7569fbbc6bae146c4"
+    },
+    "no_adversarial": {
+      "exists": true,
+      "path": "E:\\Privates\\Project-1\\New\\phase_4\\heder_ablation\\results\\no_adversarial_per_emotion_f1.csv",
+      "size_bytes": 152,
+      "sha256": "8768944b2e9a268dbbc7f342664444e644f8bcd40784609669143c97078bee5d"
+    }
+  },
+  "robustness": {
+    "executed": true,
+    "scientific_reporting_status": "NOT_REPORTABLE",
+    "reason": "The corruption-evaluation clean baseline was inconsistent with the frozen HEDER fixed-test result (0.892673 Macro-F1). Therefore Block 4.3 is retained as a diagnostic artifact only and is excluded from scientific robustness claims.",
+    "rows": 7,
+    "conditions": [
+      "clean",
+      "feature_noise_005",
+      "feature_noise_010",
+      "feature_noise_020",
+      "temporal_mask_010",
+      "temporal_mask_020",
+      "temporal_mask_030"
+    ]
+  },
+  "statistics": {
+    "file": {
+      "exists": true,
+      "path": "E:\\Privates\\Project-1\\New\\phase_5\\block_4\\block_4_4_ablation_emotion_statistics.csv",
+      "size_bytes": 1409,
+      "sha256": "a445af5028f7eea27e9a024233c3acc0e19cd6f434ef38a4780e56c59434653f"
+    },
+    "boundary": {
+      "ablation_emotion_tests": "DESCRIPTIVE_PAIRED_CLASS_LEVEL",
+      "paired_t_tests": "REPORTED_WITH_HOLM_CORRECTION",
+      "wilcoxon_tests": "REPORTED_WITH_HOLM_CORRECTION",
+      "cohen_dz": "REPORTED_AS_EFFECT_SIZE",
+      "independent_subject_level_inference": false,
+      "interpretation": "Emotion-wise ablation statistics support substantial performance differences under the controlled ablation protocol, but the six emotion classes are not treated as independent experimental subjects."
+    }
+  },
+  "critical_artifacts": {
+    "heder_checkpoint": {
+      "exists": true,
+      "path": "E:\\Privates\\Project-1\\New\\phase_4\\heder_checkpoints\\heder_best.pt",
+      "size_bytes": 21743428,
+      "sha256": "2da78d302a3b3083c4a7e563bd134dffa0ed29930877b7006e6104f68629f2e6"
+    },
+    "ablation_comparison": {
+      "exists": true,
+      "path": "E:\\Privates\\Project-1\\New\\phase_4\\heder_ablation\\results\\heder_ablation_comparison.csv",
+      "size_bytes": 2224,
+      "sha256": "7dfb8651439df7d067c4982bdf52c000e67bbf8bbdd0ebb84b7824871d577383"
+    },
+    "heder_z_emotion": {
+      "exists": true,
+      "path": "E:\\Privates\\Project-1\\New\\phase_4\\heder_results\\heder_z_emotion.npy",
+      "size_bytes": 4351104,
+      "sha256": "5bc2ec13694bd564a025f65cbcce10cadbe04b1dc92855c42e45cc9a1a83d499"
+    },
+    "heder_z_static": {
+      "exists": true,
+      "path": "E:\\Privates\\Project-1\\New\\phase_4\\heder_results\\heder_z_static.npy",
+      "size_bytes": 4351104,
+      "sha256": "900f0245f8e3671abb8fdb2f4c96356153e4b9790462856e054e2bb38c8c0e7a"
+    },
+    "heder_z_dynamic": {
+      "exists": true,
+      "path": "E:\\Privates\\Project-1\\New\\phase_4\\heder_results\\heder_z_dynamic.npy",
+      "size_bytes": 4351104,
+      "sha256": "7104610b87e32372443991c62cd15695774fc85b4ef7e1f715c70d818bdbc454"
+    },
+    "heder_z_shared": {
+      "exists": true,
+      "path": "E:\\Privates\\Project-1\\New\\phase_4\\heder_results\\heder_z_shared.npy",
+      "size_bytes": 4351104,
+      "sha256": "8dcbe53f549242ce39f163ba3cc75ba727636ac74a717f2c5cef94e8f31a14f4"
+    },
+    "heder_z_nuisance": {
+      "exists": true,
+      "path": "E:\\Privates\\Project-1\\New\\phase_4\\heder_results\\heder_z_nuisance.npy",
+      "size_bytes": 4351104,
+      "sha256": "3397d5b0ae08920b89a4eaf883f58658e02790afbe911e8e197cfd9d428f2461"
+    },
+    "robustness_csv": {
+      "exists": true,
+      "path": "E:\\Privates\\Project-1\\New\\phase_5\\block_4\\robustness\\heder_representation_corruption_robustness.csv",
+      "size_bytes": 1229,
+      "sha256": "6747073ba4ba8f7a55fe01b93114ea67f6f12732ba92a5251cc9396f226edee5"
+    },
+    "ablation_statistics": {
+      "exists": true,
+      "path": "E:\\Privates\\Project-1\\New\\phase_5\\block_4\\block_4_4_ablation_emotion_statistics.csv",
+      "size_bytes": 1409,
+      "sha256": "a445af5028f7eea27e9a024233c3acc0e19cd6f434ef38a4780e56c59434653f"
+    }
+  },
+  "claim_boundaries": {
+    "component_contribution": "SUPPORTED",
+    "ablation_effects": "SUPPORTED",
+    "emotion_informativeness": "SUPPORTED",
+    "speaker_information_reduction": "SUPPORTED_WITH_BOUNDARY",
+    "content_information_reduction": "SUPPORTED_WITH_BOUNDARY",
+    "cross_dataset_transfer": "SUPPORTED",
+    "unseen_content_generalization": "SUPPORTED",
+    "fixed_unseen_speaker_test": "SUPPORTED",
+    "five_fold_unseen_speaker_generalization": "NOT_SUPPORTED_AS_STABLE_METRIC",
+    "universal_noise_robustness": "NOT_SUPPORTED",
+    "acoustic_noise_robustness": "NOT_TESTED",
+    "definitive_architectural_novelty": "NOT_YET_ESTABLISHED"
+  },
+  "freeze_checks": {
+    "frozen_reference_result": true,
+    "ablation_comparison": true,
+    "all_five_per_emotion_ablation_files": true,
+    "robustness_diagnostic_recorded": true,
+    "robustness_correctly_marked_non_reportable": true,
+    "ablation_statistics": true,
+    "critical_checkpoint": true,
+    "all_five_heder_representations": true
+  }
+}

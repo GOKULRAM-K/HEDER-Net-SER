@@ -1,0 +1,237 @@
+{
+  "representation": "HEDER_z_emotion",
+  "representation_shape": [
+    8498,
+    128
+  ],
+  "dataset_counts": {
+    "RAVDESS": 1056,
+    "CREMA-D": 7442
+  },
+  "RAVDESS_to_CREMA-D": {
+    "source_dataset": "RAVDESS",
+    "target_dataset": "CREMA-D",
+    "source_samples": 1056,
+    "target_samples": 7442,
+    "representation": "HEDER_z_emotion",
+    "representation_dim": 128,
+    "accuracy": 0.43106691749529696,
+    "balanced_accuracy": 0.43149820820699825,
+    "macro_f1": 0.4309498893885315,
+    "weighted_f1": 0.4300699602579747,
+    "confusion_matrix": [
+      [
+        573,
+        161,
+        162,
+        136,
+        144,
+        95
+      ],
+      [
+        160,
+        550,
+        188,
+        151,
+        122,
+        100
+      ],
+      [
+        175,
+        153,
+        573,
+        157,
+        106,
+        107
+      ],
+      [
+        166,
+        133,
+        146,
+        614,
+        103,
+        109
+      ],
+      [
+        267,
+        140,
+        212,
+        136,
+        410,
+        106
+      ],
+      [
+        147,
+        134,
+        122,
+        117,
+        79,
+        488
+      ]
+    ],
+    "classification_report": {
+      "anger": {
+        "precision": 0.3850806451612903,
+        "recall": 0.45082612116443743,
+        "f1-score": 0.4153678869155491,
+        "support": 1271.0
+      },
+      "disgust": {
+        "precision": 0.43273013375295044,
+        "recall": 0.43273013375295044,
+        "f1-score": 0.43273013375295044,
+        "support": 1271.0
+      },
+      "fear": {
+        "precision": 0.40841054882394867,
+        "recall": 0.45082612116443743,
+        "f1-score": 0.42857142857142855,
+        "support": 1271.0
+      },
+      "happiness": {
+        "precision": 0.4683447749809306,
+        "recall": 0.4830841856805665,
+        "f1-score": 0.4756003098373354,
+        "support": 1271.0
+      },
+      "sadness": {
+        "precision": 0.42531120331950206,
+        "recall": 0.3225806451612903,
+        "f1-score": 0.3668903803131991,
+        "support": 1271.0
+      },
+      "neutral": {
+        "precision": 0.4855721393034826,
+        "recall": 0.44894204231830726,
+        "f1-score": 0.4665391969407266,
+        "support": 1087.0
+      },
+      "accuracy": 0.43106691749529696,
+      "macro avg": {
+        "precision": 0.4342415742236841,
+        "recall": 0.43149820820699825,
+        "f1-score": 0.4309498893885315,
+        "support": 7442.0
+      },
+      "weighted avg": {
+        "precision": 0.432972449798169,
+        "recall": 0.43106691749529696,
+        "f1-score": 0.4300699602579747,
+        "support": 7442.0
+      }
+    }
+  },
+  "CREMA-D_to_RAVDESS": {
+    "source_dataset": "CREMA-D",
+    "target_dataset": "RAVDESS",
+    "source_samples": 7442,
+    "target_samples": 1056,
+    "representation": "HEDER_z_emotion",
+    "representation_dim": 128,
+    "accuracy": 0.4583333333333333,
+    "balanced_accuracy": 0.4600694444444444,
+    "macro_f1": 0.45439557850812434,
+    "weighted_f1": 0.4610003821371163,
+    "confusion_matrix": [
+      [
+        91,
+        17,
+        18,
+        13,
+        31,
+        22
+      ],
+      [
+        30,
+        84,
+        8,
+        14,
+        29,
+        27
+      ],
+      [
+        18,
+        17,
+        85,
+        26,
+        30,
+        16
+      ],
+      [
+        22,
+        23,
+        22,
+        85,
+        22,
+        18
+      ],
+      [
+        25,
+        27,
+        14,
+        17,
+        93,
+        16
+      ],
+      [
+        18,
+        4,
+        6,
+        11,
+        11,
+        46
+      ]
+    ],
+    "classification_report": {
+      "anger": {
+        "precision": 0.44607843137254904,
+        "recall": 0.4739583333333333,
+        "f1-score": 0.4595959595959596,
+        "support": 192.0
+      },
+      "disgust": {
+        "precision": 0.4883720930232558,
+        "recall": 0.4375,
+        "f1-score": 0.46153846153846156,
+        "support": 192.0
+      },
+      "fear": {
+        "precision": 0.5555555555555556,
+        "recall": 0.4427083333333333,
+        "f1-score": 0.4927536231884058,
+        "support": 192.0
+      },
+      "happiness": {
+        "precision": 0.5120481927710844,
+        "recall": 0.4427083333333333,
+        "f1-score": 0.4748603351955307,
+        "support": 192.0
+      },
+      "sadness": {
+        "precision": 0.4305555555555556,
+        "recall": 0.484375,
+        "f1-score": 0.45588235294117646,
+        "support": 192.0
+      },
+      "neutral": {
+        "precision": 0.31724137931034485,
+        "recall": 0.4791666666666667,
+        "f1-score": 0.3817427385892116,
+        "support": 96.0
+      },
+      "accuracy": 0.4583333333333333,
+      "macro avg": {
+        "precision": 0.45830853459805754,
+        "recall": 0.4600694444444444,
+        "f1-score": 0.45439557850812434,
+        "support": 1056.0
+      },
+      "weighted avg": {
+        "precision": 0.47113282144239504,
+        "recall": 0.4583333333333333,
+        "f1-score": 0.4610003821371163,
+        "support": 1056.0
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+block,status,note
+5.6,COMPUTED,Unseen-content evaluation completed; inspect summary before reporting.
+5.7,PENDING,HEDER controlled ablations require actual architecture/training definition.
+5.8,PENDING,Ablation interaction analysis follows 5.7.
+5.11,COMPUTED,Independent information probes already available.
+5.12,COMPUTED,Group-disjoint information probes computed.
+5.13,COMPUTED,PCA statistics generated; visual embeddings can be generated separately if required.
+5.14,COMPUTED,Pairwise representation similarity generated.
+5.15,PENDING,Controlled noise robustness not fabricated.
+5.16,PENDING,Cross-condition robustness not fabricated.
+5.17,PARTIAL,Fold statistics and paired effects generated.
+5.18,PARTIAL,Cross-dataset bootstrap CI generated; broader CIs require condition-level data.
+5.19,COMPUTED,Unseen-content effect sizes generated.
+5.20,PENDING,Multiplicity correction should be applied once final hypothesis-test family is fixed.
+5.21,PENDING,Seed/repeat stability not fabricated from one seed.
+5.22,PENDING,Hyperparameter sensitivity not fabricated.
+5.23,COMPUTED,Parameter count/checkpoint information already established.
+5.24,PENDING,Full efficiency benchmark requires controlled runtime/memory measurement.
+5.25,PARTIAL,Speaker-CV instability is a documented failure case.
+5.26,COMPUTED,Dataset composition and fold-balance audit completed.
+5.27,COMPUTED,Speaker-disjoint leakage audit passed.
+5.28,PARTIAL,Baseline results available; final table waits for remaining valid experiments.
+5.29,COMPUTED,Evidence matrix generated with unsupported claims explicitly bounded.
+5.30,COMPUTED,Claim-boundary analysis generated.

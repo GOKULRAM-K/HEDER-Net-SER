@@ -1,0 +1,29 @@
+{
+  "phase": "Phase 5",
+  "block": "Block 2",
+  "status": "COMPLETE_FROZEN",
+  "completed_at": "2026-09-05T14:59:34.710275",
+  "scope": "Cross-dataset generalization",
+  "representations": [
+    "HuBERT",
+    "Emotion2vec+",
+    "Phase3",
+    "Tao-style Phase4",
+    "HEDER"
+  ],
+  "directions": [
+    "RAVDESS_to_CREMA-D",
+    "CREMA-D_to_RAVDESS"
+  ],
+  "metrics": [
+    "accuracy",
+    "balanced_accuracy",
+    "macro_f1",
+    "weighted_f1"
+  ],
+  "per_emotion_analysis": true,
+  "confusion_analysis": true,
+  "heder_gain_analysis": true,
+  "integrity_checks_passed": true,
+  "training_performed_in_final_audit": false
+}

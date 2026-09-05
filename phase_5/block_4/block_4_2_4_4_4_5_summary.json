@@ -1,0 +1,16 @@
+{
+  "block_4_2_ablation_interaction": "COMPLETE",
+  "block_4_4_statistics": "PARTIAL_NO_PER_EMOTION_REFERENCE_FOUND",
+  "block_4_5_efficiency": "COMPLETE",
+  "full_heder_macro_f1": 0.892673,
+  "best_ablation_after_removal_macro_f1": 0.2447259115009855,
+  "worst_ablation_macro_f1": 0.2195803990859109,
+  "all_components_show_large_performance_drop": true,
+  "files_created": [
+    "block_4_2_ablation_component_contribution.csv",
+    "block_4_2_component_failure_summary.csv",
+    null,
+    "block_4_5_artifact_efficiency_audit.csv",
+    "block_4_5_model_efficiency_comparison.csv"
+  ]
+}

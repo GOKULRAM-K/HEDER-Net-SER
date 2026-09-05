@@ -1,0 +1,9 @@
+claim,support,evidence
+HEDER improves cross-dataset emotion transfer,SUPPORTED,Both RAVDESS→CREMA-D and CREMA-D→RAVDESS outperform all compared representations.
+HEDER produces a more emotion-informative representation,SUPPORTED,Independent probes and group-disjoint probes show strong emotion recoverability.
+HEDER reduces recoverable speaker information,SUPPORTED_WITH_BOUNDARY,"Independent speaker probe is low; this measures recoverability, not complete removal."
+HEDER removes content information,SUPPORTED_WITH_BOUNDARY,Content probe is substantially reduced but nonzero; do not claim complete removal.
+HEDER has stable 5-fold unseen-speaker generalization,NOT_SUPPORTED,Observed fold Macro-F1 ranges from 0.164 to 0.914.
+HEDER is universally robust to noise,NOT_YET_TESTED,Controlled robustness experiment remains pending.
+Every HEDER component is necessary,NOT_YET_TESTED,Controlled ablation training remains pending.
+Architecture is definitively novel,NOT_ESTABLISHED,Requires final 2025–2026 literature positioning; contribution should be framed around the proposed disentanglement/purification formulation.

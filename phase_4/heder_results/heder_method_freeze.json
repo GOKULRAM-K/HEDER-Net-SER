@@ -1,0 +1,86 @@
+{
+  "method_name": "HEDER-Net",
+  "full_name": "Hierarchical Emotion Disentanglement with Dynamic-Static Emotion Refinement Network",
+  "phase": 4,
+  "status": "method_configuration_frozen_pending_phase_5_validation",
+  "input_representation": {
+    "source": "Emotion2vec+ base",
+    "dimension": 768,
+    "samples": 8498,
+    "frame_level": true,
+    "frozen": true
+  },
+  "architecture": {
+    "stable_branch": "768 -> 256 frame projection -> temporal attention pooling -> 128-D z_static",
+    "dynamic_branch": "768 -> 256 frame projection -> 2-layer Bi-LSTM -> temporal difference pathway -> 128-D z_dynamic",
+    "cross_level_agreement": "gated fusion of z_static and z_dynamic -> 128-D z_shared",
+    "emotion_purification": "128-D shared representation -> 128-D z_emotion",
+    "nuisance_branch": "parallel residual/nuisance encoder -> 128-D z_nuisance",
+    "emotion_head": "6-class emotion classifier",
+    "speaker_adversary": "GRL-based speaker classifier",
+    "content_adversary": "GRL-based content classifier",
+    "reconstruction": "emotion + nuisance information used for reconstruction"
+  },
+  "representation_dimensions": {
+    "z_static": 128,
+    "z_dynamic": 128,
+    "z_shared": 128,
+    "z_emotion": 128,
+    "z_nuisance": 128
+  },
+  "training_configuration": {
+    "optimizer": "AdamW",
+    "learning_rate": 0.0005,
+    "weight_decay": 0.0001,
+    "batch_size": 128,
+    "maximum_epochs": 40,
+    "gradient_clipping": 1.0,
+    "learning_rate_schedule": "CosineAnnealing",
+    "early_stopping_patience": 8,
+    "grl_schedule": "scheduled from low coefficient to maximum coefficient",
+    "prototype_weight": "scheduled",
+    "kl_weight": "scheduled",
+    "reconstruction_weight": "scheduled",
+    "agreement_weight": "scheduled",
+    "orthogonal_weight": "scheduled",
+    "speaker_adversarial_weight": "scheduled",
+    "content_adversarial_weight": "scheduled"
+  },
+  "evaluation_configuration": {
+    "datasets": [
+      "RAVDESS",
+      "CREMA-D"
+    ],
+    "total_samples": 8498,
+    "emotions": 6,
+    "speakers": 115,
+    "content_ids": 14,
+    "primary_representation": "z_emotion",
+    "primary_evaluation": "speaker-disjoint unseen-speaker evaluation",
+    "secondary_evaluation": [
+      "independent emotion/speaker/content probes",
+      "speaker-disjoint emotion probe",
+      "content-disjoint emotion probe",
+      "cross-dataset generalization",
+      "ablation analysis",
+      "representation analysis",
+      "error analysis"
+    ]
+  },
+  "checkpoint": {
+    "path": "E:\\Privates\\Project-1\\New\\phase_4\\heder_checkpoints\\heder_best.pt",
+    "sha256": "2da78d302a3b3083c4a7e563bd134dffa0ed29930877b7006e6104f68629f2e6",
+    "parameter_count": 1979786
+  },
+  "current_validation_results": {
+    "test_accuracy": 0.891782,
+    "test_balanced_accuracy": 0.89369,
+    "test_macro_f1": 0.892673,
+    "z_emotion_random_5fold_emotion_f1": 0.909743,
+    "z_emotion_speaker_disjoint_emotion_f1": 0.909769,
+    "z_emotion_content_disjoint_emotion_f1": 0.911725,
+    "z_emotion_speaker_f1": 0.011163,
+    "z_emotion_content_f1": 0.102245
+  },
+  "phase_4_boundary": "The architecture and current trained configuration are frozen as the proposed-method candidate. Definitive scientific validation remains in Phase 5."
+}

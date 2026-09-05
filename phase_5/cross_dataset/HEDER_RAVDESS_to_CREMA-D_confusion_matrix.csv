@@ -1,0 +1,7 @@
+,anger,disgust,fear,happiness,sadness,neutral
+anger,573,161,162,136,144,95
+disgust,160,550,188,151,122,100
+fear,175,153,573,157,106,107
+happiness,166,133,146,614,103,109
+sadness,267,140,212,136,410,106
+neutral,147,134,122,117,79,488

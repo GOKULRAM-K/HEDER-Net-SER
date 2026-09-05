@@ -1,0 +1,363 @@
+{
+  "project": "Project-1",
+  "block": "Block 5",
+  "stage": "Final Evidence Consolidation",
+  "timestamp": "2026-09-05T20:01:34",
+  "status": "READY_FOR_FINAL_VALIDATION",
+  "dataset_specification": {
+    "datasets": [
+      "RAVDESS",
+      "CREMA-D"
+    ],
+    "total_utterances": 8498,
+    "ravdess_utterances": 1056,
+    "crema_d_utterances": 7442,
+    "emotions": [
+      "anger",
+      "disgust",
+      "fear",
+      "happiness",
+      "sadness",
+      "neutral"
+    ],
+    "emotion_count": 6,
+    "speaker_count": 115,
+    "content_id_count": 14,
+    "fixed_speaker_disjoint_split": {
+      "train_utterances": 5080,
+      "validation_utterances": 1690,
+      "test_utterances": 1728,
+      "train_speakers": 69,
+      "validation_speakers": 23,
+      "test_speakers": 23
+    }
+  },
+  "frozen_heder_reference": {
+    "accuracy": 0.891782,
+    "balanced_accuracy": 0.89369,
+    "macro_f1": 0.892673,
+    "weighted_f1": 0.891685,
+    "parameters": 1979786,
+    "best_epoch": 3,
+    "best_validation_macro_f1": 0.929859
+  },
+  "representation_artifacts": {
+    "HuBERT": {
+      "exists": true,
+      "path": "E:\\Privates\\Project-1\\New\\project\\phase_3\\features\\hubert_base_ls960_mean_pool.npy",
+      "size_bytes": 26105984,
+      "sha256": "c125ac3550f36b1a062ea417a0e3db8433f30ef121cc09e2a73aa54cdfdb9230",
+      "shape": [
+        8498,
+        768
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "sample_count": 8498,
+      "feature_dimension": 768
+    },
+    "Emotion2vec+": {
+      "exists": true,
+      "path": "E:\\Privates\\Project-1\\New\\project\\phase_4\\emotion2vec\\emotion2vec_plus_base_utterance_768d.npy",
+      "size_bytes": 26105984,
+      "sha256": "bc5f3c240a3cda9a07f587d26ad7a157e2670e31f7caeec2a70a28ea437723f3",
+      "shape": [
+        8498,
+        768
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "sample_count": 8498,
+      "feature_dimension": 768
+    },
+    "Phase3": {
+      "exists": true,
+      "path": "E:\\Privates\\Project-1\\New\\project\\phase_3\\mechanism_development\\results\\new_15_learned_128d_representation.npy",
+      "size_bytes": 4351104,
+      "sha256": "b3a96c1c44eda8bce4fb30bd2c663c4827ea41cb6ee559c35dc59ec860334166",
+      "shape": [
+        8498,
+        128
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "sample_count": 8498,
+      "feature_dimension": 128
+    },
+    "Tao-style_Phase4": {
+      "exists": true,
+      "path": "E:\\Privates\\Project-1\\New\\project\\phase_4\\representations\\latent_128d.npy",
+      "size_bytes": 4351104,
+      "sha256": "a44efd397f42c47836accfd03fc2c05e24b10de9a9e7c53730c27d3e2efa0abc",
+      "shape": [
+        8498,
+        128
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "sample_count": 8498,
+      "feature_dimension": 128
+    },
+    "HEDER_z_emotion": {
+      "exists": true,
+      "path": "E:\\Privates\\Project-1\\New\\phase_4\\heder_results\\heder_z_emotion.npy",
+      "size_bytes": 4351104,
+      "sha256": "5bc2ec13694bd564a025f65cbcce10cadbe04b1dc92855c42e45cc9a1a83d499",
+      "shape": [
+        8498,
+        128
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "sample_count": 8498,
+      "feature_dimension": 128
+    },
+    "HEDER_z_static": {
+      "exists": true,
+      "path": "E:\\Privates\\Project-1\\New\\phase_4\\heder_results\\heder_z_static.npy",
+      "size_bytes": 4351104,
+      "sha256": "900f0245f8e3671abb8fdb2f4c96356153e4b9790462856e054e2bb38c8c0e7a",
+      "shape": [
+        8498,
+        128
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "sample_count": 8498,
+      "feature_dimension": 128
+    },
+    "HEDER_z_dynamic": {
+      "exists": true,
+      "path": "E:\\Privates\\Project-1\\New\\phase_4\\heder_results\\heder_z_dynamic.npy",
+      "size_bytes": 4351104,
+      "sha256": "7104610b87e32372443991c62cd15695774fc85b4ef7e1f715c70d818bdbc454",
+      "shape": [
+        8498,
+        128
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "sample_count": 8498,
+      "feature_dimension": 128
+    },
+    "HEDER_z_shared": {
+      "exists": true,
+      "path": "E:\\Privates\\Project-1\\New\\phase_4\\heder_results\\heder_z_shared.npy",
+      "size_bytes": 4351104,
+      "sha256": "8dcbe53f549242ce39f163ba3cc75ba727636ac74a717f2c5cef94e8f31a14f4",
+      "shape": [
+        8498,
+        128
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "sample_count": 8498,
+      "feature_dimension": 128
+    },
+    "HEDER_z_nuisance": {
+      "exists": true,
+      "path": "E:\\Privates\\Project-1\\New\\phase_4\\heder_results\\heder_z_nuisance.npy",
+      "size_bytes": 4351104,
+      "sha256": "3397d5b0ae08920b89a4eaf883f58658e02790afbe911e8e197cfd9d428f2461",
+      "shape": [
+        8498,
+        128
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "sample_count": 8498,
+      "feature_dimension": 128
+    }
+  },
+  "alignment_artifact": {
+    "exists": true,
+    "path": "E:\\Privates\\Project-1\\New\\phase_5\\evidence\\heder_representation_sample_alignment.csv",
+    "size_bytes": 2113942,
+    "sha256": "abaa233f6a29500b4ee21fc15c8bda847fb3bbefeb5e94cfaa94440f84d6971c",
+    "rows": 8498,
+    "columns": [
+      "representation_position",
+      "original_metadata_index",
+      "loader_split",
+      "utterance_id",
+      "dataset",
+      "speaker_id",
+      "content_id",
+      "emotion",
+      "emotion_id",
+      "audio_path",
+      "feature_row_index",
+      "frame_feature_path",
+      "num_frames"
+    ],
+    "required_columns_present": true,
+    "representation_positions_unique": true,
+    "metadata_indices_unique": true,
+    "dataset_counts": {
+      "CREMA-D": 7442,
+      "RAVDESS": 1056
+    },
+    "split_counts": {
+      "test": 1728,
+      "train": 5080,
+      "val": 1690
+    },
+    "emotion_counts": {
+      "0.0": 1463,
+      "1.0": 1463,
+      "2.0": 1463,
+      "3.0": 1463,
+      "4.0": 1463,
+      "5.0": 1183
+    }
+  },
+  "cross_dataset_artifact": {
+    "exists": true,
+    "path": "E:\\Privates\\Project-1\\New\\phase_5\\cross_dataset\\all_representation_cross_dataset_results.csv",
+    "size_bytes": 1275,
+    "sha256": "13346c99fef61b78eaa18a89808f06cfefc0eacf004c558dd1f868b4466ac1bf",
+    "rows": 10,
+    "columns": [
+      "representation",
+      "direction",
+      "n_train",
+      "n_test",
+      "accuracy",
+      "balanced_accuracy",
+      "macro_f1",
+      "weighted_f1"
+    ]
+  },
+  "cross_dataset_aggregate_artifact": {
+    "exists": true,
+    "path": "E:\\Privates\\Project-1\\New\\phase_5\\cross_dataset\\cross_dataset_average_representation_comparison.csv",
+    "size_bytes": 765,
+    "sha256": "37554cc08d2716c3e5ebcb8f413d669899362f958b4ed9af7a8508c52659f6cb",
+    "rows": 5,
+    "columns": [
+      "representation",
+      "accuracy",
+      "balanced_accuracy",
+      "macro_f1",
+      "weighted_f1",
+      "mean_macro_f1_rank",
+      "macro_f1_gain_vs_HEDER",
+      "macro_f1_relative_gain_vs_HEDER_percent"
+    ]
+  },
+  "group_generalization_artifact": {
+    "exists": true,
+    "path": "E:\\Privates\\Project-1\\New\\phase_5\\group_generalization\\all_representation_group_generalization_summary.csv",
+    "size_bytes": 2033,
+    "sha256": "35f0401cc2621ef5150fac78e7607e88e48978a8035ed5e25bc1ea341741db47",
+    "rows": 11,
+    "columns": [
+      "representation",
+      "group_type",
+      "accuracy",
+      "accuracy.1",
+      "balanced_accuracy",
+      "balanced_accuracy.1",
+      "macro_f1",
+      "macro_f1.1",
+      "weighted_f1",
+      "weighted_f1.1"
+    ]
+  },
+  "ablation_artifact": {
+    "exists": true,
+    "path": "E:\\Privates\\Project-1\\New\\phase_4\\heder_ablation\\results\\heder_ablation_comparison.csv",
+    "size_bytes": 2224,
+    "sha256": "7dfb8651439df7d067c4982bdf52c000e67bbf8bbdd0ebb84b7824871d577383",
+    "rows": 6,
+    "columns": [
+      "model",
+      "accuracy",
+      "balanced_accuracy",
+      "macro_f1",
+      "weighted_f1",
+      "best_epoch",
+      "status",
+      "ablation",
+      "best_val_macro_f1",
+      "parameter_count",
+      "checkpoint",
+      "history",
+      "speaker_accuracy",
+      "content_accuracy",
+      "delta_macro_f1_vs_full",
+      "absolute_macro_f1_drop_vs_full",
+      "relative_macro_f1_change_pct",
+      "component_contribution_pct_of_full"
+    ]
+  },
+  "ablation_statistics_artifact": {
+    "exists": true,
+    "path": "E:\\Privates\\Project-1\\New\\phase_5\\block_4\\block_4_4_ablation_emotion_statistics.csv",
+    "size_bytes": 1409,
+    "sha256": "a445af5028f7eea27e9a024233c3acc0e19cd6f434ef38a4780e56c59434653f",
+    "rows": 5,
+    "columns": [
+      "comparison",
+      "mean_full_f1",
+      "mean_ablated_f1",
+      "mean_f1_drop",
+      "paired_t_p",
+      "wilcoxon_p",
+      "cohen_dz",
+      "source_file",
+      "holm_t_p",
+      "holm_wilcoxon_p"
+    ]
+  },
+  "heder_checkpoint": {
+    "exists": true,
+    "path": "E:\\Privates\\Project-1\\New\\phase_4\\heder_checkpoints\\heder_best.pt",
+    "size_bytes": 21743428,
+    "sha256": "2da78d302a3b3083c4a7e563bd134dffa0ed29930877b7006e6104f68629f2e6"
+  },
+  "block4_freeze_record": {
+    "exists": true,
+    "path": "E:\\Privates\\Project-1\\New\\phase_5\\block_4\\block_4_final_freeze.json",
+    "size_bytes": 7239,
+    "sha256": "2b2270ed7e3e83419406b0b020b3dde9c05a44101559dcfc24cb63606b392cb0"
+  },
+  "robustness_diagnostic": {
+    "exists": true,
+    "path": "E:\\Privates\\Project-1\\New\\phase_5\\block_4\\robustness\\heder_representation_corruption_robustness.csv",
+    "size_bytes": 1229,
+    "sha256": "6747073ba4ba8f7a55fe01b93114ea67f6f12732ba92a5251cc9396f226edee5"
+  },
+  "claim_boundaries": {
+    "emotion_informativeness": "SUPPORTED",
+    "speaker_information_reduction": "SUPPORTED_WITH_BOUNDARY",
+    "content_information_reduction": "SUPPORTED_WITH_BOUNDARY",
+    "cross_dataset_transfer": "SUPPORTED",
+    "unseen_content_generalization": "SUPPORTED",
+    "fixed_unseen_speaker_performance": "SUPPORTED",
+    "stable_five_fold_unseen_speaker_generalization": "NOT_SUPPORTED",
+    "representation_corruption_robustness": "NOT_SUPPORTED",
+    "acoustic_noise_robustness": "NOT_TESTED",
+    "component_contribution": "SUPPORTED_WITH_CONTROLLED_ABLATION_BOUNDARY",
+    "definitive_architectural_novelty": "PENDING_LITERATURE_POSITIONING"
+  },
+  "integrity_checks": {
+    "alignment_exists": true,
+    "alignment_8498_rows": true,
+    "alignment_columns": true,
+    "alignment_positions_unique": true,
+    "alignment_metadata_unique": true,
+    "cross_dataset_exists": true,
+    "ablation_exists": true,
+    "ablation_statistics_exists": true,
+    "heder_checkpoint_exists": true,
+    "heder_z_emotion_exists": true,
+    "heder_z_emotion_finite": true,
+    "heder_z_static_exists": true,
+    "heder_z_dynamic_exists": true,
+    "heder_z_shared_exists": true,
+    "heder_z_nuisance_exists": true,
+    "block4_frozen": true,
+    "robustness_diagnostic_recorded": true
+  }
+}

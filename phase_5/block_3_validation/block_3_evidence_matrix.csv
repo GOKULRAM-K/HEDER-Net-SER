@@ -1,0 +1,15 @@
+evidence,status,result
+Alignment integrity,PASS,8498/8498 representations aligned to authoritative metadata
+Cross-dataset transfer,PASS,HEDER ranked first in both transfer directions
+Unseen-speaker CV,EXCLUDED,"Valid split but HEDER fold Macro-F1 was 0.164, 0.166, 0.164, 0.914, 0.889; aggregate excluded from reporting"
+Unseen-content CV,COMPUTED,Five-fold content-disjoint evaluation computed above
+Independent information probes,PASS,Emotion and nuisance recoverability measured from frozen representations
+Group-disjoint information probes,COMPUTED,Speaker/content-disjoint emotion probes computed
+Representation analysis,COMPUTED,"PCA, descriptive statistics, and within-128-D geometry generated"
+Ablation evidence,PENDING,Requires controlled HEDER ablation training
+Noise robustness,PENDING,Requires controlled robustness evaluation
+Cross-condition robustness,PENDING,Requires controlled condition-shift evaluation
+Statistical uncertainty,PARTIAL,Fold statistics and paired effect sizes computed
+Leakage audit,PASS,Speaker-disjoint split construction audited with zero overlap
+Final baseline table,PARTIAL,Cross-dataset and unseen-content evidence available; remaining controlled experiments pending
+Claim boundary,PENDING,Final claims require remaining ablation/robustness/statistical validation

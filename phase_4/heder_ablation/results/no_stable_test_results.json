@@ -1,0 +1,73 @@
+{
+  "model": "HEDER -stable",
+  "ablation": "no_stable",
+  "best_epoch": 9,
+  "best_val_macro_f1": 0.20764294328978325,
+  "parameter_count": 1979786,
+  "checkpoint": "phase_4\\heder_ablation\\checkpoints\\no_stable_best.pt",
+  "history": "phase_4\\heder_ablation\\results\\no_stable_training_history.csv",
+  "accuracy": 0.25462962962962965,
+  "balanced_accuracy": 0.24623649888838295,
+  "macro_f1": 0.2328519279141855,
+  "weighted_f1": 0.24024493607212366,
+  "speaker_accuracy": 0.0,
+  "content_accuracy": 0.17939814814814814,
+  "per_emotion_f1": [
+    0.24561403508771928,
+    0.30962343096234307,
+    0.25997045790251105,
+    0.2931937172774869,
+    0.25982905982905985,
+    0.02888086642599278
+  ],
+  "confusion_matrix": [
+    [
+      77,
+      100,
+      64,
+      33,
+      21,
+      8
+    ],
+    [
+      34,
+      111,
+      68,
+      33,
+      42,
+      9
+    ],
+    [
+      55,
+      69,
+      88,
+      48,
+      38,
+      6
+    ],
+    [
+      29,
+      47,
+      77,
+      84,
+      40,
+      13
+    ],
+    [
+      91,
+      52,
+      54,
+      24,
+      76,
+      3
+    ],
+    [
+      38,
+      41,
+      22,
+      61,
+      68,
+      4
+    ]
+  ]
+}

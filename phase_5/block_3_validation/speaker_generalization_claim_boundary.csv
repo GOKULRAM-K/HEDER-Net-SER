@@ -1,0 +1,4 @@
+experiment,status,reason,reported_value
+5-fold unseen-speaker HEDER CV,EXCLUDED_FROM_REPORTING,"Valid split but extreme fold instability: Macro-F1 0.164, 0.166, 0.164, 0.914, 0.889",NONE
+Fixed speaker-disjoint HEDER test,RETAINED,Predefined held-out speaker split; stable single-test evaluation,Macro-F1 0.892673
+Cross-dataset transfer,RETAINED,Both directions completed with source-only training and target-only evaluation,HEDER mean Macro-F1 0.442673

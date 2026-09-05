@@ -1,0 +1,4 @@
+representation,mean_pairwise_cosine_distance,median_pairwise_cosine_distance,std_pairwise_cosine_distance
+Phase3,0.998671,1.108155,0.341586
+Tao-style Phase4,0.996195,1.160047,0.444447
+HEDER,0.997956,1.162917,0.456943

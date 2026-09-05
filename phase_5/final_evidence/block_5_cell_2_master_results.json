@@ -1,0 +1,188 @@
+{
+  "project": "Project-1",
+  "block": "Block 5",
+  "cell": "Cell 2",
+  "stage": "Final Authoritative Results Consolidation",
+  "timestamp": "2026-09-05T20:03:49",
+  "status": "COMPLETE",
+  "frozen_heder_reference": {
+    "representation": "HEDER",
+    "evaluation": "fixed speaker-disjoint held-out test",
+    "accuracy": 0.891782,
+    "balanced_accuracy": 0.89369,
+    "macro_f1": 0.892673,
+    "weighted_f1": 0.891685,
+    "best_epoch": 3,
+    "best_validation_macro_f1": 0.929859,
+    "parameter_count": 1979786,
+    "reportability": "REPORTABLE"
+  },
+  "cross_dataset": {
+    "artifact": "E:\\Privates\\Project-1\\New\\phase_5\\cross_dataset\\all_representation_cross_dataset_results.csv",
+    "reportability": "REPORTABLE"
+  },
+  "unseen_content": {
+    "status": "REPORTABLE",
+    "heder_macro_f1_mean": 0.463976,
+    "heder_macro_f1_std": 0.010914,
+    "heder_accuracy_mean": 0.46436,
+    "heder_balanced_accuracy_mean": 0.464504,
+    "heder_weighted_f1_mean": 0.464612
+  },
+  "unseen_speaker_cv_boundary": {
+    "status": "EXCLUDED_FROM_PRIMARY_PAPER_PERFORMANCE_CLAIMS",
+    "reason": "HEDER five-fold unseen-speaker CV was catastrophically bimodal across folds.",
+    "heder_mean_macro_f1": 0.459537,
+    "heder_std_macro_f1": 0.403234,
+    "fold_macro_f1": [
+      0.165226,
+      0.166093,
+      0.164064,
+      0.913666,
+      0.888635
+    ],
+    "validity": "split_valid_but_estimate_unstable",
+    "primary_speaker_result": "fixed held-out speaker-disjoint test",
+    "primary_speaker_macro_f1": 0.892673
+  },
+  "information_probe": {
+    "representation": "HEDER z_emotion",
+    "random_5fold": {
+      "emotion_macro_f1": 0.909743,
+      "speaker_macro_f1": 0.011163,
+      "content_macro_f1": 0.102245
+    },
+    "speaker_disjoint": {
+      "emotion_macro_f1_mean": 0.909769,
+      "emotion_macro_f1_std": 0.014149
+    },
+    "content_disjoint": {
+      "emotion_macro_f1_mean": 0.911725,
+      "emotion_macro_f1_std": 0.015447
+    },
+    "interpretation": "emotion information remains stable under group-disjoint probing while recoverable speaker/content information is substantially reduced",
+    "reportability": "REPORTABLE_WITH_BOUNDARY"
+  },
+  "ablation": {
+    "artifact": "E:\\Privates\\Project-1\\New\\phase_4\\heder_ablation\\results\\heder_ablation_comparison.csv",
+    "reportability": "REPORTABLE_WITH_CONTROLLED_ABLATION_BOUNDARY"
+  },
+  "robustness": {
+    "representation_corruption_experiment": "COMPLETED",
+    "artifact": "E:\\Privates\\Project-1\\New\\phase_5\\block_4\\robustness\\heder_representation_corruption_robustness.csv",
+    "reportability": "NOT_REPORTABLE",
+    "reason": "corruption experiment produced a clean evaluation baseline inconsistent with the frozen fixed-test HEDER result",
+    "acoustic_noise_robustness": "NOT_TESTED"
+  },
+  "claim_boundaries": {
+    "cross_dataset_improvement": "SUPPORTED",
+    "emotion_informativeness": "SUPPORTED",
+    "speaker_information_reduction": "SUPPORTED_WITH_BOUNDARY",
+    "content_information_reduction": "SUPPORTED_WITH_BOUNDARY",
+    "fixed_unseen_speaker_generalization": "SUPPORTED",
+    "stable_five_fold_unseen_speaker_generalization": "NOT_SUPPORTED",
+    "representation_corruption_robustness": "NOT_REPORTABLE",
+    "acoustic_noise_robustness": "NOT_TESTED",
+    "definitive_architectural_novelty": "PENDING_LITERATURE_POSITIONING"
+  },
+  "saved_files": {
+    "block_5_authoritative_results.csv": {
+      "path": "E:\\Privates\\Project-1\\New\\phase_5\\final_evidence\\block_5_authoritative_results.csv",
+      "rows": 6,
+      "columns": [
+        "representation",
+        "evaluation",
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "weighted_f1",
+        "reportability"
+      ],
+      "sha256": "d5da70297aeea5eccaea1ae1e7d85d45611d7d55a34e417805feb9eed90cd2f5"
+    },
+    "block_5_unified_information_probes.csv": {
+      "path": "E:\\Privates\\Project-1\\New\\phase_5\\final_evidence\\block_5_unified_information_probes.csv",
+      "rows": 5,
+      "columns": [
+        "representation",
+        "emotion_macro_f1",
+        "speaker_macro_f1",
+        "content_macro_f1",
+        "mean_nuisance_recoverability",
+        "emotion_minus_mean_nuisance"
+      ],
+      "sha256": "dcbaa79a41544c4b645c57fbdddd19632e600586b0f99f3e613cdf628e3ba23f"
+    },
+    "block_5_unseen_content_effect_sizes.csv": {
+      "path": "E:\\Privates\\Project-1\\New\\phase_5\\final_evidence\\block_5_unseen_content_effect_sizes.csv",
+      "rows": 4,
+      "columns": [
+        "comparison",
+        "macro_f1_difference",
+        "relative_gain_pct",
+        "paired_t_p",
+        "wilcoxon_p",
+        "cohen_dz"
+      ],
+      "sha256": "eab826c147bbc2690cbd0dba25cfb3714a5391cafb4cccf5d32602a14ee9e9ae"
+    },
+    "block_5_pca_summary.csv": {
+      "path": "E:\\Privates\\Project-1\\New\\phase_5\\final_evidence\\block_5_pca_summary.csv",
+      "rows": 5,
+      "columns": [
+        "representation",
+        "pc1_variance",
+        "pc5_cumulative",
+        "pc10_cumulative",
+        "pc20_cumulative",
+        "pc50_cumulative"
+      ],
+      "sha256": "3c57e28deab61808b00264776dec5486aea870f31838e9e01fb93341367e4ddf"
+    },
+    "block_5_representation_geometry.csv": {
+      "path": "E:\\Privates\\Project-1\\New\\phase_5\\final_evidence\\block_5_representation_geometry.csv",
+      "rows": 3,
+      "columns": [
+        "representation",
+        "mean_pairwise_cosine_distance",
+        "median_pairwise_cosine_distance",
+        "std_pairwise_cosine_distance"
+      ],
+      "sha256": "d143653cc8641b8ac9ea9b3d48177b5b407fe0491b882c54c68ac87b2a1f029a"
+    },
+    "block_5_ablation_results.csv": {
+      "path": "E:\\Privates\\Project-1\\New\\phase_5\\final_evidence\\block_5_ablation_results.csv",
+      "rows": 6,
+      "columns": [
+        "model",
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "weighted_f1",
+        "best_epoch",
+        "ablation",
+        "absolute_macro_f1_drop_vs_full",
+        "relative_macro_f1_change_pct",
+        "component_contribution_pct_of_full"
+      ],
+      "sha256": "ba46d4c17efd9fbad8426fd73288cb3a93d7055d80d4594de7747e503485e6fa"
+    },
+    "block_5_ablation_statistics.csv": {
+      "path": "E:\\Privates\\Project-1\\New\\phase_5\\final_evidence\\block_5_ablation_statistics.csv",
+      "rows": 5,
+      "columns": [
+        "comparison",
+        "mean_full_f1",
+        "mean_ablated_f1",
+        "mean_f1_drop",
+        "paired_t_p",
+        "wilcoxon_p",
+        "cohen_dz",
+        "source_file",
+        "holm_t_p",
+        "holm_wilcoxon_p"
+      ],
+      "sha256": "099be81198effeba537a5fc605690fc9cc0868104b7876146d174543b996ce9e"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "status": "PASSED",
+  "analysis": "Speaker/content conditioned temporal attribution stability",
+  "source": "Frozen Part 2 Cell 4 temporal attributions and manifest",
+  "sample_count": 120,
+  "unique_speakers": 4,
+  "unique_contents": 13,
+  "same_speaker_pair_count": 2808,
+  "different_speaker_pair_count": 4332,
+  "same_content_pair_count": 1090,
+  "different_content_pair_count": 6050,
+  "same_emotion_same_speaker_pair_count": 428,
+  "same_emotion_cross_speaker_pair_count": 712,
+  "same_emotion_same_content_pair_count": 136,
+  "same_emotion_cross_content_pair_count": 1004,
+  "metrics": {
+    "same_speaker_signed_cosine_mean": 0.7413190152971352,
+    "different_speaker_signed_cosine_mean": 0.7072783479354618,
+    "same_speaker_signed_gap": 0.03404066736167333,
+    "same_speaker_signed_bootstrap_ci95": [
+      0.016102614737543257,
+      0.05357441498668634
+    ],
+    "same_speaker_absolute_cosine_mean": 0.8671300961662987,
+    "different_speaker_absolute_cosine_mean": 0.8433252224331534,
+    "same_speaker_absolute_gap": 0.023804873733145215,
+    "same_speaker_absolute_bootstrap_ci95": [
+      0.015328231028814147,
+      0.032088859594028143
+    ],
+    "same_content_signed_cosine_mean": 0.7197645018182175,
+    "different_content_signed_cosine_mean": 0.7208281473105653,
+    "same_content_signed_gap": -0.0010636454923478311,
+    "same_content_signed_bootstrap_ci95": [
+      -0.026895425667978912,
+      0.025255843458816957
+    ],
+    "same_content_absolute_cosine_mean": 0.8505448006738054,
+    "different_content_absolute_cosine_mean": 0.8530731141951966,
+    "same_content_absolute_gap": -0.0025283135213911567,
+    "same_content_absolute_bootstrap_ci95": [
+      -0.014800774979024961,
+      0.009618247467976777
+    ],
+    "same_emotion_same_speaker_cosine_mean": 0.9178154080712694,
+    "same_emotion_cross_speaker_cosine_mean": 0.907160785070044,
+    "same_emotion_same_content_cosine_mean": 0.9657834366853447,
+    "same_emotion_cross_content_cosine_mean": 0.9037618787202867,
+    "unique_speakers": 4,
+    "unique_contents": 13,
+    "sample_count": 120
+  },
+  "bootstrap_iterations": 5000,
+  "bootstrap_seeds": [
+    42,
+    43,
+    44,
+    45
+  ],
+  "model_training_performed": false,
+  "model_weights_modified": false,
+  "attributions_recomputed": false,
+  "cell4_artifacts_modified": false,
+  "cell5_artifacts_modified": false,
+  "cell6_artifacts_modified": false,
+  "interpretation_boundary": "This is a descriptive conditioned-stability analysis of the frozen 120-sample explanation subset. It does not establish population-level speaker invariance because only four speakers are represented."
+}

@@ -1,0 +1,10 @@
+feature,z_emotion_spearman,z_nuisance_spearman,stronger_representation,cross_dataset_retention
+RMS,-0.296743,0.227662,z_emotion,0.915267
+ZCR,-0.095368,-0.023481,z_emotion,0.165351
+Spectral Centroid,0.051906,0.317001,z_nuisance,0.940348
+Spectral Bandwidth,0.104632,0.182832,z_nuisance,0.695586
+Spectral Rolloff,0.051233,0.287082,z_nuisance,0.800774
+Spectral Contrast,-0.154191,0.030787,z_emotion,0.742987
+F0,-0.202349,0.214802,z_nuisance,0.704968
+Voicing Rate,-0.090389,0.114279,z_nuisance,0.370998
+HNR,0.204695,-0.162567,z_emotion,0.72283

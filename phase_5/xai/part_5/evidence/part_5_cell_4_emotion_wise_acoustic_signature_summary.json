@@ -1,0 +1,34 @@
+{
+  "cell": "part_5_cell_4_emotion_wise_acoustic_signatures",
+  "status": "complete",
+  "samples": 120,
+  "samples_per_emotion": 20,
+  "samples_per_dataset_emotion": 10,
+  "features": [
+    "rms_mean",
+    "zcr_mean",
+    "spectral_centroid_mean",
+    "spectral_bandwidth_mean",
+    "spectral_rolloff_mean",
+    "spectral_contrast_mean",
+    "f0_median_hz",
+    "voicing_rate",
+    "hnr_proxy_db"
+  ],
+  "global_emotion_separability_test": "Kruskal-Wallis",
+  "pairwise_effect_test": "Mann-Whitney U with rank-biserial effect",
+  "dataset_shift_test": "Mann-Whitney U",
+  "attribution_weighted_signatures": true,
+  "causal_claim_supported": false,
+  "outputs": {
+    "standardized_signatures": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_5\\tables\\heder_xai_emotion_acoustic_standardized_signatures.csv",
+    "attribution_weighted_signatures": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_5\\tables\\heder_xai_attribution_weighted_emotion_signatures.csv",
+    "global_tests": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_5\\tables\\heder_xai_global_emotion_acoustic_tests.csv",
+    "dataset_emotion_tests": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_5\\tables\\heder_xai_dataset_emotion_acoustic_tests.csv",
+    "pairwise_effects": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_5\\tables\\heder_xai_pairwise_emotion_acoustic_effects.csv",
+    "dataset_shifts": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_5\\tables\\heder_xai_dataset_acoustic_shifts.csv",
+    "pattern_correlations": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_5\\tables\\heder_xai_attribution_weighted_emotion_pattern_correlations.csv"
+  },
+  "frozen_artifacts_modified": false,
+  "model_weights_modified": false
+}

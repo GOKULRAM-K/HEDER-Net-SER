@@ -1,0 +1,2 @@
+correct_prediction,samples,mean_confidence,mean_top10_mass,mean_top20_mass,mean_entropy,mean_positive_fraction,mean_negative_fraction,mean_signed_balance,mean_attribution_magnitude,prediction_status
+1,120,0.9668391212821007,0.4680497992834767,0.5722456069071975,0.8824373805591451,0.9852828808770088,0.014717119122991198,0.9716579221434131,5.74798546358943,correct

@@ -1,0 +1,31 @@
+{
+  "cell": "Part 2 \u2014 Cell 11",
+  "status": "PASSED",
+  "n_samples": 120,
+  "n_misclassified": 0,
+  "misclassification_rate": 0.0,
+  "lowest_confidence_sample": 82,
+  "lowest_confidence": 0.8737297654151917,
+  "highest_concentration_sample": 8,
+  "highest_top10_mass_fraction": 0.6804135235533866,
+  "lowest_counterfactual_faithfulness_sample": 96,
+  "lowest_counterfactual_faithfulness_advantage": -0.0686469078063964,
+  "analysis_scope": "Failure-case and explanation-diagnostic analysis over the frozen 120-sample XAI subset.",
+  "interpretation_boundary": "Counterfactual faithfulness was retained as a diagnostic because Cell 10 showed weak perturbation effects; no positive causal-faithfulness claim is made from this cell.",
+  "training_performed": false,
+  "model_weights_modified": false,
+  "integrated_gradients_recomputed": false,
+  "cell4_artifacts_modified": false,
+  "cell9_artifacts_modified": false,
+  "outputs": {
+    "sample_analysis": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\tables\\failure_case_analysis\\xai_failure_case_sample_analysis.csv",
+    "low_confidence": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\tables\\failure_case_analysis\\xai_failure_cases_low_confidence.csv",
+    "high_concentration": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\tables\\failure_case_analysis\\xai_failure_cases_high_concentration.csv",
+    "low_faithfulness": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\tables\\failure_case_analysis\\xai_failure_cases_low_counterfactual_faithfulness.csv",
+    "misclassified": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\tables\\failure_case_analysis\\xai_failure_cases_misclassified.csv",
+    "emotion_summary": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\tables\\failure_case_analysis\\xai_failure_case_emotion_summary.csv",
+    "dataset_summary": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\tables\\failure_case_analysis\\xai_failure_case_dataset_summary.csv",
+    "confidence_concentration_figure": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\figures\\failure_case_analysis\\fig_xai_failure_confidence_vs_attribution_concentration.png",
+    "entropy_faithfulness_figure": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\figures\\failure_case_analysis\\fig_xai_failure_entropy_vs_faithfulness.png"
+  }
+}

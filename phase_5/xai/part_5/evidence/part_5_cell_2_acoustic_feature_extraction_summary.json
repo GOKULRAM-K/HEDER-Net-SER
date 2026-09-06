@@ -1,0 +1,45 @@
+{
+  "cell": "part_5_cell_2_acoustic_feature_extraction_and_attribution_alignment",
+  "status": "complete",
+  "samples": 120,
+  "datasets": [
+    "CREMA-D",
+    "RAVDESS"
+  ],
+  "emotions": [
+    "anger",
+    "disgust",
+    "fear",
+    "happiness",
+    "neutral",
+    "sadness"
+  ],
+  "acoustic_descriptors": [
+    "rms_energy",
+    "zero_crossing_rate",
+    "spectral_centroid",
+    "spectral_bandwidth",
+    "spectral_rolloff",
+    "spectral_contrast",
+    "fundamental_frequency_proxy",
+    "voicing_rate",
+    "harmonic_to_percussive_energy_proxy"
+  ],
+  "sample_rates": [
+    16000,
+    48000
+  ],
+  "audio_direct_extraction": true,
+  "embedding_dimension_semantic_interpretation": false,
+  "exact_attribution_alignment": true,
+  "attribution_frame_lengths_min": 111,
+  "attribution_frame_lengths_median": 176.0,
+  "attribution_frame_lengths_max": 250,
+  "outputs": {
+    "sample_level": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_5\\tables\\heder_xai_acoustic_sample_level_features.csv",
+    "emotion_summary": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_5\\tables\\heder_xai_acoustic_emotion_summary.csv",
+    "dataset_summary": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_5\\tables\\heder_xai_acoustic_dataset_summary.csv"
+  },
+  "frozen_artifacts_modified": false,
+  "model_weights_modified": false
+}

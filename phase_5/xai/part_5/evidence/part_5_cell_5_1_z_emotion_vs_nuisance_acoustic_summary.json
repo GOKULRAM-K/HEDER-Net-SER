@@ -1,0 +1,32 @@
+{
+  "status": "COMPLETE",
+  "cell": "Part 5 Cell 5.1",
+  "title": "HEDER z_emotion versus z_nuisance acoustic interpretation",
+  "purpose": "Determine whether acoustic information is differentially associated with the frozen emotion and nuisance representations.",
+  "sample_count": 120,
+  "latent_dimension": 128,
+  "acoustic_features": [
+    "RMS",
+    "ZCR",
+    "Spectral Centroid",
+    "Spectral Bandwidth",
+    "Spectral Rolloff",
+    "Spectral Contrast",
+    "F0",
+    "Voicing Rate",
+    "HNR"
+  ],
+  "representation_mapping": "Exact XAI representation positions were mapped through the authoritative alignment table and reconstructed in frozen train->val->test representation-array order.",
+  "mean_z_emotion_l2": 10.214737892150879,
+  "std_z_emotion_l2": 0.43843328952789307,
+  "mean_z_nuisance_l2": 2.169022798538208,
+  "std_z_nuisance_l2": 0.07018283754587173,
+  "mean_absolute_spearman_z_emotion": 0.13905616691541683,
+  "mean_absolute_spearman_z_nuisance": 0.17338817208935156,
+  "features_with_stronger_absolute_association_z_emotion": 4,
+  "features_with_stronger_absolute_association_z_nuisance": 5,
+  "ties": 0,
+  "interpretation_boundary": "These are association analyses only. They do not establish causality, acoustic invariance, or exclusive encoding of acoustic properties.",
+  "frozen_model_modified": false,
+  "frozen_representation_modified": false
+}

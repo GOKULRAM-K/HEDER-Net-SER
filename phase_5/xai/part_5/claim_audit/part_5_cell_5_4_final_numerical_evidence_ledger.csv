@@ -1,0 +1,13 @@
+evidence,value,scope,publication_status
+Fixed unseen-speaker test Macro-F1,0.892673,1728 held-out test samples,REPORT
+Unseen-content Macro-F1,0.463976,5-fold content-disjoint evaluation,REPORT
+RAVDESS -> CREMA-D Macro-F1,0.43095,Cross-dataset,REPORT
+CREMA-D -> RAVDESS Macro-F1,0.454396,Cross-dataset,REPORT
+HEDER z_emotion speaker probe Macro-F1,0.011163,Independent probe,REPORT_WITH_BOUNDARY
+HEDER z_emotion content probe Macro-F1,0.102245,Independent probe,REPORT_WITH_BOUNDARY
+Same-emotion explanation cosine,0.911161,120-sample XAI subset,REPORT
+Different-emotion explanation cosine,0.684472,120-sample XAI subset,REPORT
+Cross-dataset same-emotion explanation cosine,0.907529,RAVDESS + CREMA-D,REPORT
+Cross-dataset explanation retention,99.162,Relative to within-dataset similarity,REPORT
+Maximum top-vs-random perturbation advantage,0.005799,Counterfactual diagnostic,NEGATIVE_FAITHFULNESS_EVIDENCE
+Largest standardized acoustic dataset shift,10.171684,Spectral bandwidth,BOUNDARY_EVIDENCE

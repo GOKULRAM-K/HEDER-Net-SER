@@ -1,0 +1,12 @@
+claim_id,claim,evidence,status,boundary
+C1,HEDER provides strong unseen-speaker emotion recognition on the fixed test split.,Fixed unseen-speaker test Macro-F1 = 0.892673.,SUPPORTED,Single fixed speaker-disjoint test split.
+C2,HEDER improves unseen-content generalization relative to the evaluated baselines.,"HEDER 0.463976 versus HuBERT 0.214453, Emotion2vec+ 0.244159, Phase3 0.247667, Tao-style 0.222216.",SUPPORTED,5-fold unseen-content evaluation.
+C3,HEDER improves cross-dataset transfer.,"Mean cross-dataset Macro-F1 = 0.442673, highest among evaluated systems.",SUPPORTED,RAVDESS<->CREMA-D transfer.
+C4,HEDER reduces recoverable speaker information.,z_emotion speaker probe Macro-F1 = 0.011163.,SUPPORTED_WITH_BOUNDARY,Independent probe measures recoverable information; not proof of complete removal.
+C5,HEDER reduces recoverable content information.,z_emotion content probe Macro-F1 = 0.102245.,SUPPORTED_WITH_BOUNDARY,Independent probe; not proof of complete content removal.
+C6,HEDER explanations are emotion-conditioned.,Same-emotion signed cosine = 0.911161 versus different-emotion = 0.684472.,SUPPORTED,Frozen 120-sample XAI subset.
+C7,HEDER explanation consistency transfers across datasets.,Cross-dataset same-emotion similarity = 0.907529; retention = 99.162%.,SUPPORTED,XAI subset only.
+C8,HEDER explanations are causally faithful.,Maximum top-minus-random perturbation advantage = 0.005799 with no prediction changes.,NOT_SUPPORTED,Do not make causal-faithfulness claim.
+C9,HEDER learns dataset-invariant acoustic features.,"Large acoustic distribution shifts, including bandwidth standardized shift = 10.172.",NOT_SUPPORTED,"Selected attribution-acoustic relationships persist, but acoustic invariance is not established."
+C10,All HEDER architectural components are individually necessary.,Controlled ablations show large performance decreases.,SUPPORTED_WITH_BOUNDARY,"Ablations demonstrate performance sensitivity, not definitive causal necessity."
+C11,HEDER architecture is definitively novel relative to all prior literature.,Current experiments do not establish literature-wide novelty.,NOT_ESTABLISHED,Requires explicit literature positioning.

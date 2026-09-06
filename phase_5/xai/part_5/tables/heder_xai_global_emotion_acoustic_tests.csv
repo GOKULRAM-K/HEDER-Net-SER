@@ -1,0 +1,10 @@
+feature,feature_label,test,H_statistic,p_value,significant_p_0.05
+rms_mean,RMS energy,Kruskal-Wallis,43.26991735537189,3.2576437288602724e-08,True
+zcr_mean,Zero-crossing rate,Kruskal-Wallis,6.824049586776823,0.2340582894369001,False
+spectral_centroid_mean,Spectral centroid,Kruskal-Wallis,3.06512396694211,0.6899461712832107,False
+spectral_bandwidth_mean,Spectral bandwidth,Kruskal-Wallis,0.761900826446265,0.9793995181252761,False
+spectral_rolloff_mean,Spectral rolloff,Kruskal-Wallis,1.821157024793422,0.8732963284398497,False
+spectral_contrast_mean,Spectral contrast,Kruskal-Wallis,19.439586776859528,0.0015913565658929169,True
+f0_median_hz,Median fundamental frequency,Kruskal-Wallis,42.361877461115306,4.976169185987487e-08,True
+voicing_rate,Voicing rate,Kruskal-Wallis,10.082115474098698,0.07294169614562142,False
+hnr_proxy_db,Harmonic/percussive energy proxy,Kruskal-Wallis,21.056859504132206,0.0007902649970206666,True

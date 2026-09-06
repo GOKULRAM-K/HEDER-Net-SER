@@ -1,0 +1,115 @@
+{
+  "status": "COMPLETE",
+  "cell": "Part 3 Cell 6",
+  "purpose": "Quantify whether HEDER temporal emotion explanations remain consistent when comparing RAVDESS and CREMA-D within the same emotion.",
+  "inputs": {
+    "cross_dataset_similarity": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_3\\tables\\heder_temporal_explanation_cross_dataset_emotion_similarity.csv",
+    "emotion_temporal_profiles": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_3\\tables\\heder_emotion_specific_normalized_temporal_attribution_profiles.csv",
+    "part_2_final_freeze": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\evidence\\part_2_final_freeze.json",
+    "cell_4_evidence": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_3\\evidence\\part_3_cell_4_temporal_explanation_disentanglement_summary.json"
+  },
+  "sample_design": {
+    "ravdess_samples": 60,
+    "cremad_samples": 60,
+    "emotions": 6,
+    "samples_per_dataset_per_emotion": 10,
+    "cross_dataset_pairs_per_emotion": 100,
+    "total_cross_dataset_pairs": 600
+  },
+  "aggregate_results": {
+    "cross_dataset_mean_cosine_across_emotions": 0.90752872413525,
+    "within_dataset_reference_mean_cosine_across_emotions": 0.9151967391541199,
+    "cross_dataset_minus_within_mean": -0.007668015018869841,
+    "cross_dataset_relative_to_within_percent": 99.16214572333844,
+    "lowest_cross_dataset_emotion": "neutral",
+    "lowest_cross_dataset_cosine": 0.5646230240037702,
+    "highest_cross_dataset_emotion": "anger",
+    "highest_cross_dataset_cosine": 0.9899708233713196
+  },
+  "emotion_results": [
+    {
+      "emotion": "anger",
+      "ravdess_samples": 10,
+      "cremad_samples": 10,
+      "cross_dataset_pairs": 100,
+      "ravdess_within_mean_cosine": 0.9979266199258874,
+      "cross_dataset_mean_cosine": 0.9899708233713196,
+      "cremad_within_mean_cosine": 0.9929803562155072,
+      "cross_dataset_minus_mean_within": -0.0054826646993777,
+      "cross_dataset_consistency_percent": 98.99708233713196,
+      "cross_dataset_relative_to_within_percent": 99.44922944516435
+    },
+    {
+      "emotion": "disgust",
+      "ravdess_samples": 10,
+      "cremad_samples": 10,
+      "cross_dataset_pairs": 100,
+      "ravdess_within_mean_cosine": 0.9984981433529008,
+      "cross_dataset_mean_cosine": 0.9761404705597224,
+      "cremad_within_mean_cosine": 0.9729625601873652,
+      "cross_dataset_minus_mean_within": -0.0095898812104103,
+      "cross_dataset_consistency_percent": 97.61404705597224,
+      "cross_dataset_relative_to_within_percent": 99.02712935711176
+    },
+    {
+      "emotion": "fear",
+      "ravdess_samples": 10,
+      "cremad_samples": 10,
+      "cross_dataset_pairs": 100,
+      "ravdess_within_mean_cosine": 0.995462567304892,
+      "cross_dataset_mean_cosine": 0.9812538419004484,
+      "cremad_within_mean_cosine": 0.9830824932127316,
+      "cross_dataset_minus_mean_within": -0.0080186883583633,
+      "cross_dataset_consistency_percent": 98.12538419004484,
+      "cross_dataset_relative_to_within_percent": 99.18943586189889
+    },
+    {
+      "emotion": "happiness",
+      "ravdess_samples": 10,
+      "cremad_samples": 10,
+      "cross_dataset_pairs": 100,
+      "ravdess_within_mean_cosine": 0.998509300619392,
+      "cross_dataset_mean_cosine": 0.9617964746495664,
+      "cremad_within_mean_cosine": 0.9475179065483368,
+      "cross_dataset_minus_mean_within": -0.0112171289342981,
+      "cross_dataset_consistency_percent": 96.17964746495664,
+      "cross_dataset_relative_to_within_percent": 98.84717655611574
+    },
+    {
+      "emotion": "sadness",
+      "ravdess_samples": 10,
+      "cremad_samples": 10,
+      "cross_dataset_pairs": 100,
+      "ravdess_within_mean_cosine": 0.9847239609561688,
+      "cross_dataset_mean_cosine": 0.9713877103266728,
+      "cremad_within_mean_cosine": 0.9780687786934048,
+      "cross_dataset_minus_mean_within": -0.0100086594981141,
+      "cross_dataset_consistency_percent": 97.13877103266728,
+      "cross_dataset_relative_to_within_percent": 98.98016134908868
+    },
+    {
+      "emotion": "neutral",
+      "ravdess_samples": 10,
+      "cremad_samples": 10,
+      "cross_dataset_pairs": 100,
+      "ravdess_within_mean_cosine": 0.6964675315000532,
+      "cross_dataset_mean_cosine": 0.5646230240037702,
+      "cremad_within_mean_cosine": 0.4361606513327981,
+      "cross_dataset_minus_mean_within": -0.0016910674126554,
+      "cross_dataset_consistency_percent": 56.46230240037702,
+      "cross_dataset_relative_to_within_percent": 99.70139054664419
+    }
+  ],
+  "figure": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_3\\figures\\heder_cross_dataset_emotion_explanation_consistency.png",
+  "tables": [
+    "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_3\\tables\\heder_cross_dataset_emotion_explanation_consistency_publication_table.csv",
+    "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_3\\tables\\heder_cross_dataset_explanation_consistency_aggregate_summary.csv"
+  ],
+  "interpretation_boundary": "Cross-dataset explanation similarity is evaluated within the same emotion using the frozen XAI sample subset. High similarity supports consistency of temporal explanation profiles across RAVDESS and CREMA-D, but does not establish causal faithfulness, universal dataset invariance, or complete removal of speaker/content information.",
+  "frozen_artifacts_modified": false,
+  "figure_style": {
+    "font_family": "Times New Roman",
+    "figure_dpi": 600,
+    "cell_1_style": "publication style"
+  }
+}

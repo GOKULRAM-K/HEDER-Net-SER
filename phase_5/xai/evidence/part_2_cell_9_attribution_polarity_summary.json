@@ -1,0 +1,53 @@
+{
+  "cell": "Part 2 \u2014 Cell 9",
+  "status": "PASSED",
+  "source_artifact": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\evidence\\temporal_attribution\\heder_temporal_frame_attributions.npy",
+  "source_dtype": "object",
+  "n_samples": 120,
+  "samples_per_emotion": {
+    "anger": 20,
+    "disgust": 20,
+    "fear": 20,
+    "happiness": 20,
+    "neutral": 20,
+    "sadness": 20
+  },
+  "datasets": [
+    "CREMA-D",
+    "RAVDESS"
+  ],
+  "overall_mean_positive_fraction": 0.9858289610730208,
+  "overall_mean_negative_fraction": 0.014171038926979261,
+  "overall_mean_polarity_balance": 0.9716579221460414,
+  "most_positive_emotion": {
+    "emotion": "anger",
+    "mean_polarity_balance": 1.0
+  },
+  "most_negative_emotion": {
+    "emotion": "neutral",
+    "mean_polarity_balance": 0.8300663893744031
+  },
+  "dataset_comparison": {
+    "dataset_1": "CREMA-D",
+    "dataset_2": "RAVDESS",
+    "positive_fraction_difference": -0.014257095426472688,
+    "polarity_balance_difference": -0.028514190852945487
+  },
+  "pairwise_emotion_tests": 15,
+  "holm_correction_applied": true,
+  "training_performed": false,
+  "model_weights_modified": false,
+  "cell4_attributions_recomputed": false,
+  "cell4_artifacts_modified": false,
+  "cell8_artifacts_modified": false,
+  "outputs": {
+    "sample_metrics": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\tables\\polarity_analysis\\xai_sample_polarity_metrics.csv",
+    "emotion_summary": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\tables\\polarity_analysis\\xai_emotion_polarity_summary.csv",
+    "dataset_summary": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\tables\\polarity_analysis\\xai_dataset_polarity_summary.csv",
+    "emotion_dataset_summary": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\tables\\polarity_analysis\\xai_emotion_dataset_polarity_summary.csv",
+    "pairwise_tests": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\tables\\polarity_analysis\\xai_emotion_polarity_pairwise_tests.csv",
+    "polarity_figure": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\figures\\polarity_analysis\\fig_xai_emotion_attribution_polarity.png",
+    "distribution_figure": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\figures\\polarity_analysis\\fig_xai_sample_polarity_distribution.png",
+    "peak_timing_figure": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\figures\\polarity_analysis\\fig_xai_positive_negative_peak_timing.png"
+  }
+}

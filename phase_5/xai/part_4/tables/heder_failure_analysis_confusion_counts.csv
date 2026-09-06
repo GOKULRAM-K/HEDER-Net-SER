@@ -1,0 +1,7 @@
+true_emotion,0,1,2,3,4,5
+anger,20,0,0,0,0,0
+disgust,0,20,0,0,0,0
+fear,0,0,20,0,0,0
+happiness,0,0,0,20,0,0
+neutral,0,0,0,0,0,20
+sadness,0,0,0,0,20,0

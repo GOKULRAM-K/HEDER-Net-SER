@@ -1,0 +1,94 @@
+{
+  "status": "PART_3_COMPLETE_AND_FROZEN",
+  "part": "Part 3 \u2014 XAI Explanation and Disentanglement Analysis",
+  "xai_samples": 120,
+  "emotions": 6,
+  "datasets": [
+    "RAVDESS",
+    "CREMA-D"
+  ],
+  "primary_method": "Integrated Gradients",
+  "temporal_profile_bins": 100,
+  "conditioned_similarity": {
+    "same_emotion_gap": 0.2266892543447001,
+    "same_emotion_bootstrap_ci_95": [
+      0.2094537458363789,
+      0.2438730280901536
+    ],
+    "same_speaker_gap": 0.0340406673616735,
+    "same_content_gap": -0.0010636454923479,
+    "same_dataset_gap": -0.0008837974721322
+  },
+  "emotion_separation": {
+    "mean_within_minus_cross": 0.2266892543447002,
+    "minimum_within_minus_cross": 0.1719209438022849,
+    "maximum_within_minus_cross": 0.4112333029428185
+  },
+  "cross_dataset_consistency": {
+    "mean_cross_dataset_same_emotion_cosine": 0.90752872413525,
+    "mean_within_dataset_reference_cosine": 0.91519673915412,
+    "mean_cross_dataset_deviation": -0.007668015018870045,
+    "retention_percent": 99.16214572333844,
+    "minimum_emotion_retention_percent": 98.84717655611574,
+    "maximum_emotion_retention_percent": 99.7013905466442
+  },
+  "interpretation": {
+    "emotion_conditioned_explanation_consistency": "SUPPORTED",
+    "cross_dataset_explanation_consistency": "SUPPORTED",
+    "dataset_driven_explanation_clustering": "NOT_SUPPORTED",
+    "content_driven_explanation_clustering": "NOT_SUPPORTED",
+    "speaker_driven_explanation_clustering": "SUPPORTED_WITH_BOUNDARY",
+    "causal_explanation_faithfulness": "NOT_SUPPORTED",
+    "universal_explanation_stability": "NOT_ESTABLISHED"
+  },
+  "frozen_dependencies": {
+    "part_2": "UNCHANGED",
+    "heder_checkpoint": "UNCHANGED",
+    "heder_representations": "UNCHANGED",
+    "temporal_attributions": "UNCHANGED"
+  },
+  "cell_evidence_records": {
+    "cell_2": {
+      "path": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_3\\evidence\\part_3_cell_2_temporal_attribution_decomposition_summary.json",
+      "filename": "part_3_cell_2_temporal_attribution_decomposition_summary.json",
+      "status": "COMPLETE",
+      "sha256": "353031cfd69069158cf6ca8cfce0c43380a1481075540aff1fea205cb7f77d5f"
+    },
+    "cell_3": {
+      "path": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_3\\evidence\\part_3_cell_3_emotion_specific_temporal_attribution_summary.json",
+      "filename": "part_3_cell_3_emotion_specific_temporal_attribution_summary.json",
+      "status": "COMPLETE",
+      "sha256": "bebed007a712a0326f981dcb25f5bf2abc65802667f0796c61bd981292af5984"
+    },
+    "cell_4": {
+      "path": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_3\\evidence\\part_3_cell_4_temporal_explanation_disentanglement_summary.json",
+      "filename": "part_3_cell_4_temporal_explanation_disentanglement_summary.json",
+      "status": "COMPLETE",
+      "sha256": "2b623d7e66d441f33459c9ed0c1100a996879fbcd70ec626651d23f2ba29aa34"
+    },
+    "cell_5": {
+      "path": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_3\\evidence\\part_3_cell_5_explanation_conditioning_publication_figure_summary.json",
+      "filename": "part_3_cell_5_explanation_conditioning_publication_figure_summary.json",
+      "status": "COMPLETE",
+      "sha256": "712b9676591a91fc60ab83f48e15c1353e4f366b2c98874dca698fa694a0349c"
+    },
+    "cell_6": {
+      "path": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_3\\evidence\\part_3_cell_6_cross_dataset_explanation_consistency_summary.json",
+      "filename": "part_3_cell_6_cross_dataset_explanation_consistency_summary.json",
+      "status": "COMPLETE",
+      "sha256": "1d3a331468687bddae495e65da5dcd44f728ffdc40a6d2f244835d1164a7a6ab"
+    },
+    "cell_7": {
+      "path": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_3\\evidence\\part_3_cell_7_statistical_analysis_summary.json",
+      "filename": "part_3_cell_7_statistical_analysis_summary.json",
+      "status": "COMPLETE",
+      "sha256": "a011d2415e123d598930fa903b1279194908943ae9bf8a2556819d6e18b43e80"
+    },
+    "cell_1": {
+      "status": "COMPLETE_AND_FROZEN",
+      "evidence_file": "NOT_SAVED_SEPARATELY",
+      "audit_basis": "Cell 1 execution and frozen Part 3 audit record established before Cell 8.",
+      "rerun_required": false
+    }
+  }
+}

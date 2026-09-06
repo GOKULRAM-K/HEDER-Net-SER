@@ -1,0 +1,29 @@
+{
+  "cell": "part_5_cell_3_attribution_acoustic_association_analysis",
+  "status": "complete",
+  "samples": 120,
+  "features": [
+    "rms",
+    "zcr",
+    "spectral_centroid",
+    "spectral_bandwidth",
+    "spectral_rolloff"
+  ],
+  "analysis_type": "post_hoc_association",
+  "attribution_weighting": "absolute_temporal_attribution",
+  "causal_claim_supported": false,
+  "embedding_dimension_semantic_interpretation": false,
+  "emotion_conditioning": true,
+  "dataset_conditioning": true,
+  "dataset_robustness_checked": true,
+  "outputs": {
+    "frame_aligned_profiles": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_5\\tables\\heder_xai_frame_aligned_acoustic_profiles.csv",
+    "overall_associations": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_5\\tables\\heder_xai_attribution_acoustic_association_summary.csv",
+    "emotion_conditioned": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_5\\tables\\heder_xai_emotion_conditioned_acoustic_associations.csv",
+    "dataset_conditioned": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_5\\tables\\heder_xai_dataset_conditioned_acoustic_associations.csv",
+    "concentration": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_5\\tables\\heder_xai_attribution_acoustic_concentration.csv",
+    "dataset_robustness": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_5\\tables\\heder_xai_acoustic_association_dataset_robustness.csv"
+  },
+  "frozen_artifacts_modified": false,
+  "model_weights_modified": false
+}

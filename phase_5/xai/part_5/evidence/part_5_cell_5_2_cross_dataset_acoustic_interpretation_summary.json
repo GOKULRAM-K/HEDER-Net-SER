@@ -1,0 +1,31 @@
+{
+  "status": "COMPLETE",
+  "cell": "Part 5 Cell 5.2",
+  "title": "Cross-dataset acoustic interpretation",
+  "sample_count": 120,
+  "dataset_counts": {
+    "RAVDESS": 60,
+    "CREMA-D": 60
+  },
+  "emotion_counts_per_dataset": 10,
+  "acoustic_features": [
+    "RMS",
+    "ZCR",
+    "Spectral Centroid",
+    "Spectral Bandwidth",
+    "Spectral Rolloff",
+    "Spectral Contrast",
+    "F0",
+    "Voicing Rate",
+    "HNR"
+  ],
+  "cross_dataset_distribution_tests": 9,
+  "nominally_significant_global_dataset_differences": 7,
+  "largest_absolute_standardized_dataset_shift_feature": "Spectral Bandwidth",
+  "largest_absolute_standardized_dataset_shift": 10.171684267417039,
+  "interpretation": "The cross-dataset analysis quantifies acoustic distribution shifts and tests whether attribution-associated acoustic relationships are observed within both datasets.",
+  "claim_boundary": "Large dataset-level acoustic shifts mean acoustic descriptors cannot be claimed to be invariant across RAVDESS and CREMA-D. Within-dataset attribution associations should therefore be interpreted as complementary evidence rather than proof of dataset-invariant acoustic explanations.",
+  "causality_not_established": true,
+  "model_retrained": false,
+  "frozen_artifacts_modified": false
+}

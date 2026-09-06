@@ -1,0 +1,5 @@
+speaker_id,samples,within_speaker_pairs,within_speaker_mean_cosine
+CREMAD_actor_1004,60,1770,0.7109909280798397
+RAVDESS_actor_08,44,946,0.8067085286469243
+RAVDESS_actor_12,14,91,0.6494553586007499
+RAVDESS_actor_15,2,1,0.9231465203810928

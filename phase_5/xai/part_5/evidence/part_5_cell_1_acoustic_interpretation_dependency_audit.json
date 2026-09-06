@@ -1,0 +1,34 @@
+{
+  "cell": "part_5_cell_1_acoustic_interpretation_dependency_alignment_audit",
+  "status": "complete",
+  "analysis_type": "post_hoc_acoustic_interpretation",
+  "alignment_rows": 8498,
+  "xai_samples": 120,
+  "audio_files_verified": 8498,
+  "frame_feature_files_verified": 8498,
+  "sample_rates": [
+    16000,
+    48000
+  ],
+  "channels": [
+    1
+  ],
+  "duration_min_seconds": 2.2355625,
+  "duration_max_seconds": 5.005,
+  "datasets": [
+    "CREMA-D",
+    "RAVDESS"
+  ],
+  "emotions": [
+    "anger",
+    "disgust",
+    "fear",
+    "happiness",
+    "neutral",
+    "sadness"
+  ],
+  "checkpoint_sha256": "2da78d302a3b3083c4a7e563bd134dffa0ed29930877b7006e6104f68629f2e6",
+  "part2_freeze_sha256": "831d454f3371e24ddad88a5f445aa8ddb1f1a03c7fd9c12bacf15e91710f716f",
+  "part3_freeze_sha256": "8142bf94eb25506339da032c68e706c975e235dea5f59163159fbca542526bb9",
+  "frozen_artifacts_modified": false
+}

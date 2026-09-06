@@ -1,0 +1,108 @@
+{
+  "status": "COMPLETE",
+  "cell": "Part 3 Cell 7",
+  "purpose": "Consolidate statistical evidence from Parts 2 and 3 XAI analyses without introducing unsupported inferential claims.",
+  "statistical_scope": {
+    "conditioned_similarity_tests": 4,
+    "bootstrap_iterations": 5000,
+    "emotion_groups": 6,
+    "cross_dataset_emotion_groups": 6,
+    "xai_samples": 120
+  },
+  "overall_summary": {
+    "same_emotion_gap": 0.2266892543447001,
+    "same_speaker_gap": 0.0340406673616735,
+    "same_content_gap": -0.0010636454923479,
+    "same_dataset_gap": -0.0008837974721322,
+    "same_emotion_bootstrap_ci": [
+      0.2094537458363789,
+      0.2438730280901536
+    ],
+    "same_speaker_bootstrap_ci": [
+      0.0148772170470293,
+      0.0533838005752794
+    ],
+    "same_content_bootstrap_ci": [
+      -0.026800637665814,
+      0.0262298435432039
+    ],
+    "same_dataset_bootstrap_ci": [
+      -0.0197052195418038,
+      0.0181559150223943
+    ],
+    "mean_cross_dataset_same_emotion_cosine": 0.90752872413525,
+    "mean_within_dataset_reference_cosine": 0.9151967391541199,
+    "mean_cross_dataset_deviation": -0.0076680150188698165,
+    "cross_dataset_retention_percent": 99.16214572333844,
+    "mean_emotion_separation_gap": 0.2266892543447002,
+    "minimum_emotion_separation_gap": 0.1719209438022849,
+    "maximum_emotion_separation_gap": 0.4112333029428185
+  },
+  "holm_correction": {
+    "scope": "four conditioned similarity gaps",
+    "method": "Holm correction applied to approximate two-sided p-values reconstructed from bootstrap 95% confidence interval half-widths",
+    "primary_inference": "bootstrap confidence intervals remain the primary inferential evidence"
+  },
+  "important_boundary": "The frozen tables contain aggregate pairwise means rather than subject-level observations for all comparisons. Therefore no new t-tests, Wilcoxon tests, or per-emotion inferential p-values are fabricated here. Speaker conditioning remains descriptive because only four speakers occur in the XAI subset. Part 2 counterfactual evidence remains diagnostic and weak/non-supportive for causal faithfulness.",
+  "claim_audit": [
+    {
+      "claim": "emotion_conditioned_explanation_consistency",
+      "status": "SUPPORTED",
+      "evidence_boundary": "Same-emotion explanation similarity is substantially higher than cross-emotion similarity; bootstrap CI excludes zero."
+    },
+    {
+      "claim": "cross_dataset_explanation_consistency",
+      "status": "SUPPORTED",
+      "evidence_boundary": "Same-emotion cross-dataset explanation similarity retains 99.16% of the within-dataset reference on average."
+    },
+    {
+      "claim": "dataset_driven_explanation_clustering",
+      "status": "NOT_SUPPORTED",
+      "evidence_boundary": "Same-dataset similarity gap is near zero and its bootstrap CI includes zero."
+    },
+    {
+      "claim": "content_driven_explanation_clustering",
+      "status": "NOT_SUPPORTED",
+      "evidence_boundary": "Same-content similarity gap is near zero and its bootstrap CI includes zero."
+    },
+    {
+      "claim": "speaker_driven_explanation_clustering",
+      "status": "SUPPORTED_WITH_BOUNDARY",
+      "evidence_boundary": "A small positive speaker-conditioned gap is observed, but the XAI subset contains only four speakers."
+    },
+    {
+      "claim": "complete_speaker_information_removal",
+      "status": "NOT_ESTABLISHED",
+      "evidence_boundary": "XAI explanation similarity does not prove complete removal of speaker information."
+    },
+    {
+      "claim": "complete_content_information_removal",
+      "status": "NOT_ESTABLISHED",
+      "evidence_boundary": "XAI explanation similarity does not prove complete removal of content information."
+    },
+    {
+      "claim": "causal_explanation_faithfulness",
+      "status": "NOT_SUPPORTED",
+      "evidence_boundary": "Part 2 counterfactual perturbation was explicitly diagnostic and weak/non-supportive."
+    },
+    {
+      "claim": "universal_explanation_stability",
+      "status": "NOT_ESTABLISHED",
+      "evidence_boundary": "The XAI analysis covers a controlled 120-sample subset rather than the complete 8,498 utterances."
+    },
+    {
+      "claim": "unseen_speaker_xai_generalization",
+      "status": "NOT_ESTABLISHED",
+      "evidence_boundary": "Only four speakers occur in the XAI subset; no valid speaker-level CV is claimed."
+    }
+  ],
+  "outputs": [
+    "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_3\\tables\\heder_temporal_explanation_conditioning_statistical_summary.csv",
+    "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_3\\tables\\heder_emotion_specific_explanation_statistical_summary.csv",
+    "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_3\\tables\\heder_cross_dataset_explanation_statistical_summary.csv",
+    "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_3\\tables\\heder_temporal_explanation_conditioning_holm_correction.csv",
+    "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_3\\tables\\heder_xai_part_3_statistical_aggregate_summary.csv",
+    "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_3\\tables\\heder_xai_part_3_claim_boundary_audit.csv"
+  ],
+  "frozen_artifacts_modified": false
+}

@@ -1,0 +1,38 @@
+{
+  "status": "COMPLETE",
+  "cell": "Part 3 Cell 5",
+  "purpose": "Generate publication-oriented figures quantifying whether HEDER temporal explanations are conditioned more strongly by emotion than by speaker, content, or dataset.",
+  "input_artifacts": {
+    "conditioned_similarity": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_3\\tables\\heder_temporal_explanation_conditioned_similarity.csv",
+    "bootstrap_confidence_intervals": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_3\\tables\\heder_temporal_explanation_similarity_bootstrap_confidence_intervals.csv",
+    "emotion_conditioned_similarity": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_3\\tables\\heder_temporal_explanation_emotion_conditioned_similarity.csv",
+    "cross_dataset_similarity": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_3\\tables\\heder_temporal_explanation_cross_dataset_emotion_similarity.csv",
+    "part_2_final_freeze": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\evidence\\part_2_final_freeze.json"
+  },
+  "figures": [
+    "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_3\\figures\\heder_temporal_explanation_consistency_conditioned_comparison.png",
+    "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_3\\figures\\heder_emotion_specific_explanation_consistency_comparison.png",
+    "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_3\\figures\\heder_temporal_explanation_conditioning_bootstrap_effects.png"
+  ],
+  "tables": [
+    "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_3\\tables\\heder_temporal_explanation_conditioning_publication_summary.csv",
+    "E:\\Privates\\Project-1\\New\\phase_5\\xai\\part_3\\tables\\heder_cross_dataset_explanation_consistency_publication_summary.csv"
+  ],
+  "primary_findings": {
+    "same_emotion_similarity_gap": 0.2266892543447001,
+    "same_speaker_similarity_gap": 0.0340406673616735,
+    "same_content_similarity_gap": -0.0010636454923479,
+    "same_dataset_similarity_gap": -0.0008837974721322,
+    "same_emotion_ci_excludes_zero": true,
+    "same_speaker_ci_excludes_zero": true,
+    "same_content_ci_excludes_zero": false,
+    "same_dataset_ci_excludes_zero": false
+  },
+  "interpretation_boundary": "The figures quantify temporal explanation similarity under matched and mismatched conditions. Speaker conditioning is descriptive because the XAI subset contains only four speakers; content conditioning is descriptive because support is unbalanced. These results do not establish complete speaker/content information removal or causal faithfulness.",
+  "frozen_artifacts_modified": false,
+  "figure_style": {
+    "font_family": "Times New Roman",
+    "figure_dpi": 600,
+    "cell_1_style": "publication style"
+  }
+}

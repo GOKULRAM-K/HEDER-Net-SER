@@ -1,0 +1,57 @@
+{
+  "phase": "5",
+  "module": "HEDER-XAI",
+  "part": "Part 1",
+  "status": "COMPLETE_AND_FROZEN",
+  "purpose": "XAI foundation, reproducibility, frozen-test prediction validation, and representation integrity",
+  "model": "HEDER-Net",
+  "checkpoint_epoch": 3,
+  "checkpoint_sha256": "2da78d302a3b3083c4a7e563bd134dffa0ed29930877b7006e6104f68629f2e6",
+  "validation_macro_f1": 0.9298591152931267,
+  "test_samples": 1728,
+  "test_accuracy": 0.8917824074074074,
+  "test_balanced_accuracy": 0.8936899862825789,
+  "test_macro_f1": 0.8926733910182535,
+  "test_weighted_f1": 0.8916849723361794,
+  "test_emotion_counts": {
+    "0": 297,
+    "1": 297,
+    "2": 297,
+    "3": 297,
+    "4": 297,
+    "5": 243
+  },
+  "emotion_representation_shape": [
+    1728,
+    128
+  ],
+  "nuisance_representation_shape": [
+    1728,
+    128
+  ],
+  "static_representation_shape": [
+    1728,
+    128
+  ],
+  "dynamic_representation_shape": [
+    1728,
+    128
+  ],
+  "shared_representation_shape": [
+    1728,
+    128
+  ],
+  "attention_shape_after_padding": [
+    1728,
+    250
+  ],
+  "agreement_gate_shape": [
+    1728,
+    2
+  ],
+  "prediction_order_verified": true,
+  "probability_integrity_verified": true,
+  "representation_integrity_verified": true,
+  "frozen_metrics_reproduced": true,
+  "next_part": "Part 2 \u2014 Integrated Gradients temporal emotion attribution"
+}

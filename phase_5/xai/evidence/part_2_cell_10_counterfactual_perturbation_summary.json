@@ -1,0 +1,36 @@
+{
+  "cell": "Part 2 \u2014 Cell 10",
+  "status": "PASSED",
+  "n_samples": 120,
+  "perturbation_fractions": [
+    0.1,
+    0.2,
+    0.3
+  ],
+  "counterfactual_baseline": "Per-utterance temporal mean feature vector",
+  "comparison": "Top-IG temporal regions versus randomly selected temporal regions",
+  "checkpoint_sha256": "2da78d302a3b3083c4a7e563bd134dffa0ed29930877b7006e6104f68629f2e6",
+  "checkpoint_epoch": 3,
+  "parameter_count": 1979786,
+  "mean_target_logit_drop_advantage_by_fraction": {
+    "0.1": -0.002129596471786499,
+    "0.2": 0.0019651492436726886,
+    "0.3": 0.0057986696561177576
+  },
+  "best_fraction_by_target_logit_drop_advantage": 0.3,
+  "best_fraction_target_logit_drop_advantage": 0.0057986696561177576,
+  "training_performed": false,
+  "model_weights_modified": false,
+  "integrated_gradients_recomputed": false,
+  "cell4_artifacts_modified": false,
+  "cell8_artifacts_modified": false,
+  "cell9_artifacts_modified": false,
+  "outputs": {
+    "sample_results": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\tables\\counterfactual_perturbation\\xai_counterfactual_temporal_perturbation_results.csv",
+    "fraction_summary": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\tables\\counterfactual_perturbation\\xai_counterfactual_fraction_summary.csv",
+    "emotion_summary": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\tables\\counterfactual_perturbation\\xai_counterfactual_emotion_summary.csv",
+    "dataset_summary": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\tables\\counterfactual_perturbation\\xai_counterfactual_dataset_summary.csv",
+    "logit_drop_figure": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\figures\\counterfactual_perturbation\\fig_xai_counterfactual_target_logit_drop.png",
+    "prediction_change_figure": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\figures\\counterfactual_perturbation\\fig_xai_counterfactual_prediction_change.png"
+  }
+}

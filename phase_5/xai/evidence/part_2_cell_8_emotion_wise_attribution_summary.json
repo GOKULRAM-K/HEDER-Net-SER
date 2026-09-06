@@ -1,0 +1,57 @@
+{
+  "cell": "Part 2 \u2014 Cell 8",
+  "status": "PASSED",
+  "source_artifact": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\evidence\\temporal_attribution\\heder_temporal_frame_attributions.npy",
+  "manifest": "E:\\Privates\\Project-1\\New\\phase_5\\xai\\evidence\\temporal_attribution\\heder_temporal_attribution_manifest.csv",
+  "source_array_dtype": "object",
+  "n_samples": 120,
+  "samples_per_emotion": {
+    "anger": 20,
+    "disgust": 20,
+    "fear": 20,
+    "happiness": 20,
+    "neutral": 20,
+    "sadness": 20
+  },
+  "emotions": [
+    "anger",
+    "disgust",
+    "fear",
+    "happiness",
+    "sadness",
+    "neutral"
+  ],
+  "datasets": [
+    "CREMA-D",
+    "RAVDESS"
+  ],
+  "original_frame_lengths": {
+    "min": 111,
+    "median": 176.0,
+    "max": 250
+  },
+  "normalized_temporal_bins": 100,
+  "pairwise_emotion_comparisons": 15,
+  "most_temporally_dissimilar_signed_pair": {
+    "emotion_1": "anger",
+    "emotion_2": "neutral",
+    "cosine_similarity": 0.1911329324697592,
+    "distance": 0.8088670675302407
+  },
+  "most_temporally_similar_signed_pair": {
+    "emotion_1": "disgust",
+    "emotion_2": "happiness",
+    "cosine_similarity": 0.9938550430473208,
+    "distance": 0.006144956952679248
+  },
+  "most_dissimilar_absolute_pair": {
+    "emotion_1": "anger",
+    "emotion_2": "neutral",
+    "cosine_similarity": 0.6296786365467995,
+    "distance": 0.37032136345320055
+  },
+  "training_performed": false,
+  "model_weights_modified": false,
+  "cell4_attributions_recomputed": false,
+  "cell4_artifacts_modified": false
+}

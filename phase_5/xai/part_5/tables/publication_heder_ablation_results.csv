@@ -1,0 +1,7 @@
+configuration,macro_f1,drop_vs_full,interpretation
+Full HEDER-Net,0.892673,0.0,Reference
+Without stable branch,0.232852,0.659821,Performance decreases
+Without dynamic branch,0.231196,0.661477,Performance decreases
+Without cross-level agreement,0.244726,0.647947,Performance decreases
+Without purification,0.21958,0.673093,Performance decreases
+Without adversarial objectives,0.231873,0.6608,Performance decreases

@@ -1,0 +1,8 @@
+metric,HEDER,best_evaluated_baseline,interpretation
+Fixed unseen-speaker Macro-F1,0.892673,0.90708,HEDER is slightly below Emotion2vec+ on this metric.
+Unseen-content Macro-F1,0.463976,0.247667,HEDER substantially improves content-disjoint generalization.
+RAVDESS -> CREMA-D Macro-F1,0.43095,0.199836,HEDER has the strongest evaluated transfer.
+CREMA-D -> RAVDESS Macro-F1,0.454396,0.204552,HEDER has the strongest evaluated transfer.
+Mean cross-dataset Macro-F1,0.442673,0.199836,HEDER ranks first among evaluated systems.
+z_emotion speaker probe Macro-F1,0.011163,0.29843,Very low recoverable speaker information.
+z_emotion content probe Macro-F1,0.102245,0.871968,Lower recoverable content information.

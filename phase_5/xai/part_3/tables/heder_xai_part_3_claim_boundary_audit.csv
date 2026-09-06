@@ -1,0 +1,11 @@
+claim,status,evidence_boundary
+emotion_conditioned_explanation_consistency,SUPPORTED,Same-emotion explanation similarity is substantially higher than cross-emotion similarity; bootstrap CI excludes zero.
+cross_dataset_explanation_consistency,SUPPORTED,Same-emotion cross-dataset explanation similarity retains 99.16% of the within-dataset reference on average.
+dataset_driven_explanation_clustering,NOT_SUPPORTED,Same-dataset similarity gap is near zero and its bootstrap CI includes zero.
+content_driven_explanation_clustering,NOT_SUPPORTED,Same-content similarity gap is near zero and its bootstrap CI includes zero.
+speaker_driven_explanation_clustering,SUPPORTED_WITH_BOUNDARY,"A small positive speaker-conditioned gap is observed, but the XAI subset contains only four speakers."
+complete_speaker_information_removal,NOT_ESTABLISHED,XAI explanation similarity does not prove complete removal of speaker information.
+complete_content_information_removal,NOT_ESTABLISHED,XAI explanation similarity does not prove complete removal of content information.
+causal_explanation_faithfulness,NOT_SUPPORTED,Part 2 counterfactual perturbation was explicitly diagnostic and weak/non-supportive.
+universal_explanation_stability,NOT_ESTABLISHED,"The XAI analysis covers a controlled 120-sample subset rather than the complete 8,498 utterances."
+unseen_speaker_xai_generalization,NOT_ESTABLISHED,Only four speakers occur in the XAI subset; no valid speaker-level CV is claimed.

@@ -1,0 +1,38 @@
+{
+  "status": "PASSED",
+  "source": "Part 2 Cell 4 frozen temporal attribution artifacts",
+  "samples": 120,
+  "samples_per_emotion_per_dataset": 10,
+  "emotions": [
+    "anger",
+    "disgust",
+    "fear",
+    "happiness",
+    "sadness",
+    "neutral"
+  ],
+  "datasets": [
+    "RAVDESS",
+    "CREMA-D"
+  ],
+  "emotion_column": "emotion",
+  "dataset_column": "dataset",
+  "total_attributed_frames": 20316,
+  "figures": [
+    "E:\\Privates\\Project-1\\New\\phase_5\\xai\\figures\\temporal_attribution\\fig_xai_temporal_representative_traces.png",
+    "E:\\Privates\\Project-1\\New\\phase_5\\xai\\figures\\temporal_attribution\\fig_xai_attribution_magnitude_by_emotion.png",
+    "E:\\Privates\\Project-1\\New\\phase_5\\xai\\figures\\temporal_attribution\\fig_xai_attribution_magnitude_by_dataset.png",
+    "E:\\Privates\\Project-1\\New\\phase_5\\xai\\figures\\temporal_attribution\\fig_xai_temporal_attribution_heatmap.png",
+    "E:\\Privates\\Project-1\\New\\phase_5\\xai\\figures\\temporal_attribution\\fig_xai_positive_negative_attribution_mass.png"
+  ],
+  "tables": [
+    "E:\\Privates\\Project-1\\New\\phase_5\\xai\\tables\\xai_temporal_attribution_emotion_summary.csv",
+    "E:\\Privates\\Project-1\\New\\phase_5\\xai\\tables\\xai_temporal_attribution_dataset_summary.csv",
+    "E:\\Privates\\Project-1\\New\\phase_5\\xai\\tables\\xai_temporal_attribution_signed_mass_summary.csv",
+    "E:\\Privates\\Project-1\\New\\phase_5\\xai\\tables\\xai_temporal_attribution_sample_summary.csv"
+  ],
+  "model_training_performed": false,
+  "model_weights_modified": false,
+  "attributions_recomputed": false,
+  "cell4_artifacts_modified": false
+}

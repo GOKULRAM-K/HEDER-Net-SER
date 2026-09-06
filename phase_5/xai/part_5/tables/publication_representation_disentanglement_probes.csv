@@ -1,0 +1,5 @@
+representation,emotion_macro_f1,speaker_macro_f1,content_macro_f1,mean_nuisance_f1,emotion_minus_nuisance
+HuBERT,0.708338,0.864266,0.998618,0.931442,-0.223104
+Emotion2vec+,0.90708,0.047972,0.260536,0.154254,0.752826
+Phase3,0.855368,0.29843,0.871968,0.585199,0.270169
+HEDER z_emotion,0.909743,0.011163,0.102245,0.056704,0.853039

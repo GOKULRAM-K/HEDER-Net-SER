@@ -1,0 +1,6 @@
+feature,feature_label,emotion_order,raw_vs_attribution_weighted_pattern_correlation
+rms,RMS energy,"anger,disgust,fear,happiness,sadness,neutral",0.9659554865333894
+zcr,Zero-crossing rate,"anger,disgust,fear,happiness,sadness,neutral",0.32488982171445824
+spectral_centroid,Spectral centroid,"anger,disgust,fear,happiness,sadness,neutral",0.7266492086902073
+spectral_bandwidth,Spectral bandwidth,"anger,disgust,fear,happiness,sadness,neutral",0.27179489139296686
+spectral_rolloff,Spectral rolloff,"anger,disgust,fear,happiness,sadness,neutral",0.5591244099495722

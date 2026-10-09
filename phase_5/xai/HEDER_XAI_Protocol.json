@@ -1,0 +1,30 @@
+{
+  "method": "Gradient\u00d7Input",
+  "model": "HEDER-Net",
+  "backbone": "frozen emotion2vec+",
+  "input": "emotion2vec+ temporal representation sequence",
+  "target": "predicted-class HEDER emotion logit",
+  "test_samples": 1728,
+  "emotion_classes": 6,
+  "model_parameters": 1979786,
+  "trainable_parameters": 0,
+  "checkpoint": "E:\\Privates\\Project-1\\New\\phase_4\\heder_checkpoints\\heder_best.pt",
+  "checkpoint_sha256": "2da78d302a3b3083c4a7e563bd134dffa0ed29930877b7006e6104f68629f2e6",
+  "temporal_attribution_normalization": "absolute attribution mass normalized to unit sum per sample",
+  "faithfulness_method": "zero-vector temporal masking in emotion2vec+ representation space",
+  "random_baseline": "random temporal positions matched to the attribution-guided perturbation count",
+  "perturbation_fractions": [
+    0.1,
+    0.2,
+    0.3
+  ],
+  "raw_waveform_alignment": false,
+  "model_training_during_xai": false,
+  "weights_modified": false,
+  "xai_lstm_mode": "dynamic BiLSTM temporarily placed in training mode with dropout set to 0.0 for cuDNN gradient compatibility; weights remained frozen",
+  "representative_cases": [
+    "correct_high_confidence",
+    "correct_low_confidence",
+    "misclassified_high_confidence"
+  ]
+}

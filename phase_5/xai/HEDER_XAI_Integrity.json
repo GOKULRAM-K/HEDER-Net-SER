@@ -1,0 +1,17 @@
+{
+  "checkpoint_sha256": "2da78d302a3b3083c4a7e563bd134dffa0ed29930877b7006e6104f68629f2e6",
+  "expected_checkpoint_sha256": "2da78d302a3b3083c4a7e563bd134dffa0ed29930877b7006e6104f68629f2e6",
+  "checkpoint_unchanged": true,
+  "model_parameter_count": 1979786,
+  "trainable_parameter_count": 0,
+  "test_sample_count": 1728,
+  "model_training": false,
+  "weights_modified": false,
+  "results_count": 1728,
+  "attribution_summary_rows": 1728,
+  "emotion_summary_rows": 6,
+  "faithfulness_rows": 5184,
+  "representative_cases": 3,
+  "figure_x1_exists": true,
+  "figure_x2_exists": true
+}

@@ -1,0 +1,58 @@
+{
+  "baseline_parameters": 1979786,
+  "linear_rank": 4,
+  "lstm_original_parameters": 790528,
+  "lstm_weight_parameters": 786432,
+  "lstm_bias_parameters": 4096,
+  "selected_variants": [
+    {
+      "variant": "TT50",
+      "linear_rank": 4,
+      "lstm_rank": 40,
+      "total_model_params": 899146,
+      "overall_reduction": 0.5458367722572035,
+      "overall_retention": 0.4541632277427965,
+      "target_reduction": 0.5,
+      "target_error": 0.045836772257203506
+    },
+    {
+      "variant": "TT70",
+      "linear_rank": 4,
+      "lstm_rank": 28,
+      "total_model_params": 576586,
+      "overall_reduction": 0.7087634724157055,
+      "overall_retention": 0.2912365275842945,
+      "target_reduction": 0.7,
+      "target_error": 0.00876347241570552
+    },
+    {
+      "variant": "TT80",
+      "linear_rank": 4,
+      "lstm_rank": 20,
+      "total_model_params": 422986,
+      "overall_reduction": 0.7863476153483255,
+      "overall_retention": 0.21365238465167447,
+      "target_reduction": 0.8,
+      "target_error": 0.01365238465167451
+    }
+  ],
+  "tensorization": {
+    "512": [
+      8,
+      8,
+      8
+    ],
+    "256": [
+      4,
+      8,
+      8
+    ],
+    "128": [
+      4,
+      4,
+      8
+    ]
+  },
+  "model_weights_modified": false,
+  "design_status": "FROZEN_AFTER_LSTM_FEASIBILITY_AUDIT"
+}

@@ -1,0 +1,21 @@
+{
+  "model": "HEDER-Net",
+  "variant": "HEDER-FP32",
+  "checkpoint": "E:\\Privates\\Project-1\\New\\phase_4\\heder_checkpoints\\heder_best.pt",
+  "checkpoint_sha256": "2da78d302a3b3083c4a7e563bd134dffa0ed29930877b7006e6104f68629f2e6",
+  "total_parameters": 1979786,
+  "trainable_parameters": 1979786,
+  "test_samples": 1728,
+  "test_speakers": 23,
+  "test_contents": 14,
+  "accuracy": 0.8917824074074074,
+  "balanced_accuracy": 0.8936899862825789,
+  "macro_f1": 0.8926733910182535,
+  "weighted_f1": 0.8916849723361794,
+  "latency_mean_ms": 151.54283297248185,
+  "latency_median_ms": 76.81155065074563,
+  "latency_p95_ms": 394.61386427283287,
+  "throughput_samples_per_second": 844.6456852449307,
+  "device": "cuda",
+  "dtype": "torch.float32"
+}

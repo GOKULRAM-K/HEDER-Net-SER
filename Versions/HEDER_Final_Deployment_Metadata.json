@@ -1,0 +1,59 @@
+{
+  "project": "Hierarchical Emotion Disentanglement for Speaker- and Content-Robust Speech Emotion Representation",
+  "artifact_directory": "E:\\Privates\\Project-1\\New\\Versions",
+  "models": {
+    "HEDER_FP32": {
+      "filename": "HEDER_FP32.pt",
+      "size_bytes": 7949045,
+      "size_mb": 7.5808000564575195,
+      "sha256": "3dc0d5e02dd4c06d6d9cbf9606a924cea55dfacc7a90613decf5fb7841a4d381"
+    },
+    "HEDER_TT36": {
+      "filename": "HEDER_TT36.pt",
+      "size_bytes": 6686582,
+      "size_mb": 6.376821517944336,
+      "sha256": "0a88ed08ab9ca4175e3b6aba0d88d20cd1ef14905f8615d947968d0b527e7f46"
+    },
+    "HEDER_TT32": {
+      "filename": "HEDER_TT32.pt",
+      "size_bytes": 6481782,
+      "size_mb": 6.181509017944336,
+      "sha256": "bc9e21b1740758144308545770a94dd676996f6634f25e814329cb512510142a"
+    },
+    "HEDER_TT28": {
+      "filename": "HEDER_TT28.pt",
+      "size_bytes": 6100854,
+      "size_mb": 5.818227767944336,
+      "sha256": "d0b96047973b3216d5246552b7f09318f6a77d3d93c00f9a42e467385693d253"
+    },
+    "HEDER_TT24": {
+      "filename": "HEDER_TT24.pt",
+      "size_bytes": 5769078,
+      "size_mb": 5.501821517944336,
+      "sha256": "2f59e0fb5fbbe547820167e3a85d541396053f2eb02b13576dcaf748273db56f"
+    },
+    "HEDER_TT24_INT8": {
+      "filename": "HEDER_TT24_INT8.pt",
+      "size_bytes": 2243413,
+      "size_mb": 2.1394853591918945,
+      "sha256": "ffd56fd53d30454169b0bd168ce202d4a69e84806067eef75c710cfceba990b8"
+    },
+    "HEDER-DQ-INT8": {
+      "filename": "HEDER_DQ_INT8.pt",
+      "size_bytes": 2065127,
+      "size_mb": 1.9694585800170898,
+      "sha256": "ba365ebae978c88793393863abf0623007d7caaf1e53c9ea06864ca14607f8df"
+    }
+  },
+  "authoritative_parameter_interpretation": {
+    "HEDER_FP32": 1979786,
+    "HEDER_TT36": 1662346,
+    "HEDER_TT32": 1611146,
+    "HEDER_TT28": 1515914,
+    "HEDER_TT24": 1432970,
+    "HEDER_TT24_INT8": 1432970,
+    "HEDER-DQ-INT8": 1979786
+  },
+  "parameter_count_note": "Conceptual parameter count is used for INT8 models. Visible quantized .parameters() counts are not treated as conceptual parameter counts.",
+  "source_checkpoint_note": "Models are saved as state_dict artifacts. Exact architecture definitions must accompany them for independent reconstruction."
+}

@@ -1,0 +1,33 @@
+{
+  "base_model": "HEDER-FP32",
+  "base_parameters": 1979786,
+  "candidate_parameters": 853760,
+  "candidate_fraction": 0.43123852780047944,
+  "candidate_layers": [
+    "stable_branch.projection.0",
+    "dynamic_branch.projection.0",
+    "nuisance_encoder.network.0",
+    "reconstructor.network.0",
+    "reconstructor.network.3"
+  ],
+  "target_variants": {
+    "TT50": {
+      "rank_768": 4,
+      "rank_256": 4,
+      "total_model_params": 1135306,
+      "overall_reduction": 0.42655115249830033
+    },
+    "TT70": {
+      "rank_768": 4,
+      "rank_256": 4,
+      "total_model_params": 1135306,
+      "overall_reduction": 0.42655115249830033
+    },
+    "TT80": {
+      "rank_768": 4,
+      "rank_256": 4,
+      "total_model_params": 1135306,
+      "overall_reduction": 0.42655115249830033
+    }
+  }
+}

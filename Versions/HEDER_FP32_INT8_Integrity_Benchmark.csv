@@ -1,0 +1,4 @@
+Model,Compression,Conceptual Parameters,Parameter Reduction (%),Quantized Linear Modules,Quantized LSTM Modules,TTMatrix Modules,Model Size (MB),Size Reduction (%),Accuracy,Macro-F1,Macro-F1 Change,Mean Latency (ms),Throughput (samples/s),Prediction Agreement (%),Reload Integrity
+HEDER_FP32,None (FP32),1979786,0.0,0,0,0,7.949136,0.0,0.8917824074074074,0.8926733910182535,0.0,447.17846990873414,286.23918326417606,100.0,PASS
+HEDER_TT24_INT8,TT24 + Dynamic INT8,1432970,27.619955,22,0,8,2.242745,71.7863,0.887153,0.887454,-0.005219,4548.951,28.14,100.0,PASS
+HEDER-DQ-INT8,Dynamic INT8,1979786,0.0,22,1,0,2.064857,74.024133,0.891782,0.892673,0.0,470.8,271.877928,100.0,PASS

@@ -1,2 +1,0 @@
-test_samples,correct_predictions,genuine_misclassifications,accuracy,selected_failure_cases,selection_rule,test_set_tuning
-1728,1541,187,0.891782,10,Lowest-confidence genuine misclassifications,False

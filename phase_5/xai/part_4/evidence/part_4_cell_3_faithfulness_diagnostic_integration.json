@@ -1,7 +1,0 @@
-{
-  "cell_2_interpretation": "diagnostic_non_supportive_for_causal_faithfulness",
-  "best_top_minus_random_logit_drop_fraction": 0.3,
-  "best_top_minus_random_logit_drop": 0.0057986696561177,
-  "prediction_change_rate_all_conditions": 0.0,
-  "causal_faithfulness_claim_supported": false
-}

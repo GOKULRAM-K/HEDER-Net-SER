@@ -1,8 +1,0 @@
-evidence,value,comparison,effect,status
-Same-emotion temporal explanation similarity,0.911161,Different-emotion 0.684472,0.226689,SUPPORTED
-Same-emotion absolute explanation similarity,0.953335,Different-emotion 0.833564,0.119771,SUPPORTED
-Cross-dataset same-emotion explanation similarity,0.907529,Within-dataset 0.915197,-0.007668,SUPPORTED
-Cross-dataset explanation retention,99.162,Percent of within-dataset similarity,,SUPPORTED
-Same-speaker explanation similarity gap,0.034041,Same-emotion conditioning,0.034041,SUPPORTED_WITH_BOUNDARY
-Same-content explanation similarity gap,-0.001064,Same-emotion conditioning,-0.001064,NOT_EVIDENCE_OF_COMPLETE_REMOVAL
-Causal perturbation faithfulness,0.005799,Maximum top-minus-random target-logit advantage,0.005799,NOT_SUPPORTED

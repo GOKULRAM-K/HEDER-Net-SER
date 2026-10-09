@@ -1,0 +1,4 @@
+case_type,test_position,global_index,emotion,predicted_class,confidence,speaker,content,dataset,sequence_length,top10_mass,top20_mass,top30_mass
+correct_high_confidence,249,7019,3,3,0.9822185635566711,CREMAD_actor_1004,CREMAD_sentence_TSI,CREMA-D,116,0.6341518926819394,0.7166950048084754,0.752906905667181
+correct_low_confidence,771,7541,4,4,0.41000330448150635,CREMAD_actor_1042,CREMAD_sentence_IOM,CREMA-D,94,0.4956255993890594,0.6825059919371265,0.7723449376270731
+misclassified_high_confidence,1508,8278,5,3,0.9810255169868469,CREMAD_actor_1085,CREMAD_sentence_IOM,CREMA-D,66,0.5743313551331668,0.7361913855665428,0.7840202655685337

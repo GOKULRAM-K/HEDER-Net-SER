@@ -1,3 +1,0 @@
-comparison,metric,same_mean,different_mean,gap,bootstrap_ci95_low,bootstrap_ci95_high,n_same_pairs,n_different_pairs
-same_emotion_vs_different_emotion,signed_cosine,0.9111609417757673,0.684471687431067,0.22668925434470033,0.2094537458363789,0.24387302809015368,1140,6000
-same_emotion_vs_different_emotion,absolute_cosine,0.9533350957637236,0.833564027407457,0.1197710683562665,0.11218658999288353,0.12707961043555513,1140,6000

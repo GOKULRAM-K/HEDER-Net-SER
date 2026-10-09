@@ -1,6 +1,0 @@
-evaluation,dataset_scope,macro_f1,accuracy,balanced_accuracy,weighted_f1,status
-Fixed unseen-speaker test,RAVDESS + CREMA-D,0.892673,0.891782,0.89369,0.891685,REPORT
-Unseen-content 5-fold group CV,RAVDESS + CREMA-D,0.463976,,,,REPORT
-RAVDESS -> CREMA-D,Cross-dataset,0.43095,0.431067,0.431498,0.43007,REPORT
-CREMA-D -> RAVDESS,Cross-dataset,0.454396,0.458333,0.460069,0.461,REPORT
-Speaker-disjoint 5-fold CV,RAVDESS + CREMA-D,0.459537,,,,EXCLUDED_UNSTABLE
